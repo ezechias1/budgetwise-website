@@ -1,14 +1,16 @@
 // ===== Theme toggle =====
 const themeToggle = document.querySelector('.theme-toggle');
-const savedTheme = localStorage.getItem('bw-site-theme') || 'dark';
-if (savedTheme === 'light') document.documentElement.setAttribute('data-theme', 'light');
+// This version opens in cream; dark is the choice you make
+const savedTheme = localStorage.getItem('bw-site-theme-v2') || 'light';
+if (savedTheme === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
 
 if (themeToggle) {
   themeToggle.addEventListener('click', () => {
-    const isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    const next = isLight ? 'dark' : 'light';
-    document.documentElement.setAttribute('data-theme', next);
-    localStorage.setItem('bw-site-theme', next);
+    const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+    const next = isDark ? 'light' : 'dark';
+    if (next === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+    else document.documentElement.removeAttribute('data-theme');
+    localStorage.setItem('bw-site-theme-v2', next);
   });
 }
 

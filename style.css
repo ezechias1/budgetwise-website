@@ -1,8 +1,44 @@
-/* BudgetWise marketing site
+/* BudgetWise marketing site · Version: warm cream and emerald
    Direction: steady, plain-spoken, a little warm. A kitchen-table budget:
    warm neutral surfaces, one green, figures set like a receipt total. */
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 :root{
+  --bg:#f5efe3;
+  --bg-deep:#ebe3d3;
+  --bg-card:#fcf8f0;
+  --bg-raised:#efe8da;
+  --text:#1d1a15;
+  --text-2:#5b5246;
+  --text-muted:#766d60;
+  --border:rgba(29,26,21,0.09);
+  --border-strong:rgba(29,26,21,0.16);
+  --green:#087a4e;          /* accent, used as text and fills on dark */
+  --on-green:#ffffff;
+  --gradient:var(--green);  /* kept for legal and FAQ pages */
+  --mode-personal:#087a4e;
+  --mode-business:#3b6db3;
+  --mode-family:#7d5fb0;
+  --paper:#f4efe4;
+  --ink:#2a2620;
+  --radius:12px;
+  --radius-lg:16px;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+  --font:'Instrument Sans',system-ui,-apple-system,sans-serif;
+  --serif:'Instrument Serif',Georgia,'Times New Roman',serif;
+  /* Deep green stage, the same in both themes */
+  --forest:#0b3d2a;
+  --forest-2:#08301f;
+  --forest-line:rgba(220,245,230,0.14);
+  --forest-text:#f3efe4;
+  --forest-text-2:#b5cdbf;
+  --forest-accent:#5fe0a6;
+  --on-forest-accent:#0a2a1c;
+  --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+  --key:#0a8a58;
+  --hero-bg:#f5efe3;
+  --hero-line:rgba(29,26,21,0.08);
+}
+[data-theme="dark"]{
   --bg:#161513;
   --bg-deep:#12110f;
   --bg-card:#1c1a18;
@@ -12,44 +48,13 @@
   --text-muted:#8a847a;
   --border:rgba(239,233,222,0.08);
   --border-strong:rgba(239,233,222,0.14);
-  --green:#3ccf91;          /* accent, used as text and fills on dark */
+  --green:#3ccf91;
   --on-green:#0c1f16;
-  --gradient:var(--green);  /* kept for legal and FAQ pages */
+  --key:#3ccf91;
+  --hero-bg:#161513;
   --mode-personal:#3ccf91;
   --mode-business:#6f9bd8;
   --mode-family:#b49ad8;
-  --paper:#f4efe4;
-  --ink:#2a2620;
-  --radius:12px;
-  --radius-lg:16px;
-  --ease:cubic-bezier(0.22,1,0.36,1);
-  --font:'Instrument Sans',system-ui,-apple-system,sans-serif;
-  --serif:'Instrument Serif',Georgia,'Times New Roman',serif;
-  /* Deep green stage, the same in both themes */
-  --forest:#0c2219;
-  --forest-2:#0a1c15;
-  --forest-line:rgba(205,240,222,0.10);
-  --forest-text:#e8f2ec;
-  --forest-text-2:#9fbcae;
-  --forest-accent:#3ccf91;
-  --on-forest-accent:#0c1f16;
-  --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
-}
-[data-theme="light"]{
-  --bg:#f7f4ee;
-  --bg-deep:#efe9df;
-  --bg-card:#fdfbf7;
-  --bg-raised:#efe9df;
-  --text:#1f1b16;
-  --text-2:#5e554a;
-  --text-muted:#7b7266;
-  --border:rgba(31,27,22,0.09);
-  --border-strong:rgba(31,27,22,0.16);
-  --green:#0f7a52;
-  --on-green:#ffffff;
-  --mode-personal:#0f7a52;
-  --mode-business:#3b6db3;
-  --mode-family:#7d5fb0;
 }
 
 html{scroll-behavior:smooth;scroll-padding-top:80px}
@@ -92,9 +97,10 @@ ul{list-style:none}
 .theme-toggle{background:none;border:1px solid var(--border);border-radius:10px;width:36px;height:36px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--text-muted);transition:color .15s var(--ease),border-color .15s var(--ease)}
 .theme-toggle svg{width:16px;height:16px;stroke-width:1.5}
 .theme-toggle:hover{color:var(--text);border-color:var(--border-strong)}
-.icon-moon{display:none}
-[data-theme="light"] .icon-sun{display:none}
-[data-theme="light"] .icon-moon{display:block}
+.icon-sun{display:none}
+.icon-moon{display:block}
+[data-theme="dark"] .icon-sun{display:block}
+[data-theme="dark"] .icon-moon{display:none}
 .mobile-menu-btn{display:none;background:none;border:none;cursor:pointer;flex-direction:column;gap:5px;padding:8px}
 .mobile-menu-btn span{display:block;width:20px;height:1.5px;background:var(--text);border-radius:2px}
 
@@ -120,7 +126,7 @@ ul{list-style:none}
 
 /* Product preview */
 .app-window{position:relative;display:grid;grid-template-columns:200px 1fr;background:var(--bg-card);border:1px solid var(--border-strong);border-bottom:none;border-radius:14px 14px 0 0;overflow:hidden;box-shadow:0 -1px 0 rgba(255,255,255,0.04),0 30px 80px rgba(0,0,0,0.45)}
-[data-theme="light"] .app-window{box-shadow:0 30px 80px rgba(0,0,0,0.35)}
+[data-theme="dark"] .app-window{box-shadow:0 30px 80px rgba(0,0,0,0.35)}
 .app-side{background:var(--bg-deep);border-right:1px solid var(--border);padding:16px 12px}
 .app-brand{display:flex;align-items:center;gap:8px;font-size:0.875rem;font-weight:600;padding:0 8px;margin-bottom:16px}
 .app-brand img{width:20px;height:20px;border-radius:6px}
