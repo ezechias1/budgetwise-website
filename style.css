@@ -1,21 +1,21 @@
-/* BudgetWise marketing site
+/* BudgetWise marketing site · Version: night mode first
    Direction: steady, plain-spoken, a little warm. A kitchen-table budget:
    warm neutral surfaces, one green, figures set like a receipt total. */
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 :root{
-  --bg:#161513;
-  --bg-deep:#12110f;
-  --bg-card:#1c1a18;
-  --bg-raised:#262421;
-  --text:#efe9de;
-  --text-2:#aaa398;
-  --text-muted:#8a847a;
-  --border:rgba(239,233,222,0.08);
-  --border-strong:rgba(239,233,222,0.14);
-  --green:#3ccf91;          /* accent, used as text and fills on dark */
-  --on-green:#0c1f16;
+  --bg:#0a0b0b;
+  --bg-deep:#070808;
+  --bg-card:#111312;
+  --bg-raised:#181a19;
+  --text:#eef1ee;
+  --text-2:#9aa39e;
+  --text-muted:#7d877f;
+  --border:rgba(238,241,238,0.07);
+  --border-strong:rgba(238,241,238,0.13);
+  --green:#4fe3a3;          /* accent, used as text and fills on dark */
+  --on-green:#06140d;
   --gradient:var(--green);  /* kept for legal and FAQ pages */
-  --mode-personal:#3ccf91;
+  --mode-personal:#4fe3a3;
   --mode-business:#6f9bd8;
   --mode-family:#b49ad8;
   --paper:#f4efe4;
@@ -26,14 +26,16 @@
   --font:'Instrument Sans',system-ui,-apple-system,sans-serif;
   --serif:'Instrument Serif',Georgia,'Times New Roman',serif;
   /* Deep green stage, the same in both themes */
-  --forest:#0c2219;
-  --forest-2:#0a1c15;
-  --forest-line:rgba(205,240,222,0.10);
-  --forest-text:#e8f2ec;
-  --forest-text-2:#9fbcae;
-  --forest-accent:#3ccf91;
-  --on-forest-accent:#0c1f16;
+  --forest:#0b1410;
+  --forest-2:#080e0b;
+  --forest-line:rgba(79,227,163,0.12);
+  --forest-text:#eef1ee;
+  --forest-text-2:#9aa39e;
+  --forest-accent:#4fe3a3;
+  --on-forest-accent:#06140d;
   --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+  --key:#4fe3a3;
+  --hero-bg:#0a0b0b;
 }
 [data-theme="light"]{
   --bg:#f7f4ee;
@@ -110,6 +112,7 @@ ul{list-style:none}
 .hero-figure{display:flex;flex-direction:column;align-items:flex-end;text-align:right;padding-top:20px;border-top:1px solid var(--border-strong)}
 .hf-label{font-size:0.9375rem;color:var(--text-2)}
 .hf-num{font-family:var(--serif);font-weight:400;font-size:clamp(4.5rem,10.5vw,9.75rem);line-height:0.9;letter-spacing:-0.03em;color:var(--key,var(--green));margin:12px 0 16px;white-space:nowrap}
+html:not([data-theme="light"]) .hf-num,html:not([data-theme="light"]) .app-stat.key strong{text-shadow:0 0 28px rgba(79,227,163,0.35),0 0 2px rgba(79,227,163,0.4)}
 .hf-meta{font-size:0.875rem;color:var(--text-muted);max-width:30ch}
 @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 
