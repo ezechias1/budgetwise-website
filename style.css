@@ -52,6 +52,9 @@
   --mode-personal:#0f7a52;
   --mode-business:#3b6db3;
   --mode-family:#7d5fb0;
+  --key:#0f7a52;
+  --hero-bg:#f7f4ee;
+  --forest-accent:#4fe3a3;
 }
 
 html{scroll-behavior:smooth;scroll-padding-top:80px}
