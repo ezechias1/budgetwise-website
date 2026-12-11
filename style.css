@@ -158,7 +158,8 @@ ul{list-style:none}
 .app-cats li.lead span:first-child{color:var(--text)}
 
 /* Receipt: the one rich object */
-.receipt{position:absolute;right:28px;bottom:40px;width:216px;padding:20px 20px 28px;background:var(--paper);color:var(--ink);transform:rotate(3deg);font-family:var(--mono);
+.stage-wrap{position:relative}
+.receipt{position:absolute;left:80px;bottom:-88px;z-index:2;width:216px;padding:20px 20px 28px;background:var(--paper);color:var(--ink);transform:rotate(-3deg);font-family:var(--mono);
   box-shadow:0 1px 0 rgba(0,0,0,0.04),0 24px 48px rgba(0,0,0,0.45);
   -webkit-mask:linear-gradient(#000,#000) top/100% calc(100% - 8px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/12px 8px repeat-x;
   mask:linear-gradient(#000,#000) top/100% calc(100% - 8px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/12px 8px repeat-x}
@@ -173,7 +174,7 @@ ul{list-style:none}
 .scan-tick::after{content:'';position:absolute;left:5px;top:3px;width:4px;height:8px;border:solid #fff;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
 
 /* Facts under the stage */
-.facts{display:grid;grid-template-columns:repeat(4,1fr);margin-top:48px;border-top:1px solid var(--border)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);margin-top:136px;border-top:1px solid var(--border)}
 .facts li{padding:24px 24px 0 0;display:flex;flex-direction:column;gap:6px}
 .facts li+li{padding-left:24px;border-left:1px solid var(--border)}
 .facts strong{font-family:var(--serif);font-weight:400;font-size:2.25rem;line-height:1;color:var(--text)}
@@ -292,6 +293,7 @@ ul{list-style:none}
   .facts li:nth-child(3){padding-left:0;border-left:none}
   .showcase{grid-template-columns:1fr}
   .cta-band{padding:56px 32px}
+  .receipt{left:auto;right:24px}
   .features-grid{grid-template-columns:1fr 1fr}
   .accounts-grid{grid-template-columns:1fr}
   .pricing-grid{grid-template-columns:1fr}
@@ -307,7 +309,8 @@ ul{list-style:none}
   .app-stat:nth-child(n+3){display:none}
   .app-grid{grid-template-columns:1fr}
   .app-grid .app-panel:last-child{display:none}
-  .receipt{width:168px;right:12px;bottom:16px;padding:14px 14px 22px}
+  .receipt{width:168px;left:auto;right:16px;bottom:-72px;padding:14px 14px 22px}
+  .facts{margin-top:104px}
   .receipt ul li:nth-child(n+3){display:none}
   .facts li{padding:20px 12px 0 0}
   .facts li+li{padding-left:12px}
