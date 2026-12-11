@@ -23,8 +23,8 @@
   --radius:12px;
   --radius-lg:16px;
   --ease:cubic-bezier(0.22,1,0.36,1);
-  --font:'Instrument Sans',system-ui,-apple-system,sans-serif;
-  --serif:'Instrument Serif',Georgia,'Times New Roman',serif;
+  --font:'Geist',system-ui,-apple-system,sans-serif;
+  --serif:'Geist',system-ui,-apple-system,sans-serif;
   /* Deep green stage, the same in both themes */
   --forest:#0b1410;
   --forest-2:#080e0b;
@@ -33,7 +33,7 @@
   --forest-text-2:#9aa39e;
   --forest-accent:#4fe3a3;
   --on-forest-accent:#06140d;
-  --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+  --mono:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
   --key:#4fe3a3;
   --hero-bg:#0a0b0b;
 }
@@ -351,3 +351,11 @@ html:not([data-theme="light"]) .hf-num,html:not([data-theme="light"]) .app-stat.
   .desktop-mockup{max-width:100%}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* Type for this version: Geist, a crisp grotesk, for everything you read, and
+   Geist Mono for the figures. No italics, so the accent word stands upright. */
+.section-header h2,.hero-head h1,.app-title,.account-card h3,.cta-content h2{font-weight:500;letter-spacing:-0.035em}
+.hero-head h1{font-size:clamp(2.75rem,5vw,4.75rem);line-height:1}
+.hero-head h1 em{font-style:normal}
+.hf-num,.facts strong,.goal-amount strong,.price,.app-stat strong{font-family:var(--mono);font-weight:400;letter-spacing:-0.04em}
+.hf-num{font-size:clamp(4rem,9vw,8.25rem);line-height:1}
