@@ -26,6 +26,7 @@
   <meta name="twitter:description" content="Track expenses, set savings goals and manage money across Personal, Business and Family modes. Includes BudgetWise Junior to teach kids budgeting. Free while in pre-launch.">
   <meta name="twitter:image" content="https://budgetwise-website.vercel.app/assets/desktop-personal.png">
 
+  <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion')</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -165,8 +166,8 @@
             </div>
             <div class="app-stats">
               <div class="app-stat"><span>Income</span><strong class="fig">R18,400</strong></div>
-              <div class="app-stat"><span>Spent</span><strong class="fig">R11,236</strong><em>R1,120 less than November</em></div>
-              <div class="app-stat key"><span>Left this month</span><strong class="fig">R7,164</strong></div>
+              <div class="app-stat"><span>Spent</span><strong class="fig" data-from="11074" data-to="11236">R11,236</strong><em>R1,120 less than November</em></div>
+              <div class="app-stat key"><span>Left this month</span><strong class="fig" data-from="7326" data-to="7164">R7,164</strong></div>
               <div class="app-stat"><span>Saved this month</span><strong class="fig">R2,000</strong></div>
             </div>
             <div class="app-grid">
@@ -175,7 +176,7 @@
                 <svg class="trend" viewBox="0 0 560 170" preserveAspectRatio="none" role="img" aria-label="Spending fell to R11,236 in December">
                     <g class="trend-grid"><line x1="0" x2="560" y1="12" y2="12"/><line x1="0" x2="560" y1="75.0" y2="75.0"/><line x1="0" x2="560" y1="138" y2="138"/></g>
                     <path class="trend-area" d="M20.0,51.6 C72.0,51.6 72.0,80.4 124.0,80.4 C176.0,80.4 176.0,33.6 228.0,33.6 C280.0,33.6 280.0,60.6 332.0,60.6 C384.0,60.6 384.0,71.2 436.0,71.2 C488.0,71.2 488.0,111.5 540.0,111.5 L540.0,138 L20.0,138 Z"/>
-                    <path class="trend-line" d="M20.0,51.6 C72.0,51.6 72.0,80.4 124.0,80.4 C176.0,80.4 176.0,33.6 228.0,33.6 C280.0,33.6 280.0,60.6 332.0,60.6 C384.0,60.6 384.0,71.2 436.0,71.2 C488.0,71.2 488.0,111.5 540.0,111.5"/>
+                    <path class="trend-line" pathLength="1" d="M20.0,51.6 C72.0,51.6 72.0,80.4 124.0,80.4 C176.0,80.4 176.0,33.6 228.0,33.6 C280.0,33.6 280.0,60.6 332.0,60.6 C384.0,60.6 384.0,71.2 436.0,71.2 C488.0,71.2 488.0,111.5 540.0,111.5"/>
                     <circle class="trend-dot" cx="540.0" cy="111.5" r="4"/>
                     <g class="trend-x"><text x="20.0" y="164" text-anchor="middle">Jul</text><text x="124.0" y="164" text-anchor="middle">Aug</text><text x="228.0" y="164" text-anchor="middle">Sep</text><text x="332.0" y="164" text-anchor="middle">Oct</text><text x="436.0" y="164" text-anchor="middle">Nov</text><text x="540.0" y="164" text-anchor="middle">Dec</text></g>
                   </svg>
@@ -184,7 +185,7 @@
                 <div class="app-panel-head"><span>Where it went</span></div>
                 <ul class="app-cats">
                   <li><span>Housing</span><b style="--w:100%"></b><span class="fig">R4,200</span></li>
-                  <li class="lead"><span>Groceries</span><b style="--w:83%"></b><span class="fig">R3,480</span></li>
+                  <li class="lead"><span>Groceries</span><b style="--w:83%" data-w-from="79%"></b><span class="fig" data-from="3318" data-to="3480">R3,480</span></li>
                   <li><span>Transport</span><b style="--w:31%"></b><span class="fig">R1,310</span></li>
                   <li><span>Electricity</span><b style="--w:20%"></b><span class="fig">R860</span></li>
                   <li><span>Eating out</span><b style="--w:18%"></b><span class="fig">R740</span></li>
