@@ -23,8 +23,8 @@
   --radius:12px;
   --radius-lg:16px;
   --ease:cubic-bezier(0.22,1,0.36,1);
-  --font:'Instrument Sans',system-ui,-apple-system,sans-serif;
-  --serif:'Instrument Serif',Georgia,'Times New Roman',serif;
+  --font:'Hanken Grotesk',system-ui,-apple-system,sans-serif;
+  --serif:'Cormorant Garamond',Garamond,Georgia,serif;
   /* Deep green stage, the same in both themes */
   --forest:#09150f;
   --forest-2:#07110c;
@@ -354,3 +354,11 @@ ul{list-style:none}
   .desktop-mockup{max-width:100%}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* Type for this version: Cormorant Garamond for headlines and key figures,
+   Hanken Grotesk for reading. Cormorant is drawn fine, so it runs a weight up
+   and a touch larger than the serif it replaces. */
+.section-header h2,.hero-head h1,.hf-num,.app-title,.facts strong,.goal-amount strong,.account-card h3,.price,.cta-content h2{font-weight:500}
+.hero-head h1{font-size:clamp(3.25rem,6vw,5.75rem);letter-spacing:-0.01em}
+.hf-num{font-size:clamp(5rem,11.5vw,10.5rem);letter-spacing:-0.02em;font-variant-numeric:lining-nums tabular-nums}
+.section-header h2{font-size:clamp(2.5rem,4.4vw,3.5rem)}
