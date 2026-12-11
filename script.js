@@ -62,7 +62,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   }, { passive: true });
 
   // Figures start at their pre-receipt values, then count to the real ones
-  const counters = [...document.querySelectorAll('.stage [data-from]')];
+  const counters = [...document.querySelectorAll('.stage [data-from], .hf-num')];
   const fmt = n => 'R' + Math.round(n).toLocaleString('en-US');
   counters.forEach(el => { el.textContent = fmt(+el.dataset.from); });
   const bar = document.querySelector('.stage [data-w-from]');
@@ -86,7 +86,22 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     requestAnimationFrame(step);
   };
 
+  // The big hero figure counts up from zero first
+  const big = document.querySelector('.hf-num');
+  if (big) big.textContent = fmt(0);
+  const countIn = () => {
+    if (!big) return;
+    const start = performance.now(), dur = 1300, to = +big.dataset.from;
+    const step = now => {
+      const p = Math.min(1, (now - start) / dur);
+      big.textContent = fmt(to * (1 - Math.pow(1 - p, 4)));
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+
   const run = () => {
+    setTimeout(countIn, 150);
     setTimeout(() => stage.classList.add('play'), 300);
     setTimeout(() => receipt.classList.add('printed'), 1300);
     setTimeout(() => receipt.classList.add('scanned'), 2500);

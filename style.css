@@ -31,6 +31,8 @@
   --forest-line:rgba(205,240,222,0.10);
   --forest-text:#e8f2ec;
   --forest-text-2:#9fbcae;
+  --forest-accent:#3ccf91;
+  --on-forest-accent:#0c1f16;
   --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
 }
 [data-theme="light"]{
@@ -97,13 +99,18 @@ ul{list-style:none}
 .mobile-menu-btn span{display:block;width:20px;height:1.5px;background:var(--text);border-radius:2px}
 
 /* ===== Hero ===== */
-.hero{padding:136px 0 96px;position:relative}
-.hero-head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px;align-items:end;margin-bottom:56px;animation:rise .5s var(--ease) both}
-.hero-head h1{font-family:var(--serif);font-weight:400;font-size:clamp(3.25rem,7.2vw,6.5rem);line-height:0.95;letter-spacing:-0.02em}
+.hero{padding:136px 0 96px;position:relative;background:var(--hero-bg,var(--bg));border-bottom:1px solid var(--hero-line,transparent)}
+.hero-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:end;margin-bottom:72px;animation:rise .5s var(--ease) both}
+.hero-head h1{font-family:var(--serif);font-weight:400;font-size:clamp(3rem,5.6vw,5.25rem);line-height:0.95;letter-spacing:-0.02em;margin-bottom:24px}
 .hero-head h1 em{font-style:italic;color:var(--green)}
-.hero-text p{color:var(--text-2);font-size:1.125rem;line-height:1.55;margin-bottom:28px}
+.hero-copy p{color:var(--text-2);font-size:1.125rem;line-height:1.55;margin-bottom:28px;max-width:46ch}
 .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
-.hero-text .hero-note{margin:16px 0 0;font-size:0.875rem;color:var(--text-muted)}
+.hero-copy .hero-note{margin:16px 0 0;font-size:0.875rem;color:var(--text-muted)}
+/* The big figure: what the app is for, in one number */
+.hero-figure{display:flex;flex-direction:column;align-items:flex-end;text-align:right;padding-top:20px;border-top:1px solid var(--border-strong)}
+.hf-label{font-size:0.9375rem;color:var(--text-2)}
+.hf-num{font-family:var(--serif);font-weight:400;font-size:clamp(4.5rem,10.5vw,9.75rem);line-height:0.9;letter-spacing:-0.03em;color:var(--key,var(--green));margin:12px 0 16px;white-space:nowrap}
+.hf-meta{font-size:0.875rem;color:var(--text-muted);max-width:30ch}
 @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 
 /* The stage: a deep green room the product sits in */
@@ -138,7 +145,7 @@ ul{list-style:none}
 .app-stat{background:var(--bg-raised);border:1px solid var(--border);border-radius:10px;padding:12px 14px}
 .app-stat span{display:block;font-size:0.75rem;color:var(--text-muted);margin-bottom:4px}
 .app-stat strong{display:block;font-size:1.25rem;font-weight:500;line-height:1.2;letter-spacing:-0.01em}
-.app-stat.key strong{color:var(--green)}
+.app-stat.key strong{color:var(--key,var(--green))}
 .app-stat em{display:block;font-style:normal;font-size:0.6875rem;color:var(--text-muted);margin-top:4px}
 .app-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:12px}
 .app-panel{background:var(--bg-raised);border:1px solid var(--border);border-radius:10px;padding:16px}
@@ -210,7 +217,7 @@ ul{list-style:none}
 .goal-amount strong{font-family:var(--serif);font-weight:400;font-size:2.5rem;line-height:1}
 .goal-amount span{font-size:0.875rem;color:var(--forest-text-2)}
 .goal-bar{height:6px;border-radius:3px;background:var(--forest-line);overflow:hidden}
-.goal-bar i{display:block;height:100%;width:var(--w);background:#3ccf91;border-radius:3px}
+.goal-bar i{display:block;height:100%;width:var(--w);background:var(--forest-accent);border-radius:3px}
 .goal-foot{margin-top:12px;font-size:0.8125rem;color:var(--forest-text-2)}
 .limits{display:flex;flex-direction:column;gap:16px}
 .limits li{display:grid;grid-template-columns:1fr auto;row-gap:8px;font-size:0.8125rem}
@@ -260,8 +267,8 @@ ul{list-style:none}
 .pricing-card.featured .pricing-header p,.pricing-card.featured li.included{color:var(--forest-text-2)}
 .pricing-card.featured .price span{color:var(--forest-text-2)}
 .pricing-card.featured ul{border-color:var(--forest-line)}
-.pricing-card.featured .plan-note{color:#3ccf91}
-.pricing-card.featured .btn-primary{background:#3ccf91;color:#0c1f16}
+.pricing-card.featured .plan-note{color:var(--forest-accent)}
+.pricing-card.featured .btn-primary{background:var(--forest-accent);color:var(--on-forest-accent)}
 .plan-note{font-size:0.8125rem;color:var(--green);margin-bottom:8px}
 .pricing-header{margin-bottom:24px}
 .pricing-header h3{font-size:1.0625rem;font-weight:500;margin-bottom:12px}
@@ -271,7 +278,7 @@ ul{list-style:none}
 .pricing-card ul{display:flex;flex-direction:column;gap:8px;margin-bottom:28px;border-top:1px solid var(--border);padding-top:20px}
 .pricing-card li.included{padding-left:24px;position:relative;color:var(--text-2);font-size:0.9375rem}
 .pricing-card li.included::before{content:'';position:absolute;left:3px;top:7px;width:5px;height:9px;border:solid var(--text-muted);border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
-.pricing-card.featured li.included::before{border-color:#3ccf91}
+.pricing-card.featured li.included::before{border-color:var(--forest-accent)}
 
 /* ===== CTA ===== */
 .cta{padding:48px 0 96px}
@@ -303,7 +310,8 @@ ul{list-style:none}
   .nav-links.active{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--bg);padding:24px;gap:20px;border-bottom:1px solid var(--border)}
   .nav-links.active+.nav-cta,.nav-links.active~.nav-cta{display:inline-flex;position:absolute;top:calc(100% + 140px);right:24px}
   .hero{padding:112px 0 64px}
-  .hero-head{grid-template-columns:1fr;gap:28px;margin-bottom:40px}
+  .hero-head{grid-template-columns:1fr;gap:40px;margin-bottom:48px}
+  .hero-figure{align-items:flex-start;text-align:left}
   .stage{padding:32px 24px 0}
   .app-window{grid-template-columns:1fr}
   .app-side{display:none}
@@ -318,8 +326,9 @@ ul{list-style:none}
   .footer-grid{grid-template-columns:1fr 1fr}
 }
 @media(max-width:640px){
-  .hero-head h1{font-size:3.25rem}
-  .hero-text p{font-size:1.0625rem}
+  .hero-head h1{font-size:3rem}
+  .hero-copy p{font-size:1.0625rem}
+  .hf-num{font-size:5rem}
   .stage{padding:24px 12px 0;border-radius:16px}
   .app-body{padding:16px}
   .app-head .app-btn.ghost{display:none}
