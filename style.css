@@ -88,7 +88,7 @@ ul{list-style:none}
 .mobile-menu-btn span{display:block;width:20px;height:1.5px;background:var(--text);border-radius:2px}
 
 /* ===== Hero ===== */
-.hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:112px 0 80px;position:relative;overflow:hidden}
+.hero{min-height:88vh;min-height:88svh;display:flex;align-items:center;padding:112px 0 64px;position:relative;overflow:hidden}
 .hero-container{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;align-items:center}
 .hero-text{animation:rise .5s var(--ease) both}
 .hero-text h1{font-size:clamp(2.5rem,5vw,4.25rem);font-weight:500;line-height:1.04;letter-spacing:-0.03em;margin-bottom:24px;max-width:11ch}
@@ -98,7 +98,7 @@ ul{list-style:none}
 @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 
 /* Product preview */
-.hero-visual{position:relative;padding:0 0 48px 0;animation:rise .5s var(--ease) .06s both}
+.hero-visual{position:relative;padding:0 24px 64px 0;animation:rise .5s var(--ease) .06s both}
 .app-window{background:var(--bg-card);border:1px solid var(--border);border-radius:16px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,0.28)}
 [data-theme="light"] .app-window{box-shadow:0 8px 24px rgba(31,27,22,0.06)}
 .app-bar{display:flex;align-items:center;justify-content:space-between;height:40px;padding:0 16px;border-bottom:1px solid var(--border);background:var(--bg-deep)}
@@ -132,7 +132,7 @@ ul{list-style:none}
 .app-cats li.lead span:first-child{color:var(--text)}
 
 /* Receipt: the one rich object */
-.receipt{position:absolute;right:-12px;bottom:0;width:236px;padding:20px 20px 28px;background:var(--paper);color:var(--ink);transform:rotate(2.5deg);
+.receipt{position:absolute;right:-40px;bottom:-8px;width:224px;padding:20px 20px 28px;background:var(--paper);color:var(--ink);transform:rotate(2.5deg);
   box-shadow:0 1px 0 rgba(0,0,0,0.04),0 18px 40px rgba(0,0,0,0.32);
   -webkit-mask:linear-gradient(#000,#000) top/100% calc(100% - 8px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/12px 8px repeat-x;
   mask:linear-gradient(#000,#000) top/100% calc(100% - 8px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/12px 8px repeat-x}
