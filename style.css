@@ -1,19 +1,19 @@
-/* BudgetWise marketing site
+/* BudgetWise marketing site · Version: deep forest and gold
    Direction: steady, plain-spoken, a little warm. A kitchen-table budget:
    warm neutral surfaces, one green, figures set like a receipt total. */
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 :root{
-  --bg:#161513;
-  --bg-deep:#12110f;
-  --bg-card:#1c1a18;
-  --bg-raised:#262421;
-  --text:#efe9de;
-  --text-2:#aaa398;
-  --text-muted:#8a847a;
-  --border:rgba(239,233,222,0.08);
-  --border-strong:rgba(239,233,222,0.14);
-  --green:#3ccf91;          /* accent, used as text and fills on dark */
-  --on-green:#0c1f16;
+  --bg:#0f1d17;
+  --bg-deep:#0b1712;
+  --bg-card:#132620;
+  --bg-raised:#1a3129;
+  --text:#efe8d8;
+  --text-2:#a9b8ad;
+  --text-muted:#879a8e;
+  --border:rgba(239,232,216,0.09);
+  --border-strong:rgba(239,232,216,0.16);
+  --green:#d4b26a;          /* accent, used as text and fills on dark */
+  --on-green:#15201a;
   --gradient:var(--green);  /* kept for legal and FAQ pages */
   --mode-personal:#3ccf91;
   --mode-business:#6f9bd8;
@@ -26,30 +26,36 @@
   --font:'Instrument Sans',system-ui,-apple-system,sans-serif;
   --serif:'Instrument Serif',Georgia,'Times New Roman',serif;
   /* Deep green stage, the same in both themes */
-  --forest:#0c2219;
-  --forest-2:#0a1c15;
-  --forest-line:rgba(205,240,222,0.10);
-  --forest-text:#e8f2ec;
-  --forest-text-2:#9fbcae;
-  --forest-accent:#3ccf91;
-  --on-forest-accent:#0c1f16;
+  --forest:#09150f;
+  --forest-2:#07110c;
+  --forest-line:rgba(226,194,126,0.16);
+  --forest-text:#efe8d8;
+  --forest-text-2:#a9b8ad;
+  --forest-accent:#d4b26a;
+  --on-forest-accent:#15201a;
   --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+  --key:#e2c27e;
+  --hero-bg:#0b1813;
+  --hero-line:rgba(226,194,126,0.22);
 }
 [data-theme="light"]{
-  --bg:#f7f4ee;
-  --bg-deep:#efe9df;
-  --bg-card:#fdfbf7;
-  --bg-raised:#efe9df;
+  --bg:#f6f1e6;
+  --bg-deep:#ece5d6;
+  --bg-card:#fcf9f2;
+  --bg-raised:#ece5d6;
   --text:#1f1b16;
   --text-2:#5e554a;
   --text-muted:#7b7266;
   --border:rgba(31,27,22,0.09);
   --border-strong:rgba(31,27,22,0.16);
-  --green:#0f7a52;
+  --green:#1e5a42;
   --on-green:#ffffff;
-  --mode-personal:#0f7a52;
+  --mode-personal:#1e5a42;
   --mode-business:#3b6db3;
   --mode-family:#7d5fb0;
+  --key:#7f611b;
+  --hero-bg:#efe8d9;
+  --hero-line:rgba(127,97,27,0.25);
 }
 
 html{scroll-behavior:smooth;scroll-padding-top:80px}
