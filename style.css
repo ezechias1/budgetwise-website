@@ -23,8 +23,8 @@
   --radius:12px;
   --radius-lg:16px;
   --ease:cubic-bezier(0.22,1,0.36,1);
-  --font:'Instrument Sans',system-ui,-apple-system,sans-serif;
-  --serif:'Instrument Serif',Georgia,'Times New Roman',serif;
+  --font:'Figtree',system-ui,-apple-system,sans-serif;
+  --serif:'Fraunces',Georgia,serif;
   /* Deep green stage, the same in both themes */
   --forest:#0b3d2a;
   --forest-2:#08301f;
@@ -354,3 +354,9 @@ ul{list-style:none}
   .desktop-mockup{max-width:100%}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* Type for this version: Fraunces, a warm editorial serif, for headlines and
+   figures, with its soft optical size at display sizes; Figtree for reading. */
+.section-header h2,.hero-head h1,.hf-num,.app-title,.facts strong,.goal-amount strong,.account-card h3,.price,.cta-content h2{font-variation-settings:"SOFT" 50,"WONK" 0;font-weight:380}
+.hero-head h1{letter-spacing:-0.025em}
+.hf-num{font-weight:340;letter-spacing:-0.04em;font-variant-numeric:lining-nums tabular-nums}
