@@ -10,6 +10,7 @@
 // keeps its own address in search results.
 
 export const config = {
+  runtime: 'nodejs',
   matcher: ['/', '/index.html', '/faq.html', '/privacy.html', '/terms.html'],
 };
 
@@ -27,8 +28,10 @@ const COUNTRY_LANG = {
 
 const BOT = /bot|crawl|spider|slurp|preview|lighthouse|headless|google|bing|yandex|baidu|duckduck|perplexity|gpt|claude|anthropic|facebookexternalhit|whatsapp|telegram|discord|slack|linkedin|twitter|embedly|pinterest|applebot/i;
 
-// Let the request carry on to the normal page.
-const next = () => new Response(null, { headers: { 'x-middleware-next': '1' } });
+// Let the request carry on to the normal page. The x-bw-lang header says why
+// (handy when checking the site), for example "en; browser" or "en; bot".
+const next = (why) =>
+  new Response(null, { headers: { 'x-middleware-next': '1', 'x-bw-lang': why } });
 
 function fromAcceptLanguage(header) {
   if (!header) return null;
@@ -47,18 +50,17 @@ function fromAcceptLanguage(header) {
 
 export default function middleware(request) {
   const ua = request.headers.get('user-agent') || '';
-  if (!ua || BOT.test(ua)) return next();
+  if (!ua || BOT.test(ua)) return next('en; bot');
 
   const cookie = request.headers.get('cookie') || '';
   const picked = (cookie.match(/(?:^|;\s*)bw_lang=(en|fr|de)\b/) || [])[1];
 
-  const lang =
-    picked ||
-    fromAcceptLanguage(request.headers.get('accept-language')) ||
-    COUNTRY_LANG[(request.headers.get('x-vercel-ip-country') || '').toUpperCase()] ||
-    'en';
+  const browser = fromAcceptLanguage(request.headers.get('accept-language'));
+  const country = COUNTRY_LANG[(request.headers.get('x-vercel-ip-country') || '').toUpperCase()];
+  const lang = picked || browser || country || 'en';
+  const why = picked ? 'switch' : browser ? 'browser' : country ? 'country' : 'default';
 
-  if (lang === 'en') return next();
+  if (lang === 'en') return next(`en; ${why}`);
 
   const url = new URL(request.url);
   const page = url.pathname === '/' || url.pathname === '/index.html' ? '' : url.pathname.slice(1);
@@ -69,6 +71,7 @@ export default function middleware(request) {
     headers: {
       Location: url.toString(),
       Vary: 'Accept-Language, Cookie',
+      'x-bw-lang': `${lang}; ${why}`,
       'Cache-Control': 'private, no-store',
     },
   });
