@@ -79,10 +79,11 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   const counters = [...document.querySelectorAll('.stage [data-from], .hf-num')];
   // Numbers follow the page language: R8,148 in English, R 8 148 in French, R 8.148 in German
   const lang = document.documentElement.lang || 'en';
-  const fmt = lang.startsWith('en')
-    ? n => 'R' + Math.round(n).toLocaleString('en-US')
-    : n => 'R\u00a0' + Math.round(n).toLocaleString(lang);
-  counters.forEach(el => { el.textContent = fmt(+el.dataset.from); });
+  // The giant hero figure drops the space after R, because in the mono font it shows as a wide gap.
+  const fmt = (n, tight) => lang.startsWith('en')
+    ? 'R' + Math.round(n).toLocaleString('en-US')
+    : 'R' + (tight ? '' : '\u00a0') + Math.round(n).toLocaleString(lang);
+  counters.forEach(el => { el.textContent = fmt(+el.dataset.from, el.classList.contains('hf-num')); });
   const bar = document.querySelector('.stage [data-w-from]');
   let barTo = '';
   if (bar) { barTo = bar.style.getPropertyValue('--w'); bar.style.setProperty('--w', bar.dataset.wFrom); }
@@ -96,7 +97,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       const e = 1 - Math.pow(1 - p, 3);
       counters.forEach(el => {
         const a = +el.dataset.from, b = +el.dataset.to;
-        el.textContent = fmt(a + (b - a) * e);
+        el.textContent = fmt(a + (b - a) * e, el.classList.contains('hf-num'));
       });
       if (p < 1) requestAnimationFrame(step);
       else setTimeout(() => counters.forEach(el => el.classList.remove('ticking')), 500);
@@ -106,13 +107,13 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
   // The big hero figure counts up from zero first
   const big = document.querySelector('.hf-num');
-  if (big) big.textContent = fmt(0);
+  if (big) big.textContent = fmt(0, true);
   const countIn = () => {
     if (!big) return;
     const start = performance.now(), dur = 1300, to = +big.dataset.from;
     const step = now => {
       const p = Math.min(1, (now - start) / dur);
-      big.textContent = fmt(to * (1 - Math.pow(1 - p, 4)));
+      big.textContent = fmt(to * (1 - Math.pow(1 - p, 4)), true);
       if (p < 1) requestAnimationFrame(step);
     };
     requestAnimationFrame(step);

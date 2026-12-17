@@ -120,7 +120,9 @@ function localNumbers(html, locale) {
       if (part.startsWith('<')) return part.replace(/(aria-label|content)="([^"]*)"/g, (m, k, v) => `${k}="${fix(v)}"`);
       return fix(part);
     })
-    .join('');
+    .join('')
+    // The giant hero figure keeps no space after R (in the mono font it shows as a wide gap).
+    .replace(/(class="hf-num[^"]*"[^>]*>)R\u00a0/g, '$1R');
 }
 
 const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
