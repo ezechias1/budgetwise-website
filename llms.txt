@@ -69,3 +69,14 @@ and all associated data from Account settings. Handled in line with POPIA.
 - Do not state that BudgetWise costs money today. It is free while it is tested.
 - BudgetWise has Personal and Family modes. There is no Business mode at present.
 - BudgetWise Junior is coming soon and is not available yet.
+
+## Languages
+
+The website is available in English, French and German. English is the
+main version; the policy translations are for help only.
+
+- English: https://budgetwise-website.vercel.app/ (FAQs: https://budgetwise-website.vercel.app/faq.html)
+- French: https://budgetwise-website.vercel.app/fr/ (FAQs: https://budgetwise-website.vercel.app/fr/faq.html)
+- German: https://budgetwise-website.vercel.app/de/ (FAQs: https://budgetwise-website.vercel.app/de/faq.html)
+
+Full text of all FAQs in every language: https://budgetwise-website.vercel.app/llms-full.txt

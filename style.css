@@ -1,6 +1,9 @@
 /* BudgetWise marketing site · Version: night mode first
    Direction: steady, plain-spoken, a little warm. A kitchen-table budget:
    warm neutral surfaces, one green, figures set like a receipt total. */
+/* Geist, served from this site (Latin + accents only, so the files stay small) */
+@font-face{font-family:'Geist';font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/geist-latin-v1.woff2) format('woff2')}
+@font-face{font-family:'Geist Mono';font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/geist-mono-latin-v1.woff2) format('woff2')}
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 :root{
   --bg:#0a0b0b;
@@ -44,7 +47,7 @@
   --bg-raised:#efe9df;
   --text:#1f1b16;
   --text-2:#5e554a;
-  --text-muted:#7b7266;
+  --text-muted:#6b6357;
   --border:rgba(31,27,22,0.09);
   --border-strong:rgba(31,27,22,0.16);
   --green:#0f7a52;
@@ -304,6 +307,17 @@ html:not([data-theme="light"]) .hf-num,html:not([data-theme="light"]) .app-stat.
 .cta-content h2{font-family:var(--serif);font-size:clamp(2.5rem,5vw,4rem);font-weight:400;line-height:1;letter-spacing:-0.01em;margin-bottom:16px;color:var(--forest-text)}
 .cta-content p{color:var(--forest-text-2);margin-bottom:32px;font-size:1.125rem}
 
+.quick{padding:48px 0 24px}
+.quick-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.quick-item{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:24px}
+.quick-item h3{font-size:1.0625rem;font-weight:500;margin-bottom:8px;letter-spacing:-0.01em}
+.quick-item p{color:var(--text-2);font-size:0.9375rem;line-height:1.65}
+.quick-more{margin-top:24px;font-size:0.9375rem}
+.quick-more a{color:var(--green);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.quick-grid{grid-template-columns:1fr}.quick-item{padding:20px}}
+.footer-mini{display:flex;flex-wrap:wrap;gap:8px 24px;margin-bottom:24px}
+.footer-mini a{color:var(--text-2);font-size:0.9375rem;transition:color .15s var(--ease)}
+.footer-mini a:hover{color:var(--text)}
 .disclaimer{padding:24px 0 48px;color:var(--text-muted);font-size:0.875rem}
 .disclaimer p{max-width:720px}
 .disclaimer strong{font-weight:500;color:var(--text-2)}
@@ -313,7 +327,7 @@ html:not([data-theme="light"]) .hf-num,html:not([data-theme="light"]) .app-stat.
 .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-bottom:40px}
 .footer-brand p{color:var(--text-2);margin-top:12px;font-size:0.9375rem;max-width:280px}
 .footer-links{display:flex;flex-direction:column;gap:8px}
-.footer-links h4{font-weight:500;margin-bottom:4px;font-size:0.9375rem}
+.footer-links h4,.footer-h{font-weight:500;margin-bottom:4px;font-size:0.9375rem;line-height:1.6;letter-spacing:0}
 .footer-links a{color:var(--text-2);font-size:0.9375rem;transition:color .15s var(--ease)}
 .footer-links a:hover{color:var(--text)}
 .footer-bottom{padding-top:24px;border-top:1px solid var(--border);color:var(--text-muted);font-size:0.875rem}

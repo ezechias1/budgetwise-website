@@ -5,172 +5,253 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BudgetWise FAQs — Pricing, Safe to spend, Bills & Family</title>
   <meta name="description" content="Answers to common questions about BudgetWise: what it costs, how safe to spend and bill reminders work, how Family mode works, and how your data is kept safe.">
+  <!-- seo:head -->
   <link rel="canonical" href="https://budgetwise-website.vercel.app/faq.html">
-  <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://budgetwise-website.vercel.app/faq.html">
   <link rel="alternate" hreflang="fr" href="https://budgetwise-website.vercel.app/fr/faq.html">
   <link rel="alternate" hreflang="de" href="https://budgetwise-website.vercel.app/de/faq.html">
   <link rel="alternate" hreflang="x-default" href="https://budgetwise-website.vercel.app/faq.html">
-  <!-- /i18n:alternates -->
-  <meta name="theme-color" content="#161513">
-  <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="author" content="BudgetWise">
-
-  <!-- Open Graph -->
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="BudgetWise">
   <meta property="og:locale" content="en_ZA">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
   <meta property="og:url" content="https://budgetwise-website.vercel.app/faq.html">
-  <meta property="og:title" content="BudgetWise FAQs — Pricing, Safe to spend, Bills & Family">
+  <meta property="og:title" content="BudgetWise FAQs — Pricing, Safe to spend, Bills &amp; Family">
   <meta property="og:description" content="Answers to common questions about BudgetWise: what it costs, how safe to spend and bill reminders work, how Family mode works, and how your data is kept safe.">
-  <meta property="og:image:alt" content="The BudgetWise dashboard showing spending charts and savings goals">
-
-  <!-- Twitter -->
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="BudgetWise FAQs — Pricing, Safe to spend, Bills & Family">
+  <meta property="og:image" content="https://budgetwise-website.vercel.app/og/en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="BudgetWise FAQs — Pricing, Safe to spend, Bills &amp; Family">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BudgetWise FAQs — Pricing, Safe to spend, Bills &amp; Family">
   <meta name="twitter:description" content="Answers to common questions about BudgetWise: what it costs, how safe to spend and bill reminders work, how Family mode works, and how your data is kept safe.">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="legal.css">
-  <link rel="stylesheet" href="faq.css">
-  <link rel="icon" type="image/png" href="https://budget-wise-react.vercel.app/icons/icon-192.png">
-<script type="application/ld+json">
+  <meta name="twitter:image" content="https://budgetwise-website.vercel.app/og/en.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@graph": [
     {
-      "@type": "Question",
-      "name": "What is BudgetWise?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "BudgetWise is a budgeting app built for South Africa. It shows what's safe to spend until payday, after your bills and savings, reminds you before each bill goes off, and lets you budget together as a family. It works in any web browser and you can add it to your phone's home screen."
+      "@type": "Organization",
+      "@id": "https://budgetwise-website.vercel.app/#organization",
+      "name": "BudgetWise",
+      "url": "https://budgetwise-website.vercel.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://budgetwise-website.vercel.app/icons/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "email": "ezechiasmulamba@gmail.com",
+      "areaServed": "ZA",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "ezechiasmulamba@gmail.com",
+        "availableLanguage": [
+          "en"
+        ]
       }
     },
     {
-      "@type": "Question",
-      "name": "What does safe to spend mean?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It's the money you can spend until your next payday without coming up short. BudgetWise takes your income, then removes what you've already spent, the bills still to pay before payday, and what you still plan to save this month. Tap the number in the app to see how it's worked out."
-      }
+      "@type": "WebSite",
+      "@id": "https://budgetwise-website.vercel.app/#website",
+      "name": "BudgetWise",
+      "url": "https://budgetwise-website.vercel.app/",
+      "publisher": {
+        "@id": "https://budgetwise-website.vercel.app/#organization"
+      },
+      "inLanguage": [
+        "en-ZA",
+        "fr",
+        "de"
+      ]
     },
     {
-      "@type": "Question",
-      "name": "How do bill reminders work?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Add your bills and your payday on the Bills page. Your phone gets a reminder 2 days before each bill goes off, or 1 or 3 days if you choose that in your account. If a bill still isn't marked paid on the day, you get one more reminder. Allow notifications when the app asks, so the reminders can reach you."
-      }
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://budgetwise-website.vercel.app/faq.html#webpage",
+      "url": "https://budgetwise-website.vercel.app/faq.html",
+      "name": "BudgetWise FAQs — Pricing, Safe to spend, Bills & Family",
+      "description": "Answers to common questions about BudgetWise: what it costs, how safe to spend and bill reminders work, how Family mode works, and how your data is kept safe.",
+      "inLanguage": "en-ZA",
+      "isPartOf": {
+        "@id": "https://budgetwise-website.vercel.app/#website"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://budgetwise-website.vercel.app/og/en.png",
+        "width": 1200,
+        "height": 630
+      },
+      "dateModified": "2026-12-17",
+      "breadcrumb": {
+        "@id": "https://budgetwise-website.vercel.app/faq.html#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is BudgetWise?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "BudgetWise is a budgeting app built for South Africa. It shows what’s safe to spend until payday, after your bills and savings, reminds you before each bill goes off, and lets you budget together as a family. It works in any web browser and you can add it to your phone’s home screen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does safe to spend mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It’s the money you can spend until your next payday without coming up short. BudgetWise takes your income, then removes what you’ve already spent, the bills still to pay before payday, and what you still plan to save this month. Tap the number in the app to see how it’s worked out."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do bill reminders work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Add your bills and your payday on the Bills page. Your phone gets a reminder 2 days before each bill goes off, or 1 or 3 days if you choose that in your account. If a bill still isn’t marked paid on the day, you get one more reminder. Allow notifications when the app asks, so the reminders can reach you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is BudgetWise really free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Right now everything is free while we test BudgetWise in South Africa with a small group, and no card is needed. We plan to bring in Pro plans later (about R79 a month or R659 a year), and we will give you clear notice before anyone is charged."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are Personal and Family?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Personal is your own budget: safe to spend, bills, expenses, savings goals and spending limits. Family is for money you share with a partner or parent: you invite them with a code or link, share the bills you split, and see your income together. What you spend in Personal stays private. One tap switches between the two."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use BudgetWise on my phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes! BudgetWise is a Progressive Web App (PWA) that works on any device. You can install it on your phone's home screen for a native app-like experience. It works on Android, iOS, and desktop browsers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I scan receipts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On your dashboard, tap the \"Scan\" button next to \"Add Expense\". Take a photo of your receipt or upload an image, and BudgetWise will automatically extract the amount using OCR (optical character recognition) powered by Tesseract.js. You can then confirm and categorize the expense."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my financial data secure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Absolutely. Your data is stored securely on Supabase servers with encryption at rest and in transit. We use SSL/TLS encryption, row-level security on all database tables, and secure authentication. We never store your bank login credentials. See our Privacy Policy for full details."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I connect my bank account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can upload a statement file from your bank to bring in your transactions. This is in beta while we test it, and automatic bank syncing is still being tested too. We never ask for or store your online banking username or password."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I export my data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes! You can export your expense data as CSV or PDF at any time from the Expenses page. You can also use the backup/restore feature in your Account settings to download a full backup of all your data."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Family mode work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "One of you opens Family & invites and sends the invite code or link. The other person taps it, and you approve them as your partner or a parent. Then you choose which Personal bills you share, like rent. Nothing moves unless you tick it. Shared bills show for both of you, either of you can mark them paid, and both phones get the reminders. Safe to spend in Family uses your income together. You can leave a family at any time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is BudgetWise Junior available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not yet. BudgetWise Junior is coming soon. It will help you teach your children about money inside your Family account, with chores that earn pocket money, short lessons for their age, and save, spend and give jars. You set it up and you approve everything. We’ll share more when it’s ready."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I cancel my Pro subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is nothing to cancel at the moment — no subscriptions are being sold and nobody is being charged. Once paid plans launch you will be able to cancel anytime from your Account settings, and your data is always yours to export."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I delete all my data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Go to Account settings and use the \"Delete All My Data\" button. This will permanently delete all your expenses, goals, settings, and account data. This action cannot be undone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I contact support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For any questions, issues, or feedback, email us at ezechiasmulamba@gmail.com. We typically respond within 24 hours."
+          }
+        }
+      ]
     },
     {
-      "@type": "Question",
-      "name": "Is BudgetWise really free?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Right now everything is free while we test BudgetWise in South Africa with a small group, and no card is needed. We plan to bring in Pro plans later (about R79 a month or R659 a year), and we will give you clear notice before anyone is charged."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What are Personal and Family?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Personal is your own budget: safe to spend, bills, expenses, savings goals and spending limits. Family is for money you share with a partner or parent: you invite them with a code or link, share the bills you split, and see your income together. What you spend in Personal stays private. One tap switches between the two."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I use BudgetWise on my phone?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes! BudgetWise is a Progressive Web App (PWA) that works on any device. You can install it on your phone's home screen for a native app-like experience. It works on Android, iOS, and desktop browsers."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I scan receipts?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "On your dashboard, tap the \"Scan\" button next to \"Add Expense\". Take a photo of your receipt or upload an image, and BudgetWise will automatically extract the amount using OCR (optical character recognition) powered by Tesseract.js. You can then confirm and categorize the expense."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is my financial data secure?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Absolutely. Your data is stored securely on Supabase servers with encryption at rest and in transit. We use SSL/TLS encryption, row-level security on all database tables, and secure authentication. We never store your bank login credentials. See our Privacy Policy for full details."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I connect my bank account?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "You can upload a statement file from your bank to bring in your transactions. This is in beta while we test it, and automatic bank syncing is still being tested too. We never ask for or store your online banking username or password."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I export my data?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes! You can export your expense data as CSV or PDF at any time from the Expenses page. You can also use the backup/restore feature in your Account settings to download a full backup of all your data."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How does Family mode work?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "One of you opens Family & invites and sends the invite code or link. The other person taps it, and you approve them as your partner or a parent. Then you choose which Personal bills you share, like rent. Nothing moves unless you tick it. Shared bills show for both of you, either of you can mark them paid, and both phones get the reminders. Safe to spend in Family uses your income together. You can leave a family at any time."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is BudgetWise Junior available?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Not yet. BudgetWise Junior is coming soon. It will help you teach your children about money inside your Family account, with chores that earn pocket money, short lessons for their age, and save, spend and give jars. You set it up and you approve everything. We'll share more when it's ready."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I cancel my Pro subscription?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "There is nothing to cancel at the moment — no subscriptions are being sold and nobody is being charged. Once paid plans launch you will be able to cancel anytime from your Account settings, and your data is always yours to export."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I delete all my data?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Go to Account settings and use the \"Delete All My Data\" button. This will permanently delete all your expenses, goals, settings, and account data. This action cannot be undone."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I contact support?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "For any questions, issues, or feedback, email us at ezechiasmulamba@gmail.com . We typically respond within 24 hours."
-      }
+      "@type": "BreadcrumbList",
+      "@id": "https://budgetwise-website.vercel.app/faq.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "BudgetWise",
+          "item": "https://budgetwise-website.vercel.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Frequently Asked Questions",
+          "item": "https://budgetwise-website.vercel.app/faq.html"
+        }
+      ]
     }
   ]
 }
 </script>
+  <!-- /seo:head -->
+  <meta name="theme-color" content="#161513">
+  <meta name="author" content="BudgetWise">
+  <link rel="preload" href="/fonts/geist-latin-v1.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="legal.css">
+  <link rel="stylesheet" href="faq.css">
 </head>
 <body>
   <nav class="navbar">
     <div class="container nav-container">
-      <a href="index.html" class="logo">
-        <img src="https://budget-wise-react.vercel.app/icons/icon-192.png" alt="BudgetWise" width="36" height="36">
+      <a href="./" class="logo">
+        <img src="/icons/logo-72.png" alt="" width="36" height="36">
         <span>BudgetWise</span>
       </a>
       <div class="nav-right">
@@ -194,151 +275,151 @@
 
         <div class="faq-list">
           <div class="faq-item">
-            <button class="faq-question">
+            <h2 class="faq-h"><button class="faq-question" id="faq-q1" aria-expanded="false" aria-controls="faq-a1">
               <span>What is BudgetWise?</span>
               <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-            <div class="faq-answer">
+            </button></h2>
+            <div class="faq-answer" id="faq-a1" role="region" aria-labelledby="faq-q1">
               <p>BudgetWise is a budgeting app built for South Africa. It shows what&rsquo;s safe to spend until payday, after your bills and savings, reminds you before each bill goes off, and lets you budget together as a family. It works in any web browser and you can add it to your phone&rsquo;s home screen.</p>
             </div>
           </div>
 
           <div class="faq-item">
-            <button class="faq-question">
+            <h2 class="faq-h"><button class="faq-question" id="faq-q2" aria-expanded="false" aria-controls="faq-a2">
               <span>What does safe to spend mean?</span>
               <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-            <div class="faq-answer">
+            </button></h2>
+            <div class="faq-answer" id="faq-a2" role="region" aria-labelledby="faq-q2">
               <p>It&rsquo;s the money you can spend until your next payday without coming up short. BudgetWise takes your income, then removes what you&rsquo;ve already spent, the bills still to pay before payday, and what you still plan to save this month. Tap the number in the app to see how it&rsquo;s worked out.</p>
             </div>
           </div>
 
           <div class="faq-item">
-            <button class="faq-question">
+            <h2 class="faq-h"><button class="faq-question" id="faq-q3" aria-expanded="false" aria-controls="faq-a3">
               <span>How do bill reminders work?</span>
               <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-            <div class="faq-answer">
+            </button></h2>
+            <div class="faq-answer" id="faq-a3" role="region" aria-labelledby="faq-q3">
               <p>Add your bills and your payday on the Bills page. Your phone gets a reminder 2 days before each bill goes off, or 1 or 3 days if you choose that in your account. If a bill still isn&rsquo;t marked paid on the day, you get one more reminder. Allow notifications when the app asks, so the reminders can reach you.</p>
             </div>
           </div>
 
 
           <div class="faq-item">
-            <button class="faq-question">
+            <h2 class="faq-h"><button class="faq-question" id="faq-q4" aria-expanded="false" aria-controls="faq-a4">
               <span>Is BudgetWise really free?</span>
               <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-            <div class="faq-answer">
+            </button></h2>
+            <div class="faq-answer" id="faq-a4" role="region" aria-labelledby="faq-q4">
               <p>Yes. Right now everything is free while we test BudgetWise in South Africa with a small group, and no card is needed. We plan to bring in Pro plans later (about R79 a month or R659 a year), and we will give you clear notice before anyone is charged.</p>
             </div>
           </div>
 
           <div class="faq-item">
-            <button class="faq-question">
+            <h2 class="faq-h"><button class="faq-question" id="faq-q5" aria-expanded="false" aria-controls="faq-a5">
               <span>What are Personal and Family?</span>
               <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-            <div class="faq-answer">
+            </button></h2>
+            <div class="faq-answer" id="faq-a5" role="region" aria-labelledby="faq-q5">
               <p>Personal is your own budget: safe to spend, bills, expenses, savings goals and spending limits. Family is for money you share with a partner or parent: you invite them with a code or link, share the bills you split, and see your income together. What you spend in Personal stays private. One tap switches between the two.</p>
             </div>
           </div>
 
           <div class="faq-item">
-            <button class="faq-question">
+            <h2 class="faq-h"><button class="faq-question" id="faq-q6" aria-expanded="false" aria-controls="faq-a6">
               <span>Can I use BudgetWise on my phone?</span>
               <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-            <div class="faq-answer">
+            </button></h2>
+            <div class="faq-answer" id="faq-a6" role="region" aria-labelledby="faq-q6">
               <p>Yes! BudgetWise is a Progressive Web App (PWA) that works on any device. You can install it on your phone's home screen for a native app-like experience. It works on Android, iOS, and desktop browsers.</p>
             </div>
           </div>
 
           <div class="faq-item">
-            <button class="faq-question">
+            <h2 class="faq-h"><button class="faq-question" id="faq-q7" aria-expanded="false" aria-controls="faq-a7">
               <span>How do I scan receipts?</span>
               <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-            <div class="faq-answer">
+            </button></h2>
+            <div class="faq-answer" id="faq-a7" role="region" aria-labelledby="faq-q7">
               <p>On your dashboard, tap the "Scan" button next to "Add Expense". Take a photo of your receipt or upload an image, and BudgetWise will automatically extract the amount using OCR (optical character recognition) powered by Tesseract.js. You can then confirm and categorize the expense.</p>
             </div>
           </div>
 
           <div class="faq-item">
-            <button class="faq-question">
+            <h2 class="faq-h"><button class="faq-question" id="faq-q8" aria-expanded="false" aria-controls="faq-a8">
               <span>Is my financial data secure?</span>
               <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-            <div class="faq-answer">
+            </button></h2>
+            <div class="faq-answer" id="faq-a8" role="region" aria-labelledby="faq-q8">
               <p>Absolutely. Your data is stored securely on Supabase servers with encryption at rest and in transit. We use SSL/TLS encryption, row-level security on all database tables, and secure authentication. We never store your bank login credentials. See our <a href="privacy.html">Privacy Policy</a> for full details.</p>
             </div>
           </div>
 
           <div class="faq-item">
-            <button class="faq-question">
+            <h2 class="faq-h"><button class="faq-question" id="faq-q9" aria-expanded="false" aria-controls="faq-a9">
               <span>Can I connect my bank account?</span>
               <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-            <div class="faq-answer">
+            </button></h2>
+            <div class="faq-answer" id="faq-a9" role="region" aria-labelledby="faq-q9">
               <p>You can upload a statement file from your bank to bring in your transactions. This is in beta while we test it, and automatic bank syncing is still being tested too. We never ask for or store your online banking username or password.</p>
             </div>
           </div>
 
           <div class="faq-item">
-            <button class="faq-question">
+            <h2 class="faq-h"><button class="faq-question" id="faq-q10" aria-expanded="false" aria-controls="faq-a10">
               <span>Can I export my data?</span>
               <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-            <div class="faq-answer">
+            </button></h2>
+            <div class="faq-answer" id="faq-a10" role="region" aria-labelledby="faq-q10">
               <p>Yes! You can export your expense data as CSV or PDF at any time from the Expenses page. You can also use the backup/restore feature in your Account settings to download a full backup of all your data.</p>
             </div>
           </div>
 
           <div class="faq-item">
-            <button class="faq-question">
+            <h2 class="faq-h"><button class="faq-question" id="faq-q11" aria-expanded="false" aria-controls="faq-a11">
               <span>How does Family mode work?</span>
               <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-            <div class="faq-answer">
+            </button></h2>
+            <div class="faq-answer" id="faq-a11" role="region" aria-labelledby="faq-q11">
               <p>One of you opens Family &amp; invites and sends the invite code or link. The other person taps it, and you approve them as your partner or a parent. Then you choose which Personal bills you share, like rent. Nothing moves unless you tick it. Shared bills show for both of you, either of you can mark them paid, and both phones get the reminders. Safe to spend in Family uses your income together. You can leave a family at any time.</p>
             </div>
           </div>
           <div class="faq-item">
-            <button class="faq-question">
+            <h2 class="faq-h"><button class="faq-question" id="faq-q12" aria-expanded="false" aria-controls="faq-a12">
               <span>Is BudgetWise Junior available?</span>
               <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-            <div class="faq-answer">
+            </button></h2>
+            <div class="faq-answer" id="faq-a12" role="region" aria-labelledby="faq-q12">
               <p>Not yet. BudgetWise Junior is coming soon. It will help you teach your children about money inside your Family account, with chores that earn pocket money, short lessons for their age, and save, spend and give jars. You set it up and you approve everything. We&rsquo;ll share more when it&rsquo;s ready.</p>
             </div>
           </div>
 
           <div class="faq-item">
-            <button class="faq-question">
+            <h2 class="faq-h"><button class="faq-question" id="faq-q13" aria-expanded="false" aria-controls="faq-a13">
               <span>How do I cancel my Pro subscription?</span>
               <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-            <div class="faq-answer">
+            </button></h2>
+            <div class="faq-answer" id="faq-a13" role="region" aria-labelledby="faq-q13">
               <p>There is nothing to cancel at the moment — no subscriptions are being sold and nobody is being charged. Once paid plans launch you will be able to cancel anytime from your Account settings, and your data is always yours to export.</p>
             </div>
           </div>
 
           <div class="faq-item">
-            <button class="faq-question">
+            <h2 class="faq-h"><button class="faq-question" id="faq-q14" aria-expanded="false" aria-controls="faq-a14">
               <span>Can I delete all my data?</span>
               <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-            <div class="faq-answer">
+            </button></h2>
+            <div class="faq-answer" id="faq-a14" role="region" aria-labelledby="faq-q14">
               <p>Yes. Go to Account settings and use the "Delete All My Data" button. This will permanently delete all your expenses, goals, settings, and account data. This action cannot be undone.</p>
             </div>
           </div>
 
           <div class="faq-item">
-            <button class="faq-question">
+            <h2 class="faq-h"><button class="faq-question" id="faq-q15" aria-expanded="false" aria-controls="faq-a15">
               <span>How do I contact support?</span>
               <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-            <div class="faq-answer">
+            </button></h2>
+            <div class="faq-answer" id="faq-a15" role="region" aria-labelledby="faq-q15">
               <p>For any questions, issues, or feedback, email us at <a href="mailto:ezechiasmulamba@gmail.com">ezechiasmulamba@gmail.com</a>. We typically respond within 24 hours.</p>
             </div>
           </div>
@@ -349,6 +430,13 @@
 
   <footer class="footer">
     <div class="container">
+      <nav class="footer-mini" aria-label="Footer">
+        <a href="./">BudgetWise</a>
+        <a href="faq.html">FAQs</a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="terms.html">Terms of service</a>
+        <a href="https://budget-wise-react.vercel.app" target="_blank" rel="noopener">Open app</a>
+      </nav>
       <div class="footer-bottom" style="border:none;padding:0">
         <p>&copy; 2026 BudgetWise. All rights reserved.</p>
       </div>
@@ -359,10 +447,16 @@
   <script>
     document.querySelectorAll('.faq-question').forEach(btn => {
       btn.addEventListener('click', () => {
-        const item = btn.parentElement;
+        const item = btn.closest('.faq-item');
         const isOpen = item.classList.contains('open');
-        document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
-        if (!isOpen) item.classList.add('open');
+        document.querySelectorAll('.faq-item.open').forEach(el => {
+          el.classList.remove('open');
+          el.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+        });
+        if (!isOpen) {
+          item.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+        }
       });
     });
   </script>

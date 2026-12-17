@@ -4,38 +4,32 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BudgetWise — Ce que vous pouvez dépenser jusqu’à la paie</title>
-  <meta name="description" content="Voyez ce que vous pouvez dépenser jusqu’à la paie, une fois vos factures et votre épargne mises de côté, recevez un rappel avant chaque prélèvement et gérez votre budget en famille. Gratuit pendant nos tests en Afrique du Sud.">
+  <meta name="description" content="Voyez ce que vous pouvez dépenser jusqu’à la paie, recevez un rappel avant chaque facture et gérez votre budget en famille. Gratuit pendant nos tests.">
+  <!-- seo:head -->
   <link rel="canonical" href="https://budgetwise-website.vercel.app/fr/">
-  <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://budgetwise-website.vercel.app/">
   <link rel="alternate" hreflang="fr" href="https://budgetwise-website.vercel.app/fr/">
   <link rel="alternate" hreflang="de" href="https://budgetwise-website.vercel.app/de/">
   <link rel="alternate" hreflang="x-default" href="https://budgetwise-website.vercel.app/">
-  <!-- /i18n:alternates -->
-  <meta name="theme-color" content="#161513">
-  <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="author" content="BudgetWise">
-
-  <!-- Open Graph -->
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="BudgetWise">
   <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_ZA">
+  <meta property="og:locale:alternate" content="de_DE">
   <meta property="og:url" content="https://budgetwise-website.vercel.app/fr/">
   <meta property="og:title" content="BudgetWise — Ce que vous pouvez dépenser jusqu’à la paie">
-  <meta property="og:description" content="Voyez ce que vous pouvez dépenser jusqu’à la paie, une fois vos factures et votre épargne mises de côté, recevez un rappel avant chaque prélèvement et gérez votre budget en famille. Gratuit pendant nos tests en Afrique du Sud.">
-  
-  <!-- Twitter -->
-  <meta name="twitter:card" content="summary">
+  <meta property="og:description" content="Voyez ce que vous pouvez dépenser jusqu’à la paie, recevez un rappel avant chaque facture et gérez votre budget en famille. Gratuit pendant nos tests.">
+  <meta property="og:image" content="https://budgetwise-website.vercel.app/og/fr.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="BudgetWise — Ce que vous pouvez dépenser jusqu’à la paie">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="BudgetWise — Ce que vous pouvez dépenser jusqu’à la paie">
-  <meta name="twitter:description" content="Voyez ce que vous pouvez dépenser jusqu’à la paie, une fois vos factures et votre épargne mises de côté, recevez un rappel avant chaque prélèvement et gérez votre budget en famille. Gratuit pendant nos tests en Afrique du Sud.">
-
-  <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion')</script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/style.css">
-  <link rel="icon" type="image/png" href="https://budget-wise-react.vercel.app/icons/icon-192.png">
-<script type="application/ld+json">
+  <meta name="twitter:description" content="Voyez ce que vous pouvez dépenser jusqu’à la paie, recevez un rappel avant chaque facture et gérez votre budget en famille. Gratuit pendant nos tests.">
+  <meta name="twitter:image" content="https://budgetwise-website.vercel.app/og/fr.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -43,45 +37,77 @@
       "@type": "Organization",
       "@id": "https://budgetwise-website.vercel.app/#organization",
       "name": "BudgetWise",
-      "url": "https://budgetwise-website.vercel.app",
-      "logo": "https://budget-wise-react.vercel.app/icons/icon-512.png",
+      "url": "https://budgetwise-website.vercel.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://budgetwise-website.vercel.app/icons/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
       "email": "ezechiasmulamba@gmail.com",
       "areaServed": "ZA",
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "contactType": "customer support",
-          "email": "ezechiasmulamba@gmail.com",
-          "availableLanguage": [
-            "en"
-          ]
-        }
-      ]
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "ezechiasmulamba@gmail.com",
+        "availableLanguage": [
+          "en"
+        ]
+      }
     },
     {
       "@type": "WebSite",
-      "@id": "https://budgetwise-website.vercel.app/fr/#website",
-      "url": "https://budgetwise-website.vercel.app",
+      "@id": "https://budgetwise-website.vercel.app/#website",
       "name": "BudgetWise",
+      "url": "https://budgetwise-website.vercel.app/",
       "publisher": {
         "@id": "https://budgetwise-website.vercel.app/#organization"
       },
-      "inLanguage": "fr"
+      "inLanguage": [
+        "en-ZA",
+        "fr",
+        "de"
+      ]
     },
     {
-      "@type": "SoftwareApplication",
+      "@type": "WebPage",
+      "@id": "https://budgetwise-website.vercel.app/fr/#webpage",
+      "url": "https://budgetwise-website.vercel.app/fr/",
+      "name": "BudgetWise — Ce que vous pouvez dépenser jusqu’à la paie",
+      "description": "Voyez ce que vous pouvez dépenser jusqu’à la paie, recevez un rappel avant chaque facture et gérez votre budget en famille. Gratuit pendant nos tests.",
+      "inLanguage": "fr",
+      "isPartOf": {
+        "@id": "https://budgetwise-website.vercel.app/#website"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://budgetwise-website.vercel.app/og/fr.png",
+        "width": 1200,
+        "height": 630
+      },
+      "dateModified": "2026-12-17",
+      "about": {
+        "@id": "https://budgetwise-website.vercel.app/#app"
+      }
+    },
+    {
+      "@type": "WebApplication",
       "@id": "https://budgetwise-website.vercel.app/#app",
       "name": "BudgetWise",
-      "applicationCategory": "FinanceApplication",
-      "applicationSubCategory": "Budget et finances personnelles",
-      "operatingSystem": "Web browser, Android, iOS (Progressive Web App)",
       "url": "https://budget-wise-react.vercel.app",
       "installUrl": "https://budget-wise-react.vercel.app",
-      "inLanguage": "fr",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "Budget et finances personnelles",
+      "operatingSystem": "Web, Android, iOS",
+      "description": "BudgetWise est une app de budget pour l’Afrique du Sud. Elle montre ce que vous pouvez dépenser jusqu’à la paie une fois les factures et l’épargne mises de côté, envoie un rappel avant chaque prélèvement, lit vos tickets de caisse et permet à un foyer de gérer son budget ensemble en mode Famille. BudgetWise Junior, pour apprendre l’argent aux enfants, arrive bientôt.",
+      "inLanguage": "en",
+      "countriesSupported": "ZA",
+      "isAccessibleForFree": true,
+      "image": "https://budgetwise-website.vercel.app/icons/icon-512.png",
+      "screenshot": "https://budgetwise-website.vercel.app/og/fr.png",
       "publisher": {
         "@id": "https://budgetwise-website.vercel.app/#organization"
       },
-      "description": "BudgetWise est une app de budget pour l’Afrique du Sud. Elle montre ce que vous pouvez dépenser jusqu’à la paie une fois les factures et l’épargne mises de côté, envoie un rappel avant chaque prélèvement, lit vos tickets de caisse et permet à un foyer de gérer son budget ensemble en mode Famille. BudgetWise Junior, pour apprendre l’argent aux enfants, arrive bientôt.",
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -106,13 +132,22 @@
   ]
 }
 </script>
+  <!-- /seo:head -->
+  <meta name="theme-color" content="#161513">
+  <meta name="author" content="BudgetWise">
+  <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion')</script>
+  <link rel="preload" href="/fonts/geist-latin-v1.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/style.css">
 </head>
 <body>
   <!-- Navbar -->
   <nav class="navbar">
     <div class="container nav-container">
-      <a href="#" class="logo">
-        <img src="https://budget-wise-react.vercel.app/icons/icon-192.png" alt="BudgetWise" width="36" height="36">
+      <a href="./" class="logo">
+        <img src="/icons/logo-72.png" alt="" width="36" height="36">
         <span>BudgetWise</span>
       </a>
       <ul class="nav-links">
@@ -129,13 +164,15 @@
           <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
           <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         </button>
-        <a href="https://budget-wise-react.vercel.app" class="btn btn-primary nav-cta" target="_blank">Ouvrir l’app</a>
+        <a href="https://budget-wise-react.vercel.app" class="btn btn-primary nav-cta" target="_blank" rel="noopener">Ouvrir l’app</a>
       </div>
       <button class="mobile-menu-btn" aria-label="Menu">
         <span></span><span></span><span></span>
       </button>
     </div>
   </nav>
+
+  <main id="main">
 
   <!-- Hero -->
   <section class="hero">
@@ -144,7 +181,7 @@
         <h1>Ce que vous pouvez dépenser jusqu’à la <em>paie</em></h1>
         <p>BudgetWise part de votre revenu, puis retire ce que vous avez dépensé, les factures encore à venir et ce que vous voulez épargner. Ce qui reste, vous pouvez le dépenser.</p>
         <div class="hero-actions">
-          <a href="https://budget-wise-react.vercel.app" class="btn btn-primary btn-lg" target="_blank">Ouvrir l’app</a>
+          <a href="https://budget-wise-react.vercel.app" class="btn btn-primary btn-lg" target="_blank" rel="noopener">Ouvrir l’app</a>
           <a href="#features" class="btn btn-outline btn-lg">Voir comment ça marche</a>
         </div>
         <p class="hero-note">Gratuit pendant nos tests en Afrique du Sud. Aucune carte demandée</p>
@@ -161,7 +198,7 @@
       <div class="stage">
         <div class="app-window">
           <aside class="app-side">
-            <div class="app-brand"><img src="https://budget-wise-react.vercel.app/icons/icon-192.png" alt="">BudgetWise</div>
+            <div class="app-brand"><img src="/icons/logo-72.png" alt="" width="20" height="20">BudgetWise</div>
             <div class="app-switch"><span class="mode-dot personal"></span>Personnel</div>
             <ul class="app-nav"><li class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v9H3zM14 3h7v5h-7zM14 12h7v9h-7zM3 16h7v5H3z"/></svg>Aperçu</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>Dépenses</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Factures</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg>Épargne</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0012 3z"/></svg>Conseils</li></ul>
           </aside>
@@ -270,11 +307,11 @@
           <div class="show-visual">
             <div class="sv-notes">
               <div class="sv-note">
-                <img src="https://budget-wise-react.vercel.app/icons/icon-192.png" alt="">
+                <img src="/icons/logo-72.png" alt="" width="24" height="24">
                 <div><span class="sv-app">BudgetWise · maintenant</span><strong>Votre loyer est dû dans 2 jours</strong><span>R 4 200 le vendredi 1er janvier.</span></div>
               </div>
               <div class="sv-note faint">
-                <img src="https://budget-wise-react.vercel.app/icons/icon-192.png" alt="">
+                <img src="/icons/logo-72.png" alt="" width="24" height="24">
                 <div><span class="sv-app">BudgetWise · 9:00</span><strong>Salle de sport à payer aujourd’hui</strong><span>R 459. Pas encore marquée payée.</span></div>
               </div>
             </div>
@@ -462,7 +499,7 @@
             <li class="included">Enregistrer en PDF</li>
             <li class="included">Thème sombre et clair</li>
           </ul>
-          <a href="https://budget-wise-react.vercel.app" class="btn btn-outline btn-block" target="_blank">Commencer</a>
+          <a href="https://budget-wise-react.vercel.app" class="btn btn-outline btn-block" target="_blank" rel="noopener">Commencer</a>
         </div>
         <div class="pricing-card featured">
           <div class="pricing-header">
@@ -481,7 +518,7 @@
             <li class="included">Assistance prioritaire</li>
             <li class="included">1 mois d’essai gratuit</li>
           </ul>
-          <a href="https://budget-wise-react.vercel.app" class="btn btn-primary btn-block" target="_blank">Essayer gratuitement</a>
+          <a href="https://budget-wise-react.vercel.app" class="btn btn-primary btn-block" target="_blank" rel="noopener">Essayer gratuitement</a>
         </div>
         <div class="pricing-card">
           <div class="pricing-header">
@@ -496,9 +533,37 @@
             <li class="included">Les nouvelles fonctions dès leur sortie</li>
             <li class="included">Assistance prioritaire</li>
           </ul>
-          <a href="https://budget-wise-react.vercel.app" class="btn btn-outline btn-block" target="_blank">Essayer gratuitement</a>
+          <a href="https://budget-wise-react.vercel.app" class="btn btn-outline btn-block" target="_blank" rel="noopener">Essayer gratuitement</a>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- Quick answers -->
+  <section id="questions" class="quick">
+    <div class="container">
+      <div class="section-header">
+        <h2>Réponses rapides</h2>
+      </div>
+      <div class="quick-grid">
+        <div class="quick-item">
+          <h3>Qu’est-ce que BudgetWise ?</h3>
+          <p>BudgetWise est une app de budget conçue pour l’Afrique du Sud. Elle montre ce que vous pouvez dépenser jusqu’à la paie, une fois vos factures et votre épargne mises de côté, vous rappelle chaque facture avant le prélèvement et vous permet de gérer le budget en famille. Elle fonctionne dans tout navigateur web et vous pouvez l’ajouter à l’écran d’accueil de votre téléphone.</p>
+        </div>
+        <div class="quick-item">
+          <h3>Que veut dire « disponible à dépenser » ?</h3>
+          <p>C’est l’argent que vous pouvez dépenser jusqu’à votre prochaine paie sans vous retrouver à court. BudgetWise part de votre revenu, puis retire ce que vous avez déjà dépensé, les factures à payer avant la paie et ce que vous comptez encore épargner ce mois-ci. Touchez le chiffre dans l’app pour voir comment il est calculé.</p>
+        </div>
+        <div class="quick-item">
+          <h3>BudgetWise est-il vraiment gratuit ?</h3>
+          <p>Oui. Pour l’instant tout est gratuit, le temps de tester BudgetWise en Afrique du Sud avec un petit groupe, et aucune carte n’est demandée. Nous prévoyons des formules Pro plus tard (environ R 79 par mois ou R 659 par an), et nous vous préviendrons clairement avant toute facturation.</p>
+        </div>
+        <div class="quick-item">
+          <h3>Comment fonctionnent les rappels de factures ?</h3>
+          <p>Ajoutez vos factures et votre jour de paie sur la page Factures. Votre téléphone reçoit un rappel 2 jours avant chaque prélèvement, ou 1 ou 3 jours si vous le choisissez dans votre compte. Si une facture n’est toujours pas marquée payée le jour même, vous recevez un dernier rappel. Autorisez les notifications quand l’app le demande, pour que les rappels vous parviennent.</p>
+        </div>
+      </div>
+      <p class="quick-more"><a href="faq.html">Toutes les questions et réponses</a></p>
     </div>
   </section>
 
@@ -509,7 +574,7 @@
       <div class="cta-content">
         <h2>Commencez par ce mois-ci</h2>
         <p>Ajoutez votre revenu, votre jour de paie et vos factures. BudgetWise vous montre tout de suite ce que vous pouvez dépenser.</p>
-        <a href="https://budget-wise-react.vercel.app" class="btn btn-light btn-lg" target="_blank">Ouvrir l’app</a>
+        <a href="https://budget-wise-react.vercel.app" class="btn btn-light btn-lg" target="_blank" rel="noopener">Ouvrir l’app</a>
       </div>
       </div>
     </div>
@@ -523,32 +588,34 @@
   </section>
 
   <!-- Footer -->
+  </main>
+
   <footer class="footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a href="#" class="logo">
-            <img src="https://budget-wise-react.vercel.app/icons/icon-192.png" alt="BudgetWise" width="32" height="32">
+          <a href="./" class="logo">
+            <img src="/icons/logo-72.png" alt="" width="32" height="32">
             <span>BudgetWise</span>
           </a>
           <p>Ce que vous pouvez dépenser jusqu’à la paie.</p>
         </div>
         <div class="footer-links">
-          <h4>Produit</h4>
+          <h2 class="footer-h">Produit</h2>
           <a href="#features">Fonctions</a>
           <a href="#accounts">Famille</a>
           <a href="#pricing">Tarifs</a>
         </div>
         <div class="footer-links">
-          <h4>Mentions légales</h4>
+          <h2 class="footer-h">Mentions légales</h2>
           <a href="privacy.html">Politique de confidentialité</a>
           <a href="terms.html">Conditions d’utilisation</a>
           <a href="faq.html">FAQ</a>
         </div>
         <div class="footer-links">
-          <h4>Contact</h4>
+          <h2 class="footer-h">Contact</h2>
           <a href="mailto:ezechiasmulamba@gmail.com">ezechiasmulamba@gmail.com</a>
-          <a href="https://budget-wise-react.vercel.app" target="_blank">Ouvrir l’app</a>
+          <a href="https://budget-wise-react.vercel.app" target="_blank" rel="noopener">Ouvrir l’app</a>
         </div>
       </div>
       <div class="footer-bottom">
