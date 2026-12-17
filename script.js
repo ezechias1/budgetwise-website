@@ -12,6 +12,20 @@ if (themeToggle) {
   });
 }
 
+// ===== Language switch =====
+// Remember the language a visitor picks, so the next visit opens in it.
+document.querySelectorAll('a[data-lang]').forEach(link => {
+  link.addEventListener('click', () => {
+    document.cookie = 'bw_lang=' + link.dataset.lang + '; path=/; max-age=31536000; SameSite=Lax';
+  });
+});
+// Close the language list when tapping anywhere else
+document.addEventListener('click', e => {
+  document.querySelectorAll('.lang-switch[open]').forEach(d => {
+    if (!d.contains(e.target)) d.removeAttribute('open');
+  });
+});
+
 // ===== Mobile menu toggle =====
 const menuBtn = document.querySelector('.mobile-menu-btn');
 const navLinks = document.querySelector('.nav-links');
@@ -63,7 +77,11 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
   // Figures start at their pre-receipt values, then count to the real ones
   const counters = [...document.querySelectorAll('.stage [data-from], .hf-num')];
-  const fmt = n => 'R' + Math.round(n).toLocaleString('en-US');
+  // Numbers follow the page language: R8,148 in English, R 8 148 in French, R 8.148 in German
+  const lang = document.documentElement.lang || 'en';
+  const fmt = lang.startsWith('en')
+    ? n => 'R' + Math.round(n).toLocaleString('en-US')
+    : n => 'R\u00a0' + Math.round(n).toLocaleString(lang);
   counters.forEach(el => { el.textContent = fmt(+el.dataset.from); });
   const bar = document.querySelector('.stage [data-w-from]');
   let barTo = '';
