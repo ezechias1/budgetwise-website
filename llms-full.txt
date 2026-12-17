@@ -56,8 +56,7 @@ banking usernames or passwords.
 
 Data is stored on Supabase with encryption in transit and at rest, and
 row-level security. The app is hosted on Vercel and uses Vercel Web Analytics
-and Speed Insights for aggregate usage; Google Analytics runs on the public
-marketing and policy pages. Users can export their data or delete their account
+and Speed Insights for aggregate usage. This website itself has no analytics. Users can export their data or delete their account
 and all associated data from Account settings. Handled in line with POPIA.
 
 - Privacy Policy: https://budgetwise-website.vercel.app/privacy.html
@@ -109,7 +108,7 @@ Yes! BudgetWise is a Progressive Web App (PWA) that works on any device. You can
 
 ### How do I scan receipts?
 
-On your dashboard, tap the "Scan" button next to "Add Expense". Take a photo of your receipt or upload an image, and BudgetWise will automatically extract the amount using OCR (optical character recognition) powered by Tesseract.js. You can then confirm and categorize the expense.
+On the Overview page, tap "Scan" next to "Add Expense". Take a photo of your receipt or pick one from your phone. BudgetWise reads the total, the shop name and the date with Tesseract.js, right on your device, so the photo is not uploaded. A new expense opens with those filled in. Check them, pick a category and save.
 
 ### Is my financial data secure?
 
@@ -121,7 +120,7 @@ You can upload a statement file from your bank to bring in your transactions. Th
 
 ### Can I export my data?
 
-Yes! You can export your expense data as CSV or PDF at any time from the Expenses page. You can also use the backup/restore feature in your Account settings to download a full backup of all your data.
+Yes. On the Expenses page, tap "Export CSV" to download a spreadsheet file, or "Export PDF" to open a print view you can save as a PDF. Both cover the month you are looking at, with any search or category filter you set. For a copy of all your data, go to Account (under More on a phone) and tap "Backup All Data". You get one file to keep. "Restore from Backup" brings back your settings, expenses and savings goals from that file.
 
 ### How does Family mode work?
 
@@ -173,7 +172,7 @@ Oui ! BudgetWise est une application web progressive (PWA) qui fonctionne sur to
 
 ### Comment numériser un ticket de caisse ?
 
-Sur votre tableau de bord, touchez le bouton « Numériser » à côté de « Ajouter une dépense ». Prenez votre ticket en photo ou importez une image, et BudgetWise en extrait automatiquement le montant grâce à la reconnaissance de texte (OCR) de Tesseract.js. Vous pouvez ensuite confirmer la dépense et choisir sa catégorie.
+Sur la page Aperçu, touchez « Numériser » à côté de « Ajouter une dépense ». Prenez votre ticket en photo ou choisissez-en une sur votre téléphone. BudgetWise lit le total, le nom du magasin et la date grâce à Tesseract.js, directement sur votre appareil : la photo n’est pas envoyée. Une nouvelle dépense s’ouvre avec ces informations. Vérifiez-les, choisissez une catégorie et enregistrez.
 
 ### Mes données financières sont-elles en sécurité ?
 
@@ -185,7 +184,7 @@ Vous pouvez importer un fichier de relevé de votre banque pour ajouter vos opé
 
 ### Puis-je exporter mes données ?
 
-Oui ! Vous pouvez exporter vos dépenses en CSV ou en PDF à tout moment depuis la page Dépenses. Vous pouvez aussi utiliser la sauvegarde et restauration dans les réglages de votre compte pour télécharger une copie complète de toutes vos données.
+Oui. Sur la page Dépenses, touchez « Exporter en CSV » pour télécharger un fichier tableur, ou « Exporter en PDF » pour ouvrir une vue d’impression à enregistrer en PDF. Les deux portent sur le mois affiché, avec la recherche ou le filtre de catégorie que vous avez choisi. Pour une copie de toutes vos données, allez dans Compte (sous Plus sur un téléphone) et touchez « Sauvegarder toutes les données ». Vous obtenez un fichier à conserver. « Restaurer une sauvegarde » remet vos réglages, vos dépenses et vos objectifs d’épargne à partir de ce fichier.
 
 ### Comment fonctionne le mode Famille ?
 
@@ -237,7 +236,7 @@ Ja! BudgetWise ist eine Progressive Web App (PWA), die auf jedem Gerät läuft. 
 
 ### Wie scanne ich Kassenbons?
 
-Tipp im Dashboard auf „Scannen“ neben „Ausgabe hinzufügen“. Fotografiere deinen Kassenbon oder lade ein Bild hoch, und BudgetWise liest den Betrag automatisch per Texterkennung (OCR) mit Tesseract.js aus. Danach bestätigst du die Ausgabe und wählst eine Kategorie.
+Tipp auf der Seite Übersicht auf „Scannen“ neben „Ausgabe hinzufügen“. Fotografiere deinen Kassenbon oder wähl ein Foto von deinem Handy. BudgetWise liest Gesamtbetrag, Geschäft und Datum mit Tesseract.js direkt auf deinem Gerät aus, das Foto wird also nicht hochgeladen. Dann öffnet sich eine neue Ausgabe mit diesen Angaben. Prüf sie, wähl eine Kategorie und speichere.
 
 ### Sind meine Finanzdaten sicher?
 
@@ -249,7 +248,7 @@ Du kannst eine Auszugsdatei deiner Bank hochladen, um deine Umsätze zu überneh
 
 ### Kann ich meine Daten exportieren?
 
-Ja! Du kannst deine Ausgaben jederzeit auf der Seite Ausgaben als CSV oder PDF exportieren. Über Sichern und Wiederherstellen in deinen Kontoeinstellungen kannst du außerdem eine komplette Sicherung all deiner Daten herunterladen.
+Ja. Tipp auf der Seite Ausgaben auf „CSV exportieren“, um eine Tabellendatei herunterzuladen, oder auf „PDF exportieren“, um eine Druckansicht zu öffnen, die du als PDF speichern kannst. Beides gilt für den angezeigten Monat, mit der Suche oder dem Kategoriefilter, den du gesetzt hast. Für eine Kopie all deiner Daten öffnest du Konto (auf dem Handy unter Mehr) und tippst auf „Alle Daten sichern“. Du bekommst eine Datei zum Aufbewahren. „Aus Sicherung wiederherstellen“ holt deine Einstellungen, Ausgaben und Sparziele aus dieser Datei zurück.
 
 ### Wie funktioniert der Familienmodus?
 
