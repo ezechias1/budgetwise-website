@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BudgetWise — Smart Budget Tracker for Personal, Business & Family</title>
-  <meta name="description" content="Track expenses, set savings goals and manage money across Personal, Business and Family modes. Includes BudgetWise Junior to teach kids budgeting. Free while in pre-launch.">
+  <title>BudgetWise — Know what&#39;s safe to spend until payday</title>
+  <meta name="description" content="See what&#39;s safe to spend until payday after your bills and savings, get a reminder before each bill goes off, and budget together as a family. Free while we test it in South Africa.">
   <link rel="canonical" href="https://budgetwise-website.vercel.app/">
   <meta name="theme-color" content="#161513">
   <meta name="robots" content="index, follow, max-image-preview:large">
@@ -15,16 +15,13 @@
   <meta property="og:site_name" content="BudgetWise">
   <meta property="og:locale" content="en_ZA">
   <meta property="og:url" content="https://budgetwise-website.vercel.app/">
-  <meta property="og:title" content="BudgetWise — Smart Budget Tracker for Personal, Business & Family">
-  <meta property="og:description" content="Track expenses, set savings goals and manage money across Personal, Business and Family modes. Includes BudgetWise Junior to teach kids budgeting. Free while in pre-launch.">
-  <meta property="og:image" content="https://budgetwise-website.vercel.app/assets/desktop-personal.png">
-  <meta property="og:image:alt" content="The BudgetWise dashboard showing spending charts and savings goals">
-
+  <meta property="og:title" content="BudgetWise — Know what&#39;s safe to spend until payday">
+  <meta property="og:description" content="See what&#39;s safe to spend until payday after your bills and savings, get a reminder before each bill goes off, and budget together as a family. Free while we test it in South Africa.">
+  
   <!-- Twitter -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="BudgetWise — Smart Budget Tracker for Personal, Business & Family">
-  <meta name="twitter:description" content="Track expenses, set savings goals and manage money across Personal, Business and Family modes. Includes BudgetWise Junior to teach kids budgeting. Free while in pre-launch.">
-  <meta name="twitter:image" content="https://budgetwise-website.vercel.app/assets/desktop-personal.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="BudgetWise — Know what&#39;s safe to spend until payday">
+  <meta name="twitter:description" content="See what&#39;s safe to spend until payday after your bills and savings, get a reminder before each bill goes off, and budget together as a family. Free while we test it in South Africa.">
 
   <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion')</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -41,7 +38,7 @@
       "@id": "https://budgetwise-website.vercel.app/#organization",
       "name": "BudgetWise",
       "url": "https://budgetwise-website.vercel.app",
-      "logo": "https://budget-wise-ruby.vercel.app/icons/icon-512.png",
+      "logo": "https://budget-wise-react.vercel.app/icons/icon-512.png",
       "email": "ezechiasmulamba@gmail.com",
       "areaServed": "ZA",
       "contactPoint": [
@@ -72,13 +69,13 @@
       "applicationCategory": "FinanceApplication",
       "applicationSubCategory": "Budgeting and personal finance",
       "operatingSystem": "Web browser, Android, iOS (Progressive Web App)",
-      "url": "https://budget-wise-ruby.vercel.app",
-      "installUrl": "https://budget-wise-ruby.vercel.app",
+      "url": "https://budget-wise-react.vercel.app",
+      "installUrl": "https://budget-wise-react.vercel.app",
       "inLanguage": "en-ZA",
       "publisher": {
         "@id": "https://budgetwise-website.vercel.app/#organization"
       },
-      "description": "BudgetWise is a budgeting and personal finance app for South Africa. It tracks expenses, sets savings goals, scans receipts with OCR, and supports Personal, Business and Family modes. It includes BudgetWise Junior, which teaches children aged 7 to 17 to manage money through chores, lessons and parent-approved savings goals.",
+      "description": "BudgetWise is a budgeting app for South Africa. It shows what is safe to spend until payday after bills and savings, sends a reminder before each bill goes off, scans receipts, and lets a household budget together in Family mode. BudgetWise Junior, for teaching children about money, is coming soon.",
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -87,19 +84,17 @@
         "description": "Free while BudgetWise is in pre-launch. Paid Pro plans are planned but not yet on sale."
       },
       "featureList": [
-        "Expense tracking by category",
-        "Savings goals with progress tracking",
-        "Receipt scanning with OCR",
-        "Budget limits and alerts",
-        "CSV and PDF export",
-        "Recurring expenses",
-        "Personal, Business and Family modes",
-        "Business invoicing, clients and profit & loss reports",
-        "Family allowances, chores and shared savings goals",
-        "BudgetWise Junior for children aged 7 to 17",
-        "Multi-currency support and live exchange rates",
-        "Load shedding cost tracking",
-        "Stokvel group savings"
+        "Safe to spend until payday, after bills and savings",
+        "Bills and payday, with reminders before each bill goes off",
+        "Family mode: invite a partner, share bills, combined income",
+        "Personal spending stays private in Family mode",
+        "Expense tracking and quick add",
+        "Receipt scanning",
+        "Savings goals",
+        "Monthly spending limits per category",
+        "Spending tips based on your own spending",
+        "Bank statement import (beta)",
+        "Save expenses as PDF"
       ]
     }
   ]
@@ -116,7 +111,7 @@
       </a>
       <ul class="nav-links">
         <li><a href="#features">Features</a></li>
-        <li><a href="#accounts">Accounts</a></li>
+        <li><a href="#accounts">Family</a></li>
         <li><a href="#pricing">Pricing</a></li>
         <li><a href="faq.html">FAQs</a></li>
       </ul>
@@ -137,18 +132,18 @@
   <section class="hero">
     <div class="container hero-head">
       <div class="hero-copy">
-        <h1>Know where every <em>rand</em> goes</h1>
-        <p>Log what you spend, set savings goals and scan receipts. Personal, Business and Family budgets live side by side in one app.</p>
+        <h1>Know what&rsquo;s safe to spend until <em>payday</em></h1>
+        <p>BudgetWise takes your income, then removes what you&rsquo;ve spent, the bills still to come and what you want to save. What&rsquo;s left is yours to spend.</p>
         <div class="hero-actions">
           <a href="https://budget-wise-react.vercel.app" class="btn btn-primary btn-lg" target="_blank">Open the app</a>
-          <a href="#features" class="btn btn-outline btn-lg">See features</a>
+          <a href="#features" class="btn btn-outline btn-lg">See how it works</a>
         </div>
-        <p class="hero-note">Free while BudgetWise is in pre-launch. No card needed</p>
+        <p class="hero-note">Free while we test it in South Africa. No card needed</p>
       </div>
-      <div class="hero-figure" role="img" aria-label="Example budget: R7,164 left this month">
-        <span class="hf-label">Left this month</span>
-        <strong class="hf-num fig" data-from="7326" data-to="7164">R7,164</strong>
-        <span class="hf-meta">An example December. The figure moves with every expense you add</span>
+      <div class="hero-figure" role="img" aria-label="Example: R8,148 safe to spend until payday">
+        <span class="hf-label">Safe to spend until payday</span>
+        <strong class="hf-num fig" data-from="8310" data-to="8148">R8,148</strong>
+        <span class="hf-meta">An example month. The number moves with every expense and bill</span>
       </div>
     </div>
 
@@ -159,26 +154,41 @@
           <aside class="app-side">
             <div class="app-brand"><img src="https://budget-wise-react.vercel.app/icons/icon-192.png" alt="">BudgetWise</div>
             <div class="app-switch"><span class="mode-dot personal"></span>Personal</div>
-            <ul class="app-nav"><li class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v9H3zM14 3h7v5h-7zM14 12h7v9h-7zM3 16h7v5H3z"/></svg>Overview</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>Expenses</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg>Savings goals</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>Budget limits</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg>Reports</li></ul>
+            <ul class="app-nav"><li class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v9H3zM14 3h7v5h-7zM14 12h7v9h-7zM3 16h7v5H3z"/></svg>Overview</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>Expenses</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Bills</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg>Savings</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0012 3z"/></svg>Advice</li></ul>
           </aside>
           <div class="app-body">
             <div class="app-head">
               <div>
-                <div class="app-title">December 2026</div>
-                <div class="app-sub">Overview</div>
+                <div class="app-title">Overview</div>
+                <div class="app-sub">Thursday 11 December</div>
               </div>
-              <div class="app-actions"><span class="app-btn ghost">Scan receipt</span><span class="app-btn">Add expense</span></div>
+              <div class="app-actions"><span class="app-btn ghost">Scan</span><span class="app-btn">Add expense</span></div>
             </div>
-            <div class="app-stats">
-              <div class="app-stat"><span>Income</span><strong class="fig">R18,400</strong></div>
-              <div class="app-stat"><span>Spent</span><strong class="fig" data-from="11074" data-to="11236">R11,236</strong><em>R1,120 less than November</em></div>
-              <div class="app-stat key"><span>Left this month</span><strong class="fig" data-from="7326" data-to="7164">R7,164</strong></div>
-              <div class="app-stat"><span>Saved this month</span><strong class="fig">R2,000</strong></div>
+            <div class="app-top">
+              <div class="app-sts">
+                <span class="sts-l">Safe to spend until payday, 25 Dec</span>
+                <strong class="sts-n fig" data-from="8310" data-to="8148">R8,148</strong>
+                <span class="sts-s">About <span class="fig" data-from="594" data-to="582">R582</span> a day &middot; 14 days left</span>
+                <dl class="sts-sum">
+                  <div><dt>Income</dt><dd class="fig">R18,400</dd></div>
+                  <div><dt>Spent so far</dt><dd class="fig" data-from="6912" data-to="7074">R7,074</dd></div>
+                  <div><dt>Bills still to pay</dt><dd class="fig">R1,678</dd></div>
+                  <div><dt>Still to save</dt><dd class="fig">R1,500</dd></div>
+                </dl>
+              </div>
+              <div class="app-panel">
+                <div class="app-panel-head"><span>Next bills</span><span class="muted">Reminders on</span></div>
+                <ul class="app-bills">
+                  <li><span>Gym</span><span class="fig">R459</span><em>in 4 days</em></li>
+                  <li><span>Phone contract</span><span class="fig">R399</span><em>in 9 days</em></li>
+                  <li><span>Car insurance</span><span class="fig">R820</span><em>in 11 days</em></li>
+                </ul>
+              </div>
             </div>
             <div class="app-grid">
               <div class="app-panel">
-                <div class="app-panel-head"><span>Spending, last 6 months</span><span class="fig muted">R11,236 in December</span></div>
-                <svg class="trend" viewBox="0 0 560 170" preserveAspectRatio="none" role="img" aria-label="Spending fell to R11,236 in December">
+                <div class="app-panel-head"><span>Spent each month</span><span class="fig muted">R7,074 so far this month</span></div>
+                <svg class="trend" viewBox="0 0 560 170" preserveAspectRatio="none" role="img" aria-label="Spending each month for six months">
                     <g class="trend-grid"><line x1="0" x2="560" y1="12" y2="12"/><line x1="0" x2="560" y1="75.0" y2="75.0"/><line x1="0" x2="560" y1="138" y2="138"/></g>
                     <path class="trend-area" d="M20.0,51.6 C72.0,51.6 72.0,80.4 124.0,80.4 C176.0,80.4 176.0,33.6 228.0,33.6 C280.0,33.6 280.0,60.6 332.0,60.6 C384.0,60.6 384.0,71.2 436.0,71.2 C488.0,71.2 488.0,111.5 540.0,111.5 L540.0,138 L20.0,138 Z"/>
                     <path class="trend-line" pathLength="1" d="M20.0,51.6 C72.0,51.6 72.0,80.4 124.0,80.4 C176.0,80.4 176.0,33.6 228.0,33.6 C280.0,33.6 280.0,60.6 332.0,60.6 C384.0,60.6 384.0,71.2 436.0,71.2 C488.0,71.2 488.0,111.5 540.0,111.5"/>
@@ -189,11 +199,11 @@
               <div class="app-panel">
                 <div class="app-panel-head"><span>Where it went</span></div>
                 <ul class="app-cats">
-                  <li><span>Housing</span><b style="--w:100%"></b><span class="fig">R4,200</span></li>
-                  <li class="lead"><span>Groceries</span><b style="--w:83%" data-w-from="79%"></b><span class="fig" data-from="3318" data-to="3480">R3,480</span></li>
-                  <li><span>Transport</span><b style="--w:31%"></b><span class="fig">R1,310</span></li>
-                  <li><span>Electricity</span><b style="--w:20%"></b><span class="fig">R860</span></li>
-                  <li><span>Eating out</span><b style="--w:18%"></b><span class="fig">R740</span></li>
+                  <li><span>Rent</span><b style="--w:100%"></b><span class="fig">R4,200</span></li>
+                  <li class="lead"><span>Groceries</span><b style="--w:35%" data-w-from="31%"></b><span class="fig" data-from="1318" data-to="1480">R1,480</span></li>
+                  <li><span>Transport</span><b style="--w:15%"></b><span class="fig">R640</span></li>
+                  <li><span>Electricity</span><b style="--w:12%"></b><span class="fig">R500</span></li>
+                  <li><span>Eating out</span><b style="--w:6%"></b><span class="fig">R254</span></li>
                 </ul>
               </div>
             </div>
@@ -216,10 +226,10 @@
       </div>
 
       <ul class="facts">
-        <li><strong>3</strong><span>budgets in one app: Personal, Business and Family</span></li>
-        <li><strong>R0</strong><span>while BudgetWise is in pre-launch</span></li>
-        <li><strong>2</strong><span>ways to use it, on your phone or in a browser</span></li>
-        <li><strong>CSV, PDF</strong><span>exports of your data, any time</span></li>
+        <li><strong>1</strong><span>number for the rest of the month: safe to spend</span></li>
+        <li><strong>2 days</strong><span>notice on your phone before a bill goes off</span></li>
+        <li><strong>2</strong><span>budgets in one app: Personal and Family</span></li>
+        <li><strong>R0</strong><span>while we test BudgetWise in South Africa</span></li>
       </ul>
     </div>
   </section>
@@ -228,44 +238,55 @@
   <section id="features" class="features">
     <div class="container">
       <div class="section-header">
-        <h2>What BudgetWise does</h2>
-        <p>The tools you use every month, in one place.</p>
+        <h2>What&rsquo;s new in BudgetWise</h2>
+        <p>Three things that answer the question most of us ask before buying anything: can I afford this?</p>
       </div>
       <div class="showcase">
         <article class="show-card">
           <div class="show-visual">
-            <div class="goal">
-              <div class="goal-top"><span>Emergency fund</span><span class="fig">62%</span></div>
-              <div class="goal-amount"><strong class="fig">R12,400</strong><span class="fig">of R20,000</span></div>
-              <div class="goal-bar"><i style="--w:62%"></i></div>
-              <div class="goal-foot">R1,500 a month reaches it in May 2027</div>
+            <div class="sv-sts">
+              <span class="sv-l">Safe to spend until payday</span>
+              <strong class="fig">R8,148</strong>
+              <span class="sv-s">About R582 a day &middot; 14 days left</span>
+              <div class="sv-split" role="img" aria-label="Income split into spent, bills, savings and safe to spend">
+                <i style="--w:38%"></i><i style="--w:9%"></i><i style="--w:8%"></i><i class="safe" style="--w:45%"></i>
+              </div>
+              <div class="sv-key"><span>Spent</span><span>Bills</span><span>Saving</span><span class="safe">Safe</span></div>
             </div>
           </div>
-          <h3>Savings goals</h3>
-          <p>Set a target and watch the progress bar fill as you save.</p>
+          <h3>Safe to spend</h3>
+          <p>One number for the rest of the month. Tap it to see how it&rsquo;s worked out, and to mark a bill paid.</p>
         </article>
         <article class="show-card">
           <div class="show-visual">
-            <ul class="limits">
-              <li><span>Groceries</span><span class="fig">R3,480 of R4,000</span><b style="--w:87%"></b></li>
-              <li class="warn"><span>Eating out</span><span class="fig">R740 of R800</span><b style="--w:93%"></b></li>
-              <li><span>Transport</span><span class="fig">R1,310 of R2,000</span><b style="--w:66%"></b></li>
-            </ul>
+            <div class="sv-notes">
+              <div class="sv-note">
+                <img src="https://budget-wise-react.vercel.app/icons/icon-192.png" alt="">
+                <div><span class="sv-app">BudgetWise &middot; now</span><strong>2 days until your rent is due</strong><span>R4,200 on Friday 1 January.</span></div>
+              </div>
+              <div class="sv-note faint">
+                <img src="https://budget-wise-react.vercel.app/icons/icon-192.png" alt="">
+                <div><span class="sv-app">BudgetWise &middot; 9:00</span><strong>Gym is due today</strong><span>R459. It isn&rsquo;t marked paid yet.</span></div>
+              </div>
+            </div>
           </div>
-          <h3>Budget limits</h3>
-          <p>Set a limit per category and get an alert when you're close to it.</p>
+          <h3>Bill reminders</h3>
+          <p>Add your bills and payday once. Your phone gets a reminder 2 days before each one (or 1 or 3, you choose), and once more on the day if it isn&rsquo;t paid.</p>
         </article>
         <article class="show-card">
           <div class="show-visual">
-            <ul class="bills">
-              <li><span class="bill-day fig">1</span><span>Rent</span><span class="fig">R4,200</span></li>
-              <li><span class="bill-day fig">7</span><span>Medical aid</span><span class="fig">R1,850</span></li>
-              <li><span class="bill-day fig">15</span><span>Gym</span><span class="fig">R459</span></li>
-              <li><span class="bill-day fig">25</span><span>Phone contract</span><span class="fig">R399</span></li>
-            </ul>
+            <div class="sv-fam">
+              <div class="sv-people"><span class="av">T</span><span class="av b">N</span><span class="sv-l">Thandi and Neo</span></div>
+              <div class="sv-inc"><span>Together</span><strong class="fig">R31,600</strong><span>a month</span></div>
+              <ul class="sv-shared">
+                <li><span>Rent</span><em>Shared</em></li>
+                <li><span>Electricity</span><em>Shared</em></li>
+              </ul>
+              <div class="sv-lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>Personal spending stays private</div>
+            </div>
           </div>
-          <h3>Recurring expenses</h3>
-          <p>Set up monthly bills and subscriptions. They auto-add each month so you never forget.</p>
+          <h3>Budget together</h3>
+          <p>Invite your partner with a code or link. Share the bills you split, see your income together, and both phones get the reminders.</p>
         </article>
       </div>
       <div class="features-grid">
@@ -273,43 +294,43 @@
           <div class="feature-icon">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
           </div>
-          <h3>Expense tracking</h3>
-          <p>Log expenses by category with a quick-add form. See where your money goes each month.</p>
+          <h3>Quick add</h3>
+          <p>Log an expense in a few seconds from Overview. Search and filter what you&rsquo;ve spent, and save the list as a PDF.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
-          </div>
-          <h3>Charts and trends</h3>
-          <p>Spending by category, income against expenses, and a 6-month trend line.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M7 15h0M2 9h20"/></svg>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
           </div>
           <h3>Receipt scanner</h3>
-          <p>Take a photo of a receipt and BudgetWise reads the amount for you.</p>
+          <p>Take a photo of a receipt. BudgetWise reads the total and the shop, and suggests a category for you to check.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>
           </div>
-          <h3>CSV and PDF export</h3>
-          <p>Export your data any time. Download monthly reports as CSV or PDF for your records.</p>
+          <h3>Savings goals</h3>
+          <p>Set an amount and a date. What you still plan to put away this month is kept out of safe to spend.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.24 12.24a6 6 0 00-8.49-8.49L5 10.5V19h8.5z"/><line x1="16" y1="8" x2="2" y2="22"/><line x1="17.5" y1="15" x2="9" y2="15"/></svg>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+          </div>
+          <h3>Spending limits</h3>
+          <p>Set a monthly limit for a category and get a warning as you get close. Limits start fresh each month.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0012 3z"/></svg>
           </div>
           <h3>Spending tips</h3>
-          <p>Tips based on your own spending, showing where you could cut back.</p>
+          <p>Short tips based on what you spend, like which categories are running high. Information only, not financial advice.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21h18M5 21V10M19 21V10M9 21v-7M15 21v-7M2 10l10-6 10 6"/></svg>
           </div>
-          <h3>Family mode</h3>
-          <p>Manage your family budget together. Track members, allowances, chores, and shared goals.</p>
+          <h3>Bank statements <span class="tag">Beta</span></h3>
+          <p>Upload a statement file from your bank to bring in your transactions. We&rsquo;re still testing this.</p>
         </div>
       </div>
     </div>
@@ -319,135 +340,89 @@
   <section id="accounts" class="accounts">
     <div class="container">
       <div class="section-header">
-        <h2>Three budgets, one app</h2>
-        <p>Switch between Personal, Business and Family. Each mode keeps its own dashboard, categories and settings.</p>
+        <h2>On your own, or as a family</h2>
+        <p>Start with Personal. When you share a home, invite your partner and budget together. One tap switches between the two.</p>
       </div>
       <div class="accounts-grid">
         <div class="account-card personal">
           <div class="account-label"><span class="mode-dot personal"></span>Personal</div>
-          <h3>Personal budgeting</h3>
-          <p>Track your everyday spending, set savings goals, and take control of your personal finances.</p>
+          <h3>Your own money</h3>
+          <p>Everything you need to get through the month without guessing.</p>
           <ul>
-            <li>Expense tracking by category</li>
-            <li>Savings goal progress</li>
-            <li>Spending trends & charts</li>
-            <li>Budget limits & alerts</li>
-            <li>Receipt scanner (OCR)</li>
-            <li>CSV & PDF export</li>
-            <li>Smart financial advice</li>
-            <li>Currency converter</li>
-          </ul>
-        </div>
-        <div class="account-card business">
-          <div class="account-label"><span class="mode-dot business"></span>Business</div>
-          <h3>Business finance</h3>
-          <p>Manage business expenses, create invoices, track clients, and monitor your profit & loss.</p>
-          <ul>
-            <li>Everything in Personal</li>
-            <li>Client management</li>
-            <li>Invoice creation & tracking</li>
-            <li>Profit & Loss reports</li>
-            <li>Tax estimation</li>
-            <li>Business expense categories</li>
-            <li>Revenue vs expenses charts</li>
-            <li>Professional dashboard</li>
+            <li>Safe to spend until payday</li>
+            <li>Bills, payday and reminders</li>
+            <li>Quick add and receipt scanner</li>
+            <li>Savings goals</li>
+            <li>Spending limits</li>
+            <li>Spending tips</li>
+            <li>Bank statement import (beta)</li>
           </ul>
         </div>
         <div class="account-card family">
           <div class="account-label"><span class="mode-dot family"></span>Family</div>
-          <h3>Family budget</h3>
-          <p>Manage your household budget as a team. Track members, allowances, chores and shared goals.</p>
+          <h3>Money you share</h3>
+          <p>For couples and households who pay the bills together.</p>
           <ul>
-            <li>Everything in Personal</li>
-            <li>Family member profiles</li>
-            <li>Pocket money / allowances</li>
-            <li>Chores & reward system</li>
-            <li>Shared family goals</li>
-            <li>Family spending tracker</li>
-            <li>Household budget overview</li>
-            <li>BudgetWise Junior for kids</li>
+            <li>Invite a partner or parent with a code or link</li>
+            <li>You approve who joins</li>
+            <li>Shared bills, reminders on both phones</li>
+            <li>Your income together, and each person&rsquo;s own</li>
+            <li>Your Personal spending stays private</li>
+            <li>Family savings goals</li>
+            <li>Leave any time</li>
+          </ul>
+        </div>
+        <div class="account-card junior" id="junior">
+          <div class="account-label"><span class="mode-dot junior"></span>BudgetWise Junior <span class="soon">Coming soon</span></div>
+          <h3>For your kids</h3>
+          <p>A simple way to teach your children about money, set up and run by you inside Family. We&rsquo;re finishing it now.</p>
+          <ul>
+            <li>Chores that earn pocket money</li>
+            <li>Short money lessons for their age</li>
+            <li>Save, spend and give jars</li>
+            <li>You approve everything</li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Coming Soon: BudgetWise Junior -->
-  <section id="junior" class="features" style="padding-top:0;">
-    <div class="container">
-      <div class="section-header">
-        <h2>BudgetWise Junior</h2>
-        <p>The easiest way to teach your kids the value of money. Built for ages 7–17, with lessons that adapt to your child’s age, inside the BudgetWise app you already use.</p>
-      </div>
-      <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
-          </div>
-          <h3>Chores that pay</h3>
-          <p>Assign chores with rand rewards you choose. Your kid ticks them off, you approve, and the app tracks what you owe them.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2zM22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>
-          </div>
-          <h3>Daily money lessons</h3>
-          <p>Short, age-appropriate missions that teach saving, spending, and giving. Set a reward per lesson — your call.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3h18v4H3zM6 7v14h12V7M10 11v6M14 11v6"/></svg>
-          </div>
-          <h3>Save / Spend / Give jars</h3>
-          <p>Your kid picks how to split their money. Every time you settle up, the split happens automatically — the habit forms itself.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-          </div>
-          <h3>You approve everything</h3>
-          <p>Kids can't spend, edit, or assign. You approve chores, set lesson rewards, and mark payments as paid — you stay in control.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 8h1a4 4 0 010 8h-1M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4zM6 1v3M10 1v3M14 1v3"/></svg>
-          </div>
-          <h3>A real IOU ledger</h3>
-          <p>No fake money. The app shows exactly what you owe each kid — "You owe Sarah R85" — and reminds you to settle up.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
-          </div>
-          <h3>One app for every kid</h3>
-          <p>Add as many children as you want. Each gets their own avatar, PIN, savings goal, and mission progress — no sibling overlap.</p>
-        </div>
-      </div>
-      <p class="section-note">
-        <strong>Included in Pro</strong> — no separate subscription. Available now in the BudgetWise app.
-      </p>
-    </div>
-  </section>
-
-  <!-- Screenshots -->
+  <!-- Phone -->
   <section id="screenshots" class="screenshots">
-    <div class="container">
-      <div class="section-header">
-        <h2>On your phone and your desktop</h2>
-        <p>Install it on your phone or open it in a browser. Dark and light themes are both built in.</p>
-      </div>
-      <div class="screenshots-duo">
-        <div class="screenshot-phone">
-          <div class="phone-mockup">
-            <img src="assets/mobile-personal.png" alt="BudgetWise on Mobile" loading="lazy">
-          </div>
-          <p>Mobile</p>
+    <div class="container phone-duo">
+      <div class="phone-copy">
+        <div class="section-header">
+          <h2>Made for your phone</h2>
+          <p>Add BudgetWise to your home screen and it opens like an app. On a computer, open it in your browser.</p>
         </div>
-        <div class="screenshot-desktop">
-          <div class="desktop-mockup">
-            <img src="assets/desktop-personal.png" alt="BudgetWise on Desktop" loading="lazy">
+        <ul class="phone-points">
+          <li><strong>Overview, Expenses, Bills</strong><span>The pages you use most sit in the bar at the bottom. Everything else is under More.</span></li>
+          <li><strong>One tap to switch</strong><span>The round button moves you between Personal and Family.</span></li>
+          <li><strong>Dark or light</strong><span>Both are built in. Pick the one that suits your eyes.</span></li>
+        </ul>
+      </div>
+      <div class="phone" aria-label="Example of the BudgetWise app on a phone, with sample numbers" role="img">
+        <div class="ph-status"><span>9:41</span><span class="ph-dots"><i></i><i></i><i></i></span></div>
+        <div class="ph-head"><span>Overview</span></div>
+        <div class="ph-sts">
+          <span class="sts-l">Safe to spend until payday, 25 Dec</span>
+          <strong class="fig">R8,148</strong>
+          <span class="sts-s">About R582 a day &middot; 14 days left</span>
+          <div class="ph-next">
+            <span class="ph-next-t">Next bills</span>
+            <div><span>Gym</span><em>R459 &middot; in 4 days</em></div>
+            <div><span>Phone contract</span><em>R399 &middot; in 9 days</em></div>
+            <div><span>Car insurance</span><em>R820 &middot; in 11 days</em></div>
           </div>
-          <p>Desktop</p>
+          <span class="ph-more">Details &rsaquo;</span>
+        </div>
+        <div class="ph-quick"><span>Groceries</span><span class="fig">R0.00</span><span class="ph-add">Add</span></div>
+        <div class="ph-bar">
+          <span class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3h7v9H3zM14 3h7v5h-7zM14 12h7v9h-7zM3 16h7v5H3z"/></svg>Overview</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>Expenses</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Bills</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg>More</span>
+          <span class="ph-switch">P</span>
         </div>
       </div>
     </div>
@@ -458,70 +433,61 @@
     <div class="container">
       <div class="section-header">
         <h2>Pricing</h2>
-        <p><strong>Everything is free while we are in pre-launch</strong> — including Business &amp; Family modes and BudgetWise Junior. The Pro pricing below is what we plan to charge once we go live; nobody is being charged today.</p>
+        <p><strong>Everything is free while we test BudgetWise in South Africa.</strong> The Pro prices below are what we plan to charge later. Nobody is being charged today.</p>
       </div>
       <div class="pricing-grid">
         <div class="pricing-card">
           <div class="pricing-header">
             <h3>Free</h3>
             <div class="price fig">R0<span>/month</span></div>
-            <p>Perfect for personal budgeting</p>
+            <p>For your own budget</p>
           </div>
           <ul>
-            <li class="included">Personal expense tracking</li>
-            <li class="included">Savings goals</li>
-            <li class="included">Charts & insights</li>
-            <li class="included">Budget limits & alerts</li>
+            <li class="included">Safe to spend until payday</li>
+            <li class="included">Bills and payday</li>
+            <li class="included">Quick add and expenses</li>
             <li class="included">Receipt scanner</li>
-            <li class="included">CSV & PDF export</li>
-            <li class="included">Recurring expenses</li>
-            <li class="included">Smart advice</li>
-            <li class="included">Currency converter</li>
-            <li class="included">Dark & light theme</li>
+            <li class="included">Savings goals</li>
+            <li class="included">Spending limits</li>
+            <li class="included">Spending tips</li>
+            <li class="included">Save as PDF</li>
+            <li class="included">Dark and light theme</li>
           </ul>
           <a href="https://budget-wise-react.vercel.app" class="btn btn-outline btn-block" target="_blank">Get started</a>
         </div>
         <div class="pricing-card featured">
-                    <div class="pricing-header">
+          <div class="pricing-header">
             <h3>Pro monthly</h3>
             <div class="price fig">R79<span>/month</span></div>
-            <p>Unlock all account modes</p>
+            <p>For you and your family</p>
           </div>
           <ul>
             <li class="included">Everything in Free</li>
-            <li class="included">Business mode & invoicing</li>
-            <li class="included">Family mode & members</li>
-            <li class="included">BudgetWise Junior</li>
-            <li class="included">Client management</li>
-            <li class="included">Profit & loss reports</li>
-            <li class="included">Chores & rewards</li>
-            <li class="included">Family goals & tracking</li>
+            <li class="included">Family mode and partner invites</li>
+            <li class="included">Shared bills</li>
+            <li class="included">Bill reminders on your phone</li>
+            <li class="included">Bank statement import (beta)</li>
             <li class="included">Bank sync (coming soon)</li>
+            <li class="included">BudgetWise Junior (coming soon)</li>
             <li class="included">Priority support</li>
             <li class="included">1-month free trial</li>
           </ul>
-          <a href="https://budget-wise-react.vercel.app" class="btn btn-primary btn-block" target="_blank">Start free trial</a>
+          <a href="https://budget-wise-react.vercel.app" class="btn btn-primary btn-block" target="_blank">Try it free</a>
         </div>
         <div class="pricing-card">
           <div class="pricing-header">
             <h3>Pro yearly</h3>
             <div class="price fig">R659<span>/year</span></div>
-            <p>Save R289 per year</p>
+            <p>Save R289 a year</p>
           </div>
           <ul>
-            <li class="included">Everything in Pro Monthly</li>
-            <li class="included">30% savings vs monthly</li>
-            <li class="included">Annual billing</li>
-            <li class="included">All future features</li>
-            <li class="included">Business mode & invoicing</li>
-            <li class="included">Family mode & members</li>
-            <li class="included">BudgetWise Junior</li>
-            <li class="included">Client management</li>
-            <li class="included">Profit & loss reports</li>
+            <li class="included">Everything in Pro monthly</li>
+            <li class="included">About 30% less than monthly</li>
+            <li class="included">One payment a year</li>
+            <li class="included">New features as they come</li>
             <li class="included">Priority support</li>
-            <li class="included">Best value</li>
           </ul>
-          <a href="https://budget-wise-react.vercel.app" class="btn btn-outline btn-block" target="_blank">Start free trial</a>
+          <a href="https://budget-wise-react.vercel.app" class="btn btn-outline btn-block" target="_blank">Try it free</a>
         </div>
       </div>
     </div>
@@ -532,8 +498,8 @@
     <div class="container">
       <div class="cta-band">
       <div class="cta-content">
-        <h2>Start with this month&rsquo;s spending</h2>
-        <p>Add a few expenses and BudgetWise shows you where the month is heading.</p>
+        <h2>Start with this month</h2>
+        <p>Add your income, your payday and your bills. BudgetWise shows you what&rsquo;s safe to spend straight away.</p>
         <a href="https://budget-wise-react.vercel.app" class="btn btn-light btn-lg" target="_blank">Open the app</a>
       </div>
       </div>
@@ -543,7 +509,7 @@
   <!-- Roadmap disclaimer -->
   <section class="disclaimer">
     <div class="container">
-      <p>BudgetWise is under active development. Pro plans are not on sale yet — the whole app is free for now, and we will give notice before any charging begins. Payments will be handled by <strong>Stitch</strong> when we go live. Features, timelines and pricing may change. Last updated August 2026.</p>
+      <p>BudgetWise is open in South Africa first, while we test it with a small group. Pro plans are not on sale yet: the whole app is free for now, and we will give notice before any charging begins. Payments will be handled by <strong>Stitch</strong> when we go live. Features, timelines and pricing may change. Last updated December 2026.</p>
     </div>
   </section>
 
@@ -556,12 +522,12 @@
             <img src="https://budget-wise-react.vercel.app/icons/icon-192.png" alt="BudgetWise" width="32" height="32">
             <span>BudgetWise</span>
           </a>
-          <p>Track spending, set goals and see where your money goes.</p>
+          <p>Know what&rsquo;s safe to spend until payday.</p>
         </div>
         <div class="footer-links">
           <h4>Product</h4>
           <a href="#features">Features</a>
-          <a href="#accounts">Account modes</a>
+          <a href="#accounts">Family</a>
           <a href="#pricing">Pricing</a>
         </div>
         <div class="footer-links">
