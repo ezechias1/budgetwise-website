@@ -31,7 +31,32 @@ Rules for translations:
 Search engines and link previews are never redirected. Every page lists its other
 languages (hreflang tags), and `sitemap.xml` lists all 12 addresses.
 
+## Search and AI tags (made by the build)
+
+`node i18n/build.mjs` also writes, for every page in every language, the part of
+`<head>` between `<!-- seo:head -->` and `<!-- /seo:head -->`: the main address
+(canonical), the other languages, link previews (Open Graph and X/Twitter, with
+the picture in `og/`) and the structured data search engines and AI read (JSON-LD).
+It takes the title, description and FAQ questions from the page itself.
+
+It also writes `sitemap.xml`, `robots.txt`, `llms.txt` (a short summary for AI)
+and `llms-full.txt` (every FAQ in every language). Don't edit those by hand: edit
+`i18n/seo.mjs` or `i18n/llms.template.txt` and run the build again.
+
+## Moving to a new domain
+
+Change `siteUrl` in `site.config.mjs` (and `email` once the work address exists),
+then run `node i18n/build.mjs`. Every page, the sitemap, robots.txt and llms.txt
+switch to the new address. `i18n/.site.json` remembers the old values so the
+English pages are updated too.
+
+## Preview pictures
+
+`og/en.png`, `og/fr.png` and `og/de.png` are made by `node i18n/og.mjs`
+(needs the `sharp` package). Run it again after changing the words in it.
+
 ## Adding a language later
 
-Add it to `LANGS` in `build.mjs`, make a new dictionary file, add it to
-`SUPPORTED` and `COUNTRY_LANG` in `middleware.js`, and add its pages to `sitemap.xml`.
+Add it to `LANGS` in `build.mjs` and `OG_LOCALE`/`IN_LANG`/`LANG_NAME` in `seo.mjs`,
+make a new dictionary file and preview picture, and add it to `SUPPORTED` and
+`COUNTRY_LANG` in `middleware.js`. The sitemap picks it up by itself.

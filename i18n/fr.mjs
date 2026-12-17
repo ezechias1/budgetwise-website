@@ -20,12 +20,12 @@ export default [
   ['Know what’s safe to spend until payday.', 'Ce que vous pouvez dépenser jusqu’à la paie.'],
   ['The BudgetWise dashboard showing spending charts and savings goals', 'Le tableau de bord BudgetWise avec des graphiques de dépenses et des objectifs d’épargne'],
   ['Last updated: 17 December 2026', 'Dernière mise à jour : 17 décembre 2026'],
-  ['Email: <a href="mailto:ezechiasmulamba@gmail.com">ezechiasmulamba@gmail.com</a>', 'E-mail : <a href="mailto:ezechiasmulamba@gmail.com">ezechiasmulamba@gmail.com</a>'],
+  ['Email: <a href="mailto:{{EMAIL}}">{{EMAIL}}</a>', 'E-mail : <a href="mailto:{{EMAIL}}">{{EMAIL}}</a>'],
 
   // ----- Home: head -----
   ['BudgetWise — Know what’s safe to spend until payday', 'BudgetWise — Ce que vous pouvez dépenser jusqu’à la paie'],
-  ['See what’s safe to spend until payday after your bills and savings, get a reminder before each bill goes off, and budget together as a family. Free while we test it in South Africa.',
-    'Voyez ce que vous pouvez dépenser jusqu’à la paie, une fois vos factures et votre épargne mises de côté, recevez un rappel avant chaque prélèvement et gérez votre budget en famille. Gratuit pendant nos tests en Afrique du Sud.'],
+  ['See what’s safe to spend until payday after bills and savings, get a reminder before each bill, and budget as a family. Free while we test in South Africa.',
+    'Voyez ce que vous pouvez dépenser jusqu’à la paie, recevez un rappel avant chaque facture et gérez votre budget en famille. Gratuit pendant nos tests.'],
   ['BudgetWise is a budgeting app for South Africa. It shows what is safe to spend until payday after bills and savings, sends a reminder before each bill goes off, scans receipts, and lets a household budget together in Family mode. BudgetWise Junior, for teaching children about money, is coming soon.',
     'BudgetWise est une app de budget pour l’Afrique du Sud. Elle montre ce que vous pouvez dépenser jusqu’à la paie une fois les factures et l’épargne mises de côté, envoie un rappel avant chaque prélèvement, lit vos tickets de caisse et permet à un foyer de gérer son budget ensemble en mode Famille. BudgetWise Junior, pour apprendre l’argent aux enfants, arrive bientôt.'],
   ['Free while BudgetWise is in pre-launch. Paid Pro plans are planned but not yet on sale.', 'Gratuit pendant la pré-ouverture de BudgetWise. Des formules Pro payantes sont prévues mais pas encore en vente.'],
@@ -231,9 +231,9 @@ export default [
     'BudgetWise ouvre d’abord en Afrique du Sud, le temps de le tester avec un petit groupe. Les formules Pro ne sont pas encore en vente : toute l’app est gratuite pour l’instant, et nous vous préviendrons avant toute facturation. Les paiements seront gérés par <strong>Stitch</strong> au lancement. Les fonctions, les délais et les prix peuvent changer. Dernière mise à jour : décembre 2026.'],
 
   // ----- FAQ -----
-  ['BudgetWise FAQs — Pricing, Safe to spend, Bills & Family', 'FAQ BudgetWise — Tarifs, Disponible à dépenser, Factures et Famille'],
+  ['BudgetWise FAQs — Pricing, Safe to spend, Bills & Family', 'FAQ BudgetWise — Tarifs, budget, factures et Famille'],
   ['Answers to common questions about BudgetWise: what it costs, how safe to spend and bill reminders work, how Family mode works, and how your data is kept safe.',
-    'Réponses aux questions fréquentes sur BudgetWise : son prix, le fonctionnement du disponible à dépenser et des rappels de factures, le mode Famille et la protection de vos données.'],
+    'Réponses aux questions sur BudgetWise : le prix, le disponible à dépenser, les rappels de factures, le mode Famille et la protection de vos données.'],
   ['Frequently Asked Questions', 'Questions fréquentes'],
   ['Everything you need to know about BudgetWise', 'Tout ce qu’il faut savoir sur BudgetWise'],
   ['What is BudgetWise?', 'Qu’est-ce que BudgetWise ?'],
@@ -279,8 +279,8 @@ export default [
   ['Yes. Go to Account settings and use the "Delete All My Data" button. This will permanently delete all your expenses, goals, settings, and account data. This action cannot be undone.',
     'Oui. Allez dans les réglages du compte et utilisez le bouton « Supprimer toutes mes données ». Cela supprime définitivement vos dépenses, objectifs, réglages et données de compte. Cette action est irréversible.'],
   ['How do I contact support?', 'Comment contacter l’assistance ?'],
-  ['For any questions, issues, or feedback, email us at <a href="mailto:ezechiasmulamba@gmail.com">ezechiasmulamba@gmail.com</a>. We typically respond within 24 hours.',
-    'Pour toute question, tout problème ou toute remarque, écrivez-nous à <a href="mailto:ezechiasmulamba@gmail.com">ezechiasmulamba@gmail.com</a>. Nous répondons en général sous 24 heures.'],
+  ['For any questions, issues, or feedback, email us at <a href="mailto:{{EMAIL}}">{{EMAIL}}</a>. We typically respond within 24 hours.',
+    'Pour toute question, tout problème ou toute remarque, écrivez-nous à <a href="mailto:{{EMAIL}}">{{EMAIL}}</a>. Nous répondons en général sous 24 heures.'],
 
   // ----- Privacy -----
   ['BudgetWise Privacy Policy', 'Politique de confidentialité de BudgetWise'],
@@ -347,8 +347,8 @@ export default [
   ['Export your data', 'exporter vos données'],
   ['Withdraw consent for notifications at any time', 'retirer à tout moment votre consentement aux notifications'],
   ['Object to processing of your personal information', 'vous opposer au traitement de vos informations personnelles'],
-  ['To exercise any of these rights, use the "Delete All My Data" option in your account settings or contact us at ezechiasmulamba@gmail.com.',
-    'Pour exercer l’un de ces droits, utilisez l’option « Supprimer toutes mes données » dans les réglages de votre compte ou écrivez-nous à ezechiasmulamba@gmail.com.'],
+  ['To exercise any of these rights, use the "Delete All My Data" option in your account settings or contact us at {{EMAIL}}.',
+    'Pour exercer l’un de ces droits, utilisez l’option « Supprimer toutes mes données » dans les réglages de votre compte ou écrivez-nous à {{EMAIL}}.'],
   ['7. Cookies, Local Storage & Analytics', '7. Cookies, stockage local et mesure d’audience'],
   ['BudgetWise uses browser local storage to save your preferences (theme, currency, account mode, and whether you have completed the intro tour). Your session is kept signed in using storage set by Supabase Auth.',
     'BudgetWise utilise le stockage local du navigateur pour enregistrer vos préférences (thème, devise, mode de compte et si vous avez terminé la visite guidée). Votre session reste connectée grâce au stockage défini par Supabase Auth.'],
@@ -373,8 +373,8 @@ export default [
     'Nous ne demandons à un enfant ni adresse e-mail ni numéro de téléphone, et Junior n’a ni messagerie, ni fonctions sociales, ni publicité, ni achats intégrés. Un enfant qui se connecte avec son code PIN ne voit que sa propre vue Junior ; il ne peut pas voir les comptes, les dépenses ni les informations bancaires du parent.'],
   ['A parent can at any time view everything stored for their child, reset the child’s PIN, or remove the child’s profile — which deletes that child’s Junior data, including their chore, lesson and request history.',
     'Un parent peut à tout moment voir tout ce qui est enregistré pour son enfant, réinitialiser le code PIN de l’enfant ou supprimer son profil — ce qui efface les données Junior de cet enfant, y compris l’historique de ses tâches, leçons et demandes.'],
-  ['If you believe a child’s information has been entered without the involvement of a parent or guardian, contact us at <a href="mailto:ezechiasmulamba@gmail.com">ezechiasmulamba@gmail.com</a> and we will delete it.',
-    'Si vous pensez que les informations d’un enfant ont été saisies sans l’intervention d’un parent ou d’un tuteur, écrivez-nous à <a href="mailto:ezechiasmulamba@gmail.com">ezechiasmulamba@gmail.com</a> et nous les supprimerons.'],
+  ['If you believe a child’s information has been entered without the involvement of a parent or guardian, contact us at <a href="mailto:{{EMAIL}}">{{EMAIL}}</a> and we will delete it.',
+    'Si vous pensez que les informations d’un enfant ont été saisies sans l’intervention d’un parent ou d’un tuteur, écrivez-nous à <a href="mailto:{{EMAIL}}">{{EMAIL}}</a> et nous les supprimerons.'],
   ['9. Changes to This Policy', '9. Modifications de cette politique'],
   ['We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated date. Continued use of BudgetWise after changes constitutes acceptance of the updated policy.',
     'Nous pouvons mettre à jour cette politique de confidentialité de temps en temps. Les changements seront publiés sur cette page avec une nouvelle date. Continuer à utiliser BudgetWise après ces changements vaut acceptation de la politique mise à jour.'],
@@ -453,4 +453,7 @@ export default [
   ['These Terms are governed by the laws of the Republic of South Africa. Any disputes shall be resolved in the courts of South Africa.',
     'Ces conditions sont régies par le droit de la République d’Afrique du Sud. Tout litige sera tranché par les tribunaux sud-africains.'],
   ['For questions about these Terms, contact us at:', 'Pour toute question sur ces conditions, écrivez-nous à :'],
+  ['Quick answers', 'Réponses rapides'],
+  ['All questions and answers', 'Toutes les questions et réponses'],
+  ['Footer', 'Pied de page'],
 ];

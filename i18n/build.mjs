@@ -1,4 +1,6 @@
-// Builds the French (/fr/) and German (/de/) pages from the English pages.
+// Builds the French (/fr/) and German (/de/) pages from the English pages,
+// and writes each page's search and link-preview tags (see seo.mjs),
+// sitemap.xml, robots.txt, llms.txt and llms-full.txt.
 //
 // English is the source. Edit the English .html files, add or change the
 // matching lines in i18n/fr.mjs and i18n/de.mjs, then run:
@@ -8,14 +10,31 @@
 // The script also refreshes the language switch and the hreflang links in
 // the English pages. It stops with a list of any English text that has no
 // translation yet, so nothing goes live half translated.
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import fr from './fr.mjs';
-import de from './de.mjs';
+import { createHash } from 'node:crypto';
+import CONFIG from '../site.config.mjs';
+import frRaw from './fr.mjs';
+import deRaw from './de.mjs';
+import { seoHead, robotsTxt, sitemapXml, llmsTxt, llmsFullTxt } from './seo.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const SITE = 'https://budgetwise-website.vercel.app';
+const SITE = CONFIG.siteUrl.replace(/\/$/, '');
+const APP = CONFIG.appUrl.replace(/\/$/, '');
+const EMAIL = CONFIG.email;
+const TODAY = new Date().toISOString().slice(0, 10);
+
+// The dictionaries write {{SITE}}, {{APP}} and {{EMAIL}} instead of the real values.
+const fill = (t) => t.replaceAll('{{SITE}}', SITE).replaceAll('{{APP}}', APP).replaceAll('{{EMAIL}}', EMAIL);
+const fr = frRaw.map(([a, b]) => [fill(a), fill(b)]);
+const de = deRaw.map(([a, b]) => [fill(a), fill(b)]);
+
+// When site.config.mjs changes, swap the old values for the new ones in the English pages.
+const LAST_FILE = join(dirname(fileURLToPath(import.meta.url)), '.site.json');
+const last = existsSync(LAST_FILE) ? JSON.parse(readFileSync(LAST_FILE, 'utf8')) : { siteUrl: SITE, appUrl: APP, email: EMAIL };
+const swapConfig = (html) =>
+  html.replaceAll(last.siteUrl, SITE).replaceAll(last.appUrl, APP).replaceAll(last.email, EMAIL);
 const PAGES = ['index.html', 'faq.html', 'privacy.html', 'terms.html'];
 const LANGS = {
   en: { name: 'English', locale: 'en-ZA', og: 'en_ZA', dict: null },
@@ -39,14 +58,16 @@ const pathFor = (lang, page) => {
 
 const read = (p) => readFileSync(join(ROOT, p), 'utf8');
 
-// ---------- shared pieces ----------
-function alternates(page) {
-  const lines = Object.keys(LANGS).map(
-    (l) => `  <link rel="alternate" hreflang="${l}" href="${SITE}${pathFor(l, page)}">`,
-  );
-  lines.push(`  <link rel="alternate" hreflang="x-default" href="${SITE}${pathFor('en', page)}">`);
-  return `<!-- i18n:alternates -->\n${lines.join('\n')}\n  <!-- /i18n:alternates -->`;
+// Each page's "last changed" date only moves when its words change.
+const LASTMOD_FILE = join(dirname(fileURLToPath(import.meta.url)), '.lastmod.json');
+const lastmod = existsSync(LASTMOD_FILE) ? JSON.parse(readFileSync(LASTMOD_FILE, 'utf8')) : {};
+function dated(path, html) {
+  const hash = createHash('sha1').update(html.replace(/<!-- seo:head -->[\s\S]*?<!-- \/seo:head -->/, '')).digest('hex').slice(0, 12);
+  if (!lastmod[path] || lastmod[path].hash !== hash) lastmod[path] = { hash, date: TODAY };
+  return lastmod[path].date;
 }
+
+// ---------- shared pieces ----------
 
 const SWITCH_LABEL = { en: 'Language', fr: 'Langue', de: 'Sprache' };
 function langSwitch(lang, page) {
@@ -66,9 +87,28 @@ function langSwitch(lang, page) {
 }
 
 function fillMarkers(html, lang, page) {
-  return html
-    .replace(/<!-- i18n:alternates -->[\s\S]*?<!-- \/i18n:alternates -->/, alternates(page))
-    .replace(/<!-- i18n:switch -->[\s\S]*?<!-- \/i18n:switch -->/, langSwitch(lang, page));
+  return html.replace(/<!-- i18n:switch -->[\s\S]*?<!-- \/i18n:switch -->/, langSwitch(lang, page));
+}
+
+// Title, description, link previews, hreflang and structured data, made from the page itself.
+function withHead(html, lang, page) {
+  const path = pathFor(lang, page);
+  const block = seoHead({
+    html, lang, page, path, SITE, APP, EMAIL, LANGS, pathFor, decode,
+    date: dated(path, html),
+    t: (en) => (lang === 'en' ? en : lookup(LANGS[lang].dict, en, lang)),
+  });
+  return html.replace(/<!-- seo:head -->[\s\S]*?<!-- \/seo:head -->/, block);
+}
+
+// Translation of one exact English string (used for the structured data).
+function lookup(dict, en, lang) {
+  const hit = dict.find(([a]) => a === en || a.replace(/’/g, "'") === en);
+  if (!hit) {
+    missing.set(`${lang}  ${en}`, ['structured data']);
+    return en;
+  }
+  return hit[1];
 }
 
 // ---------- text helpers ----------
@@ -147,28 +187,13 @@ function translate(html, dict) {
   return out;
 }
 
-// FAQ structured data, rebuilt from the translated questions on the page.
-function faqJsonLd(html) {
-  const items = [...html.matchAll(/<button class="faq-question">\s*<span>([\s\S]*?)<\/span>[\s\S]*?<div class="faq-answer">\s*<p>([\s\S]*?)<\/p>/g)];
-  const data = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: items.map(([, q, a]) => ({
-      '@type': 'Question',
-      name: decode(q),
-      acceptedAnswer: { '@type': 'Answer', text: decode(a) },
-    })),
-  };
-  return `<script type="application/ld+json">\n${JSON.stringify(data, null, 2)}\n</script>`;
-}
-
 const LEGAL_NOTE = {
   fr: (page) => `<p class="updated">Cette traduction est là pour vous aider. En cas de différence, c’est la <a href="${pathFor('en', page)}" hreflang="en" data-lang="en">version anglaise</a> qui fait foi.</p>`,
   de: (page) => `<p class="updated">Diese Übersetzung soll dir helfen. Bei Abweichungen gilt die <a href="${pathFor('en', page)}" hreflang="en" data-lang="en">englische Fassung</a>.</p>`,
 };
 
 function build(lang, page, english) {
-  const { dict, locale, og } = LANGS[lang];
+  const { dict, locale } = LANGS[lang];
   let html = fillMarkers(english, lang, page);
 
   // Same files, served from one folder down.
@@ -177,37 +202,30 @@ function build(lang, page, english) {
     .replace(/href="(style|legal|faq)\.css"/g, 'href="/$1.css"')
     .replace(/src="script\.js"/g, 'src="/script.js"')
     .replace(/href="index\.html"/g, `href="${pathFor(lang, 'index.html')}"`)
-    .replace(/<link rel="canonical" href="[^"]*">/, `<link rel="canonical" href="${SITE}${pathFor(lang, page)}">`)
-    .replace(/<meta property="og:url" content="[^"]*">/, `<meta property="og:url" content="${SITE}${pathFor(lang, page)}">`)
-    .replace(/<meta property="og:locale" content="[^"]*">/, `<meta property="og:locale" content="${og}">`)
-    .replace(/"inLanguage": "en-ZA"/g, `"inLanguage": "${lang}"`)
-    .replace(
-      `"@id": "${SITE}/#website",`,
-      `"@id": "${SITE}/${lang}/#website",`,
-    );
+    ;
 
   html = translate(html, dict);
   html = localNumbers(html, locale);
 
-  if (page === 'faq.html') {
-    html = html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, faqJsonLd(html));
-  }
   if (page === 'privacy.html' || page === 'terms.html') {
     html = html.replace(/(<p class="updated">[^<]*<\/p>)/, `$1\n        ${LEGAL_NOTE[lang](page)}`);
   }
-  return html;
+  return withHead(html, lang, page);
 }
 
 // ---------- run ----------
 const missing = new Map();
+const built = { en: {}, fr: {}, de: {} };
 for (const page of PAGES) {
-  const english = fillMarkers(read(page), 'en', page);
+  const english = withHead(fillMarkers(swapConfig(read(page)), 'en', page), 'en', page);
   writeFileSync(join(ROOT, page), english);
+  built.en[page] = english;
   const englishStrings = new Set(strings(english));
   for (const l of ['fr', 'de']) strings(localNumbers(english, LANGS[l].locale)).forEach((s) => englishStrings.add(s));
 
   for (const lang of ['fr', 'de']) {
     const html = build(lang, page, english);
+    built[lang][page] = html;
     for (const s of strings(html)) {
       if (englishStrings.has(s) && !SAME.has(s) && !/^[\d\s.,:%R/+-]*$/.test(s) && !s.includes('@')) {
         const key = `${lang}  ${s}`;
@@ -220,9 +238,19 @@ for (const page of PAGES) {
   }
 }
 
+// ---------- site files ----------
+const ctx = { SITE, APP, EMAIL, LANGS, PAGES, pathFor, lastmod, decode, built };
+writeFileSync(join(ROOT, 'robots.txt'), robotsTxt(ctx));
+writeFileSync(join(ROOT, 'sitemap.xml'), sitemapXml(ctx));
+const tpl = fill(read('i18n/llms.template.txt'));
+writeFileSync(join(ROOT, 'llms.txt'), llmsTxt(ctx, tpl));
+writeFileSync(join(ROOT, 'llms-full.txt'), llmsFullTxt(ctx, tpl));
+writeFileSync(LASTMOD_FILE, JSON.stringify(lastmod, null, 2) + '\n');
+writeFileSync(LAST_FILE, JSON.stringify({ siteUrl: SITE, appUrl: APP, email: EMAIL }, null, 2) + '\n');
+
 if (missing.size) {
   console.error(`\n${missing.size} English text(s) still need a translation:\n`);
   for (const [k, pages] of missing) console.error(`  ${k}   (${[...new Set(pages)].join(', ')})`);
   process.exit(1);
 }
-console.log('Built /fr and /de pages. Nothing left untranslated.');
+console.log('Built /fr and /de pages, sitemap.xml, robots.txt, llms.txt and llms-full.txt. Nothing left untranslated.');

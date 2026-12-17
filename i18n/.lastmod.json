@@ -1,0 +1,50 @@
+{
+  "/": {
+    "hash": "ec5d8827147f",
+    "date": "2026-12-17"
+  },
+  "/fr/": {
+    "hash": "0feb87f9ccad",
+    "date": "2026-12-17"
+  },
+  "/de/": {
+    "hash": "2bc406c5acc4",
+    "date": "2026-12-17"
+  },
+  "/faq.html": {
+    "hash": "42ff2060a672",
+    "date": "2026-12-17"
+  },
+  "/fr/faq.html": {
+    "hash": "8337de453102",
+    "date": "2026-12-17"
+  },
+  "/de/faq.html": {
+    "hash": "83cf49965d78",
+    "date": "2026-12-17"
+  },
+  "/privacy.html": {
+    "hash": "624eaa554a45",
+    "date": "2026-12-17"
+  },
+  "/fr/privacy.html": {
+    "hash": "cb8ce58994ee",
+    "date": "2026-12-17"
+  },
+  "/de/privacy.html": {
+    "hash": "5c8840c9c54b",
+    "date": "2026-12-17"
+  },
+  "/terms.html": {
+    "hash": "b4597cffbfd8",
+    "date": "2026-12-17"
+  },
+  "/fr/terms.html": {
+    "hash": "81309389b165",
+    "date": "2026-12-17"
+  },
+  "/de/terms.html": {
+    "hash": "465ce9c3dd30",
+    "date": "2026-12-17"
+  }
+}

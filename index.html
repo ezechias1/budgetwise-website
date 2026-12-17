@@ -4,38 +4,32 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BudgetWise — Know what&#39;s safe to spend until payday</title>
-  <meta name="description" content="See what&#39;s safe to spend until payday after your bills and savings, get a reminder before each bill goes off, and budget together as a family. Free while we test it in South Africa.">
+  <meta name="description" content="See what&#39;s safe to spend until payday after bills and savings, get a reminder before each bill, and budget as a family. Free while we test in South Africa.">
+  <!-- seo:head -->
   <link rel="canonical" href="https://budgetwise-website.vercel.app/">
-  <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://budgetwise-website.vercel.app/">
   <link rel="alternate" hreflang="fr" href="https://budgetwise-website.vercel.app/fr/">
   <link rel="alternate" hreflang="de" href="https://budgetwise-website.vercel.app/de/">
   <link rel="alternate" hreflang="x-default" href="https://budgetwise-website.vercel.app/">
-  <!-- /i18n:alternates -->
-  <meta name="theme-color" content="#161513">
-  <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="author" content="BudgetWise">
-
-  <!-- Open Graph -->
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="BudgetWise">
   <meta property="og:locale" content="en_ZA">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
   <meta property="og:url" content="https://budgetwise-website.vercel.app/">
-  <meta property="og:title" content="BudgetWise — Know what&#39;s safe to spend until payday">
-  <meta property="og:description" content="See what&#39;s safe to spend until payday after your bills and savings, get a reminder before each bill goes off, and budget together as a family. Free while we test it in South Africa.">
-  
-  <!-- Twitter -->
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="BudgetWise — Know what&#39;s safe to spend until payday">
-  <meta name="twitter:description" content="See what&#39;s safe to spend until payday after your bills and savings, get a reminder before each bill goes off, and budget together as a family. Free while we test it in South Africa.">
-
-  <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion')</script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <link rel="icon" type="image/png" href="https://budget-wise-react.vercel.app/icons/icon-192.png">
-<script type="application/ld+json">
+  <meta property="og:title" content="BudgetWise — Know what’s safe to spend until payday">
+  <meta property="og:description" content="See what’s safe to spend until payday after bills and savings, get a reminder before each bill, and budget as a family. Free while we test in South Africa.">
+  <meta property="og:image" content="https://budgetwise-website.vercel.app/og/en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="BudgetWise — Know what’s safe to spend until payday">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BudgetWise — Know what’s safe to spend until payday">
+  <meta name="twitter:description" content="See what’s safe to spend until payday after bills and savings, get a reminder before each bill, and budget as a family. Free while we test in South Africa.">
+  <meta name="twitter:image" content="https://budgetwise-website.vercel.app/og/en.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -43,45 +37,77 @@
       "@type": "Organization",
       "@id": "https://budgetwise-website.vercel.app/#organization",
       "name": "BudgetWise",
-      "url": "https://budgetwise-website.vercel.app",
-      "logo": "https://budget-wise-react.vercel.app/icons/icon-512.png",
+      "url": "https://budgetwise-website.vercel.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://budgetwise-website.vercel.app/icons/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
       "email": "ezechiasmulamba@gmail.com",
       "areaServed": "ZA",
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "contactType": "customer support",
-          "email": "ezechiasmulamba@gmail.com",
-          "availableLanguage": [
-            "en"
-          ]
-        }
-      ]
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "ezechiasmulamba@gmail.com",
+        "availableLanguage": [
+          "en"
+        ]
+      }
     },
     {
       "@type": "WebSite",
       "@id": "https://budgetwise-website.vercel.app/#website",
-      "url": "https://budgetwise-website.vercel.app",
       "name": "BudgetWise",
+      "url": "https://budgetwise-website.vercel.app/",
       "publisher": {
         "@id": "https://budgetwise-website.vercel.app/#organization"
       },
-      "inLanguage": "en-ZA"
+      "inLanguage": [
+        "en-ZA",
+        "fr",
+        "de"
+      ]
     },
     {
-      "@type": "SoftwareApplication",
+      "@type": "WebPage",
+      "@id": "https://budgetwise-website.vercel.app/#webpage",
+      "url": "https://budgetwise-website.vercel.app/",
+      "name": "BudgetWise — Know what’s safe to spend until payday",
+      "description": "See what’s safe to spend until payday after bills and savings, get a reminder before each bill, and budget as a family. Free while we test in South Africa.",
+      "inLanguage": "en-ZA",
+      "isPartOf": {
+        "@id": "https://budgetwise-website.vercel.app/#website"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://budgetwise-website.vercel.app/og/en.png",
+        "width": 1200,
+        "height": 630
+      },
+      "dateModified": "2026-12-17",
+      "about": {
+        "@id": "https://budgetwise-website.vercel.app/#app"
+      }
+    },
+    {
+      "@type": "WebApplication",
       "@id": "https://budgetwise-website.vercel.app/#app",
       "name": "BudgetWise",
-      "applicationCategory": "FinanceApplication",
-      "applicationSubCategory": "Budgeting and personal finance",
-      "operatingSystem": "Web browser, Android, iOS (Progressive Web App)",
       "url": "https://budget-wise-react.vercel.app",
       "installUrl": "https://budget-wise-react.vercel.app",
-      "inLanguage": "en-ZA",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "Budgeting and personal finance",
+      "operatingSystem": "Web, Android, iOS",
+      "description": "BudgetWise is a budgeting app for South Africa. It shows what is safe to spend until payday after bills and savings, sends a reminder before each bill goes off, scans receipts, and lets a household budget together in Family mode. BudgetWise Junior, for teaching children about money, is coming soon.",
+      "inLanguage": "en",
+      "countriesSupported": "ZA",
+      "isAccessibleForFree": true,
+      "image": "https://budgetwise-website.vercel.app/icons/icon-512.png",
+      "screenshot": "https://budgetwise-website.vercel.app/og/en.png",
       "publisher": {
         "@id": "https://budgetwise-website.vercel.app/#organization"
       },
-      "description": "BudgetWise is a budgeting app for South Africa. It shows what is safe to spend until payday after bills and savings, sends a reminder before each bill goes off, scans receipts, and lets a household budget together in Family mode. BudgetWise Junior, for teaching children about money, is coming soon.",
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -106,13 +132,22 @@
   ]
 }
 </script>
+  <!-- /seo:head -->
+  <meta name="theme-color" content="#161513">
+  <meta name="author" content="BudgetWise">
+  <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion')</script>
+  <link rel="preload" href="/fonts/geist-latin-v1.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <!-- Navbar -->
   <nav class="navbar">
     <div class="container nav-container">
-      <a href="#" class="logo">
-        <img src="https://budget-wise-react.vercel.app/icons/icon-192.png" alt="BudgetWise" width="36" height="36">
+      <a href="./" class="logo">
+        <img src="/icons/logo-72.png" alt="" width="36" height="36">
         <span>BudgetWise</span>
       </a>
       <ul class="nav-links">
@@ -129,13 +164,15 @@
           <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
           <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         </button>
-        <a href="https://budget-wise-react.vercel.app" class="btn btn-primary nav-cta" target="_blank">Open app</a>
+        <a href="https://budget-wise-react.vercel.app" class="btn btn-primary nav-cta" target="_blank" rel="noopener">Open app</a>
       </div>
       <button class="mobile-menu-btn" aria-label="Menu">
         <span></span><span></span><span></span>
       </button>
     </div>
   </nav>
+
+  <main id="main">
 
   <!-- Hero -->
   <section class="hero">
@@ -144,7 +181,7 @@
         <h1>Know what&rsquo;s safe to spend until <em>payday</em></h1>
         <p>BudgetWise takes your income, then removes what you&rsquo;ve spent, the bills still to come and what you want to save. What&rsquo;s left is yours to spend.</p>
         <div class="hero-actions">
-          <a href="https://budget-wise-react.vercel.app" class="btn btn-primary btn-lg" target="_blank">Open the app</a>
+          <a href="https://budget-wise-react.vercel.app" class="btn btn-primary btn-lg" target="_blank" rel="noopener">Open the app</a>
           <a href="#features" class="btn btn-outline btn-lg">See how it works</a>
         </div>
         <p class="hero-note">Free while we test it in South Africa. No card needed</p>
@@ -161,7 +198,7 @@
       <div class="stage">
         <div class="app-window">
           <aside class="app-side">
-            <div class="app-brand"><img src="https://budget-wise-react.vercel.app/icons/icon-192.png" alt="">BudgetWise</div>
+            <div class="app-brand"><img src="/icons/logo-72.png" alt="" width="20" height="20">BudgetWise</div>
             <div class="app-switch"><span class="mode-dot personal"></span>Personal</div>
             <ul class="app-nav"><li class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v9H3zM14 3h7v5h-7zM14 12h7v9h-7zM3 16h7v5H3z"/></svg>Overview</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>Expenses</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Bills</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg>Savings</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0012 3z"/></svg>Advice</li></ul>
           </aside>
@@ -270,11 +307,11 @@
           <div class="show-visual">
             <div class="sv-notes">
               <div class="sv-note">
-                <img src="https://budget-wise-react.vercel.app/icons/icon-192.png" alt="">
+                <img src="/icons/logo-72.png" alt="" width="24" height="24">
                 <div><span class="sv-app">BudgetWise &middot; now</span><strong>2 days until your rent is due</strong><span>R4,200 on Friday 1 January.</span></div>
               </div>
               <div class="sv-note faint">
-                <img src="https://budget-wise-react.vercel.app/icons/icon-192.png" alt="">
+                <img src="/icons/logo-72.png" alt="" width="24" height="24">
                 <div><span class="sv-app">BudgetWise &middot; 9:00</span><strong>Gym is due today</strong><span>R459. It isn&rsquo;t marked paid yet.</span></div>
               </div>
             </div>
@@ -462,7 +499,7 @@
             <li class="included">Save as PDF</li>
             <li class="included">Dark and light theme</li>
           </ul>
-          <a href="https://budget-wise-react.vercel.app" class="btn btn-outline btn-block" target="_blank">Get started</a>
+          <a href="https://budget-wise-react.vercel.app" class="btn btn-outline btn-block" target="_blank" rel="noopener">Get started</a>
         </div>
         <div class="pricing-card featured">
           <div class="pricing-header">
@@ -481,7 +518,7 @@
             <li class="included">Priority support</li>
             <li class="included">1-month free trial</li>
           </ul>
-          <a href="https://budget-wise-react.vercel.app" class="btn btn-primary btn-block" target="_blank">Try it free</a>
+          <a href="https://budget-wise-react.vercel.app" class="btn btn-primary btn-block" target="_blank" rel="noopener">Try it free</a>
         </div>
         <div class="pricing-card">
           <div class="pricing-header">
@@ -496,9 +533,37 @@
             <li class="included">New features as they come</li>
             <li class="included">Priority support</li>
           </ul>
-          <a href="https://budget-wise-react.vercel.app" class="btn btn-outline btn-block" target="_blank">Try it free</a>
+          <a href="https://budget-wise-react.vercel.app" class="btn btn-outline btn-block" target="_blank" rel="noopener">Try it free</a>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- Quick answers -->
+  <section id="questions" class="quick">
+    <div class="container">
+      <div class="section-header">
+        <h2>Quick answers</h2>
+      </div>
+      <div class="quick-grid">
+        <div class="quick-item">
+          <h3>What is BudgetWise?</h3>
+          <p>BudgetWise is a budgeting app built for South Africa. It shows what&rsquo;s safe to spend until payday, after your bills and savings, reminds you before each bill goes off, and lets you budget together as a family. It works in any web browser and you can add it to your phone&rsquo;s home screen.</p>
+        </div>
+        <div class="quick-item">
+          <h3>What does safe to spend mean?</h3>
+          <p>It&rsquo;s the money you can spend until your next payday without coming up short. BudgetWise takes your income, then removes what you&rsquo;ve already spent, the bills still to pay before payday, and what you still plan to save this month. Tap the number in the app to see how it&rsquo;s worked out.</p>
+        </div>
+        <div class="quick-item">
+          <h3>Is BudgetWise really free?</h3>
+          <p>Yes. Right now everything is free while we test BudgetWise in South Africa with a small group, and no card is needed. We plan to bring in Pro plans later (about R79 a month or R659 a year), and we will give you clear notice before anyone is charged.</p>
+        </div>
+        <div class="quick-item">
+          <h3>How do bill reminders work?</h3>
+          <p>Add your bills and your payday on the Bills page. Your phone gets a reminder 2 days before each bill goes off, or 1 or 3 days if you choose that in your account. If a bill still isn&rsquo;t marked paid on the day, you get one more reminder. Allow notifications when the app asks, so the reminders can reach you.</p>
+        </div>
+      </div>
+      <p class="quick-more"><a href="faq.html">All questions and answers</a></p>
     </div>
   </section>
 
@@ -509,7 +574,7 @@
       <div class="cta-content">
         <h2>Start with this month</h2>
         <p>Add your income, your payday and your bills. BudgetWise shows you what&rsquo;s safe to spend straight away.</p>
-        <a href="https://budget-wise-react.vercel.app" class="btn btn-light btn-lg" target="_blank">Open the app</a>
+        <a href="https://budget-wise-react.vercel.app" class="btn btn-light btn-lg" target="_blank" rel="noopener">Open the app</a>
       </div>
       </div>
     </div>
@@ -523,32 +588,34 @@
   </section>
 
   <!-- Footer -->
+  </main>
+
   <footer class="footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a href="#" class="logo">
-            <img src="https://budget-wise-react.vercel.app/icons/icon-192.png" alt="BudgetWise" width="32" height="32">
+          <a href="./" class="logo">
+            <img src="/icons/logo-72.png" alt="" width="32" height="32">
             <span>BudgetWise</span>
           </a>
           <p>Know what&rsquo;s safe to spend until payday.</p>
         </div>
         <div class="footer-links">
-          <h4>Product</h4>
+          <h2 class="footer-h">Product</h2>
           <a href="#features">Features</a>
           <a href="#accounts">Family</a>
           <a href="#pricing">Pricing</a>
         </div>
         <div class="footer-links">
-          <h4>Legal</h4>
+          <h2 class="footer-h">Legal</h2>
           <a href="privacy.html">Privacy policy</a>
           <a href="terms.html">Terms of service</a>
           <a href="faq.html">FAQs</a>
         </div>
         <div class="footer-links">
-          <h4>Contact</h4>
+          <h2 class="footer-h">Contact</h2>
           <a href="mailto:ezechiasmulamba@gmail.com">ezechiasmulamba@gmail.com</a>
-          <a href="https://budget-wise-react.vercel.app" target="_blank">Open app</a>
+          <a href="https://budget-wise-react.vercel.app" target="_blank" rel="noopener">Open app</a>
         </div>
       </div>
       <div class="footer-bottom">
