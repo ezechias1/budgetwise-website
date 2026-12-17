@@ -1,26 +1,122 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://budgetwise-website.vercel.app/</loc>
-    <lastmod>2026-08-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://budgetwise-website.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://budgetwise-website.vercel.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://budgetwise-website.vercel.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://budgetwise-website.vercel.app/"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://budgetwise-website.vercel.app/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://budgetwise-website.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://budgetwise-website.vercel.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://budgetwise-website.vercel.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://budgetwise-website.vercel.app/"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://budgetwise-website.vercel.app/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://budgetwise-website.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://budgetwise-website.vercel.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://budgetwise-website.vercel.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://budgetwise-website.vercel.app/"/>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://budgetwise-website.vercel.app/faq.html</loc>
-    <lastmod>2026-08-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://budgetwise-website.vercel.app/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://budgetwise-website.vercel.app/fr/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://budgetwise-website.vercel.app/de/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://budgetwise-website.vercel.app/faq.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://budgetwise-website.vercel.app/fr/faq.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://budgetwise-website.vercel.app/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://budgetwise-website.vercel.app/fr/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://budgetwise-website.vercel.app/de/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://budgetwise-website.vercel.app/faq.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://budgetwise-website.vercel.app/de/faq.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://budgetwise-website.vercel.app/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://budgetwise-website.vercel.app/fr/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://budgetwise-website.vercel.app/de/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://budgetwise-website.vercel.app/faq.html"/>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://budgetwise-website.vercel.app/privacy.html</loc>
-    <lastmod>2026-08-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://budgetwise-website.vercel.app/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://budgetwise-website.vercel.app/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://budgetwise-website.vercel.app/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://budgetwise-website.vercel.app/privacy.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://budgetwise-website.vercel.app/fr/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://budgetwise-website.vercel.app/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://budgetwise-website.vercel.app/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://budgetwise-website.vercel.app/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://budgetwise-website.vercel.app/privacy.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://budgetwise-website.vercel.app/de/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://budgetwise-website.vercel.app/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://budgetwise-website.vercel.app/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://budgetwise-website.vercel.app/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://budgetwise-website.vercel.app/privacy.html"/>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://budgetwise-website.vercel.app/terms.html</loc>
-    <lastmod>2026-08-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://budgetwise-website.vercel.app/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://budgetwise-website.vercel.app/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://budgetwise-website.vercel.app/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://budgetwise-website.vercel.app/terms.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://budgetwise-website.vercel.app/fr/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://budgetwise-website.vercel.app/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://budgetwise-website.vercel.app/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://budgetwise-website.vercel.app/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://budgetwise-website.vercel.app/terms.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://budgetwise-website.vercel.app/de/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://budgetwise-website.vercel.app/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://budgetwise-website.vercel.app/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://budgetwise-website.vercel.app/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://budgetwise-website.vercel.app/terms.html"/>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
