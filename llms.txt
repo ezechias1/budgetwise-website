@@ -7,7 +7,7 @@
 
 Website: https://budgetwiseglobal.com
 App: https://budget-wise-react.vercel.app
-Contact: ezechiasmulamba@gmail.com
+Contact: hello@budgetwiseglobal.com
 Currency: ZAR (South African Rand).
 
 ## Status and pricing

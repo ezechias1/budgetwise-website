@@ -10,5 +10,5 @@
 export default {
   siteUrl: 'https://budgetwiseglobal.com', // no slash at the end
   appUrl: 'https://budget-wise-react.vercel.app', // no slash at the end
-  email: 'ezechiasmulamba@gmail.com',
+  email: 'hello@budgetwiseglobal.com',
 };

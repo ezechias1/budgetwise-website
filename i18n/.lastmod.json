@@ -1,50 +1,50 @@
 {
   "/": {
-    "hash": "3ac6cf748e19",
-    "date": "2026-12-17"
+    "hash": "0835393b03f8",
+    "date": "2026-12-18"
   },
   "/fr/": {
-    "hash": "b0e2215a7152",
-    "date": "2026-12-17"
+    "hash": "428628af42ca",
+    "date": "2026-12-18"
   },
   "/de/": {
-    "hash": "98030d66f4a6",
-    "date": "2026-12-17"
+    "hash": "a3e09aa0be21",
+    "date": "2026-12-18"
   },
   "/faq.html": {
-    "hash": "12bfb14bae51",
-    "date": "2026-12-17"
+    "hash": "6aed62453a8d",
+    "date": "2026-12-18"
   },
   "/fr/faq.html": {
-    "hash": "4882ab60d80b",
-    "date": "2026-12-17"
+    "hash": "f999a45dddbc",
+    "date": "2026-12-18"
   },
   "/de/faq.html": {
-    "hash": "72e58f4c1d35",
-    "date": "2026-12-17"
+    "hash": "b748b638e570",
+    "date": "2026-12-18"
   },
   "/privacy.html": {
-    "hash": "871db7fd7f3b",
+    "hash": "50fe87889f54",
     "date": "2026-12-18"
   },
   "/fr/privacy.html": {
-    "hash": "84482291a451",
+    "hash": "7a7f1115976b",
     "date": "2026-12-18"
   },
   "/de/privacy.html": {
-    "hash": "c1fb1cebf890",
+    "hash": "64eee4c194ae",
     "date": "2026-12-18"
   },
   "/terms.html": {
-    "hash": "b4597cffbfd8",
-    "date": "2026-12-17"
+    "hash": "50767baecbc2",
+    "date": "2026-12-18"
   },
   "/fr/terms.html": {
-    "hash": "81309389b165",
-    "date": "2026-12-17"
+    "hash": "9e3ba7e26ebf",
+    "date": "2026-12-18"
   },
   "/de/terms.html": {
-    "hash": "465ce9c3dd30",
-    "date": "2026-12-17"
+    "hash": "8dc1ff8774a4",
+    "date": "2026-12-18"
   }
 }

@@ -7,7 +7,7 @@
 
 Website: https://budgetwiseglobal.com
 App: https://budget-wise-react.vercel.app
-Contact: ezechiasmulamba@gmail.com
+Contact: hello@budgetwiseglobal.com
 Currency: ZAR (South African Rand).
 
 ## Status and pricing
@@ -140,7 +140,7 @@ Yes. Go to Account settings and use the "Delete All My Data" button. This will p
 
 ### How do I contact support?
 
-For any questions, issues, or feedback, email us at ezechiasmulamba@gmail.com. We typically respond within 24 hours.
+For any questions, issues, or feedback, email us at hello@budgetwiseglobal.com. We typically respond within 24 hours.
 
 ## Questions fréquentes (French)
 
@@ -204,7 +204,7 @@ Oui. Allez dans les réglages du compte et utilisez le bouton « Supprimer toute
 
 ### Comment contacter l’assistance ?
 
-Pour toute question, tout problème ou toute remarque, écrivez-nous à ezechiasmulamba@gmail.com. Nous répondons en général sous 24 heures.
+Pour toute question, tout problème ou toute remarque, écrivez-nous à hello@budgetwiseglobal.com. Nous répondons en général sous 24 heures.
 
 ## Häufige Fragen (German)
 
@@ -268,4 +268,4 @@ Ja. Geh in die Kontoeinstellungen und nutze die Schaltfläche „Alle meine Date
 
 ### Wie erreiche ich den Support?
 
-Bei Fragen, Problemen oder Feedback schreib uns an ezechiasmulamba@gmail.com. Wir antworten meist innerhalb von 24 Stunden.
+Bei Fragen, Problemen oder Feedback schreib uns an hello@budgetwiseglobal.com. Wir antworten meist innerhalb von 24 Stunden.
