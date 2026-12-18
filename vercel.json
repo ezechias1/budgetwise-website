@@ -34,15 +34,15 @@
   ],
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/:path((?!moved\\.html|moved\\.js|icons/).*)",
       "has": [
         {
           "type": "host",
-          "value": "budgetwise-website.vercel.app"
+          "value": "^budgetwise-website(-git-main)?(-ezechias1s-projects)?\\.vercel\\.app$"
         }
       ],
-      "destination": "https://budgetwiseglobal.com/:path*",
-      "permanent": true
+      "destination": "/moved.html",
+      "permanent": false
     }
   ]
 }
