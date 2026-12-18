@@ -56,8 +56,7 @@ banking usernames or passwords.
 
 Data is stored on Supabase with encryption in transit and at rest, and
 row-level security. The app is hosted on Vercel and uses Vercel Web Analytics
-and Speed Insights for aggregate usage; Google Analytics runs on the public
-marketing and policy pages. Users can export their data or delete their account
+and Speed Insights for aggregate usage. This website itself has no analytics. Users can export their data or delete their account
 and all associated data from Account settings. Handled in line with POPIA.
 
 - Privacy Policy: {{SITE}}/privacy.html
