@@ -463,4 +463,11 @@ export default [
     'Diese Website nutzt keine Analysedienste. Sie speichert nur zwei kleine Einstellungen in deinem Browser: ein Cookie (bw_lang), das sich ein Jahr lang die Sprache merkt, die du mit dem Sprachumschalter gewählt hast, und deine Wahl zwischen hellem und dunklem Modus im lokalen Speicher.'],
   ['Last updated: 18 December 2026',
     'Zuletzt aktualisiert: 18. Dezember 2026'],
+  // ----- Privacy: country, error reports (18 Dec 2026) -----
+  ['<strong>Error reports, feedback and screen counts:</strong> If the app hits an error, or you send a report or feedback, we save a short note about it with your device type and the screen you were on. We also count which screens are opened. We remove emails and amounts first, and never save what is on your screens.',
+    '<strong>Fehlerberichte, Feedback und Bildschirmzählung:</strong> Wenn in der App ein Fehler auftritt oder du eine Meldung oder Feedback sendest, speichern wir eine kurze Notiz mit deinem Gerätetyp und dem Bildschirm, auf dem du warst. Wir zählen auch, welche Bildschirme geöffnet werden. E-Mails und Beträge entfernen wir vorher, und den Inhalt deiner Bildschirme speichern wir nie.'],
+  ['<strong>Country:</strong> The country you choose when you sign up',
+    '<strong>Land:</strong> Das Land, das du bei der Anmeldung wählst'],
+  ['To set your currency, and to count how many people use BudgetWise in each country, which mode they use and whether they are on Pro. We only look at these as totals, never at one person on their own',
+    'Um deine Währung festzulegen und zu zählen, wie viele Menschen BudgetWise in jedem Land nutzen, welchen Modus sie nutzen und ob sie Pro haben. Wir sehen uns nur Summen an, nie eine einzelne Person'],
 ];
