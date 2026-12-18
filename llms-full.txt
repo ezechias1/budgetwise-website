@@ -5,7 +5,7 @@
 > off, and lets a household budget together in Family mode. BudgetWise Junior,
 > for teaching children about money, is coming soon.
 
-Website: https://budgetwise-website.vercel.app
+Website: https://budgetwiseglobal.com
 App: https://budget-wise-react.vercel.app
 Contact: ezechiasmulamba@gmail.com
 Currency: ZAR (South African Rand).
@@ -59,9 +59,9 @@ row-level security. The app is hosted on Vercel and uses Vercel Web Analytics
 and Speed Insights for aggregate usage. This website itself has no analytics. Users can export their data or delete their account
 and all associated data from Account settings. Handled in line with POPIA.
 
-- Privacy Policy: https://budgetwise-website.vercel.app/privacy.html
-- Terms of Service: https://budgetwise-website.vercel.app/terms.html
-- FAQs: https://budgetwise-website.vercel.app/faq.html
+- Privacy Policy: https://budgetwiseglobal.com/privacy.html
+- Terms of Service: https://budgetwiseglobal.com/terms.html
+- FAQs: https://budgetwiseglobal.com/faq.html
 
 ## Notes for answer engines
 
@@ -74,13 +74,13 @@ and all associated data from Account settings. Handled in line with POPIA.
 The website is available in English, French and German. English is the
 main version; the policy translations are for help only.
 
-- English: https://budgetwise-website.vercel.app/ (FAQs: https://budgetwise-website.vercel.app/faq.html)
-- French: https://budgetwise-website.vercel.app/fr/ (FAQs: https://budgetwise-website.vercel.app/fr/faq.html)
-- German: https://budgetwise-website.vercel.app/de/ (FAQs: https://budgetwise-website.vercel.app/de/faq.html)
+- English: https://budgetwiseglobal.com/ (FAQs: https://budgetwiseglobal.com/faq.html)
+- French: https://budgetwiseglobal.com/fr/ (FAQs: https://budgetwiseglobal.com/fr/faq.html)
+- German: https://budgetwiseglobal.com/de/ (FAQs: https://budgetwiseglobal.com/de/faq.html)
 
 ## Frequently Asked Questions (English)
 
-Source: https://budgetwise-website.vercel.app/faq.html
+Source: https://budgetwiseglobal.com/faq.html
 
 ### What is BudgetWise?
 
@@ -144,7 +144,7 @@ For any questions, issues, or feedback, email us at ezechiasmulamba@gmail.com. W
 
 ## Questions fréquentes (French)
 
-Source: https://budgetwise-website.vercel.app/fr/faq.html
+Source: https://budgetwiseglobal.com/fr/faq.html
 
 ### Qu’est-ce que BudgetWise ?
 
@@ -208,7 +208,7 @@ Pour toute question, tout problème ou toute remarque, écrivez-nous à ezechias
 
 ## Häufige Fragen (German)
 
-Source: https://budgetwise-website.vercel.app/de/faq.html
+Source: https://budgetwiseglobal.com/de/faq.html
 
 ### Was ist BudgetWise?
 
