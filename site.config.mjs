@@ -9,6 +9,6 @@
 // robots.txt, llms.txt and llms-full.txt. No other file needs editing.
 export default {
   siteUrl: 'https://budgetwiseglobal.com', // no slash at the end
-  appUrl: 'https://budget-wise-react.vercel.app', // no slash at the end
+  appUrl: 'https://app.budgetwiseglobal.com', // no slash at the end
   email: 'hello@budgetwiseglobal.com',
 };
