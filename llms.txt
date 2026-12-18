@@ -6,7 +6,7 @@
 > for teaching children about money, is coming soon.
 
 Website: https://budgetwiseglobal.com
-App: https://budget-wise-react.vercel.app
+App: https://app.budgetwiseglobal.com
 Contact: hello@budgetwiseglobal.com
 Currency: ZAR (South African Rand).
 
