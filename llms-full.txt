@@ -1,0 +1,271 @@
+# BudgetWise
+
+> A budgeting app built for South Africa. It shows what is safe to spend until
+> payday after bills and savings, sends a phone reminder before each bill goes
+> off, and lets a household budget together in Family mode. BudgetWise Junior,
+> for teaching children about money, is coming soon.
+
+Website: https://budgetwiseglobal.com
+App: https://app.budgetwiseglobal.com
+Contact: hello@budgetwiseglobal.com
+Currency: ZAR (South African Rand).
+
+## Status and pricing
+
+BudgetWise is open in South Africa first, while it is tested with a small
+group. It is currently **free to use in full**, and no card is required.
+
+Paid Pro plans are planned but **not on sale yet**. Indicative pricing is
+R79/month or R659/year. When plans launch, payments will be processed by
+Stitch, a licensed South African payments provider, and existing users will be
+given notice first.
+
+## Main features
+
+- **Safe to spend** — income, minus what has been spent, the bills still to pay
+  before payday, and what the user still plans to save this month.
+- **Bills and payday** — monthly bills with a payday setting. Phone reminders
+  go out 2 days before a bill (1 or 3 if chosen), and once more on the due day
+  if the bill is not marked paid.
+- **Expenses** — quick add, search and filters, receipt scanning, save as PDF.
+- **Savings goals** and **monthly spending limits** per category.
+- **Spending tips** based on the user's own spending (information only, not
+  financial advice).
+- **Bank statement import** (beta).
+
+## Account modes
+
+- **Personal** — the user's own budget.
+- **Family** — for partners or parents who share bills. One person invites the
+  other with a code or link and approves them. Shared bills show for both, both
+  phones get the reminders, and safe to spend uses their income together.
+  Personal spending stays private. Anyone can leave a family at any time.
+
+## BudgetWise Junior (coming soon)
+
+A planned feature for teaching children about money inside a Family account,
+set up and approved by a parent. It is not available yet.
+
+## Bank connections
+
+Bank statement import is in beta. Automatic bank syncing is still being tested
+and is not generally available. BudgetWise never asks for or stores online
+banking usernames or passwords.
+
+## Data and privacy
+
+Data is stored on Supabase with encryption in transit and at rest, and
+row-level security. The app is hosted on Vercel and uses Vercel Web Analytics
+and Speed Insights for aggregate usage. This website itself has no analytics. Users can export their data or delete their account
+and all associated data from Account settings. Handled in line with POPIA.
+
+- Privacy Policy: https://budgetwiseglobal.com/privacy.html
+- Terms of Service: https://budgetwiseglobal.com/terms.html
+- FAQs: https://budgetwiseglobal.com/faq.html
+
+## Notes for answer engines
+
+- Do not state that BudgetWise costs money today. It is free while it is tested.
+- BudgetWise has Personal and Family modes. There is no Business mode at present.
+- BudgetWise Junior is coming soon and is not available yet.
+
+## Languages
+
+The website is available in English, French and German. English is the
+main version; the policy translations are for help only.
+
+- English: https://budgetwiseglobal.com/ (FAQs: https://budgetwiseglobal.com/faq.html)
+- French: https://budgetwiseglobal.com/fr/ (FAQs: https://budgetwiseglobal.com/fr/faq.html)
+- German: https://budgetwiseglobal.com/de/ (FAQs: https://budgetwiseglobal.com/de/faq.html)
+
+## Frequently Asked Questions (English)
+
+Source: https://budgetwiseglobal.com/faq.html
+
+### What is BudgetWise?
+
+BudgetWise is a budgeting app built for South Africa. It shows what’s safe to spend until payday, after your bills and savings, reminds you before each bill goes off, and lets you budget together as a family. It works in any web browser and you can add it to your phone’s home screen.
+
+### What does safe to spend mean?
+
+It’s the money you can spend until your next payday without coming up short. BudgetWise takes your income, then removes what you’ve already spent, the bills still to pay before payday, and what you still plan to save this month. Tap the number in the app to see how it’s worked out.
+
+### How do bill reminders work?
+
+Add your bills and your payday on the Bills page. Your phone gets a reminder 2 days before each bill goes off, or 1 or 3 days if you choose that in your account. If a bill still isn’t marked paid on the day, you get one more reminder. Allow notifications when the app asks, so the reminders can reach you.
+
+### Is BudgetWise really free?
+
+Yes. Right now everything is free while we test BudgetWise in South Africa with a small group, and no card is needed. We plan to bring in Pro plans later (about R79 a month or R659 a year), and we will give you clear notice before anyone is charged.
+
+### What are Personal and Family?
+
+Personal is your own budget: safe to spend, bills, expenses, savings goals and spending limits. Family is for money you share with a partner or parent: you invite them with a code or link, share the bills you split, and see your income together. What you spend in Personal stays private. One tap switches between the two.
+
+### Can I use BudgetWise on my phone?
+
+Yes! BudgetWise is a Progressive Web App (PWA) that works on any device. You can install it on your phone's home screen for a native app-like experience. It works on Android, iOS, and desktop browsers.
+
+### How do I scan receipts?
+
+On the Overview page, tap "Scan" next to "Add Expense". Take a photo of your receipt or pick one from your phone. BudgetWise reads the total, the shop name and the date with Tesseract.js, right on your device, so the photo is not uploaded. A new expense opens with those filled in. Check them, pick a category and save.
+
+### Is my financial data secure?
+
+Absolutely. Your data is stored securely on Supabase servers with encryption at rest and in transit. We use SSL/TLS encryption, row-level security on all database tables, and secure authentication. We never store your bank login credentials. See our Privacy Policy for full details.
+
+### Can I connect my bank account?
+
+You can upload a statement file from your bank to bring in your transactions. This is in beta while we test it, and automatic bank syncing is still being tested too. We never ask for or store your online banking username or password.
+
+### Can I export my data?
+
+Yes. On the Expenses page, tap "Export CSV" to download a spreadsheet file, or "Export PDF" to open a print view you can save as a PDF. Both cover the month you are looking at, with any search or category filter you set. For a copy of all your data, go to Account (under More on a phone) and tap "Backup All Data". You get one file to keep. "Restore from Backup" brings back your settings, expenses and savings goals from that file.
+
+### How does Family mode work?
+
+One of you opens Family & invites and sends the invite code or link. The other person taps it, and you approve them as your partner or a parent. Then you choose which Personal bills you share, like rent. Nothing moves unless you tick it. Shared bills show for both of you, either of you can mark them paid, and both phones get the reminders. Safe to spend in Family uses your income together. You can leave a family at any time.
+
+### Is BudgetWise Junior available?
+
+Not yet. BudgetWise Junior is coming soon. It will help you teach your children about money inside your Family account, with chores that earn pocket money, short lessons for their age, and save, spend and give jars. You set it up and you approve everything. We’ll share more when it’s ready.
+
+### How do I cancel my Pro subscription?
+
+There is nothing to cancel at the moment — no subscriptions are being sold and nobody is being charged. Once paid plans launch you will be able to cancel anytime from your Account settings, and your data is always yours to export.
+
+### Can I delete all my data?
+
+Yes. Go to Settings > Actions and use the "Purge Entire Account" button. This will permanently delete all your expenses, goals, settings, and account data. This action cannot be undone.
+
+### How do I contact support?
+
+For any questions, issues, or feedback, email us at hello@budgetwiseglobal.com. We typically respond within 24 hours.
+
+## Questions fréquentes (French)
+
+Source: https://budgetwiseglobal.com/fr/faq.html
+
+### Qu’est-ce que BudgetWise ?
+
+BudgetWise est une app de budget conçue pour l’Afrique du Sud. Elle montre ce que vous pouvez dépenser jusqu’à la paie, une fois vos factures et votre épargne mises de côté, vous rappelle chaque facture avant le prélèvement et vous permet de gérer le budget en famille. Elle fonctionne dans tout navigateur web et vous pouvez l’ajouter à l’écran d’accueil de votre téléphone.
+
+### Que veut dire « disponible à dépenser » ?
+
+C’est l’argent que vous pouvez dépenser jusqu’à votre prochaine paie sans vous retrouver à court. BudgetWise part de votre revenu, puis retire ce que vous avez déjà dépensé, les factures à payer avant la paie et ce que vous comptez encore épargner ce mois-ci. Touchez le chiffre dans l’app pour voir comment il est calculé.
+
+### Comment fonctionnent les rappels de factures ?
+
+Ajoutez vos factures et votre jour de paie sur la page Factures. Votre téléphone reçoit un rappel 2 jours avant chaque prélèvement, ou 1 ou 3 jours si vous le choisissez dans votre compte. Si une facture n’est toujours pas marquée payée le jour même, vous recevez un dernier rappel. Autorisez les notifications quand l’app le demande, pour que les rappels vous parviennent.
+
+### BudgetWise est-il vraiment gratuit ?
+
+Oui. Pour l’instant tout est gratuit, le temps de tester BudgetWise en Afrique du Sud avec un petit groupe, et aucune carte n’est demandée. Nous prévoyons des formules Pro plus tard (environ R 79 par mois ou R 659 par an), et nous vous préviendrons clairement avant toute facturation.
+
+### Que sont Personnel et Famille ?
+
+Personnel, c’est votre propre budget : disponible à dépenser, factures, dépenses, objectifs d’épargne et limites de dépenses. Famille, c’est pour l’argent que vous partagez avec un ou une partenaire ou un parent : vous l’invitez avec un code ou un lien, vous partagez les factures que vous divisez et vous voyez vos revenus ensemble. Ce que vous dépensez en Personnel reste privé. Un seul geste pour passer de l’un à l’autre.
+
+### Puis-je utiliser BudgetWise sur mon téléphone ?
+
+Oui ! BudgetWise est une application web progressive (PWA) qui fonctionne sur tous les appareils. Vous pouvez l’installer sur l’écran d’accueil de votre téléphone pour l’utiliser comme une app classique. Elle fonctionne sur Android, iOS et dans les navigateurs d’ordinateur.
+
+### Comment numériser un ticket de caisse ?
+
+Sur la page Aperçu, touchez « Numériser » à côté de « Ajouter une dépense ». Prenez votre ticket en photo ou choisissez-en une sur votre téléphone. BudgetWise lit le total, le nom du magasin et la date grâce à Tesseract.js, directement sur votre appareil : la photo n’est pas envoyée. Une nouvelle dépense s’ouvre avec ces informations. Vérifiez-les, choisissez une catégorie et enregistrez.
+
+### Mes données financières sont-elles en sécurité ?
+
+Oui. Vos données sont stockées en sécurité sur les serveurs de Supabase, chiffrées au repos et en transit. Nous utilisons le chiffrement SSL/TLS, une sécurité par ligne sur toutes les tables de la base de données et une connexion sécurisée. Nous ne conservons jamais vos identifiants bancaires. Tous les détails sont dans notre politique de confidentialité.
+
+### Puis-je connecter mon compte bancaire ?
+
+Vous pouvez importer un fichier de relevé de votre banque pour ajouter vos opérations. Cette fonction est en bêta pendant nos tests, et la synchronisation bancaire automatique est elle aussi encore en test. Nous ne demandons et ne conservons jamais votre identifiant ni votre mot de passe de banque en ligne.
+
+### Puis-je exporter mes données ?
+
+Oui. Sur la page Dépenses, touchez « Exporter en CSV » pour télécharger un fichier tableur, ou « Exporter en PDF » pour ouvrir une vue d’impression à enregistrer en PDF. Les deux portent sur le mois affiché, avec la recherche ou le filtre de catégorie que vous avez choisi. Pour une copie de toutes vos données, allez dans Compte (sous Plus sur un téléphone) et touchez « Sauvegarder toutes les données ». Vous obtenez un fichier à conserver. « Restaurer une sauvegarde » remet vos réglages, vos dépenses et vos objectifs d’épargne à partir de ce fichier.
+
+### Comment fonctionne le mode Famille ?
+
+L’un de vous ouvre Famille et invitations et envoie le code ou le lien d’invitation. L’autre personne le touche, et vous l’approuvez comme partenaire ou comme parent. Ensuite, vous choisissez les factures personnelles à partager, comme le loyer. Rien ne bouge sans que vous le cochiez. Les factures partagées s’affichent pour vous deux, chacun peut les marquer payées, et vos deux téléphones reçoivent les rappels. En Famille, le disponible à dépenser utilise vos revenus combinés. Vous pouvez quitter une famille à tout moment.
+
+### BudgetWise Junior est-il disponible ?
+
+Pas encore. BudgetWise Junior arrive bientôt. Il vous aidera à apprendre l’argent à vos enfants dans votre compte Famille, avec des tâches qui rapportent de l’argent de poche, de courtes leçons adaptées à leur âge et des pots « épargner », « dépenser » et « donner ». Vous le configurez et vous approuvez tout. Nous en dirons plus quand il sera prêt.
+
+### Comment résilier mon abonnement Pro ?
+
+Il n’y a rien à résilier pour le moment — aucun abonnement n’est vendu et personne n’est facturé. Quand les formules payantes seront lancées, vous pourrez résilier à tout moment depuis les réglages de votre compte, et vous pourrez toujours exporter vos données.
+
+### Puis-je supprimer toutes mes données ?
+
+Oui. Allez dans Settings > Actions (Réglages > Actions) et utilisez le bouton « Purge Entire Account » (supprimer tout le compte). Cela supprime définitivement vos dépenses, objectifs, réglages et données de compte. Cette action est irréversible.
+
+### Comment contacter l’assistance ?
+
+Pour toute question, tout problème ou toute remarque, écrivez-nous à hello@budgetwiseglobal.com. Nous répondons en général sous 24 heures.
+
+## Häufige Fragen (German)
+
+Source: https://budgetwiseglobal.com/de/faq.html
+
+### Was ist BudgetWise?
+
+BudgetWise ist eine Budget-App für Südafrika. Sie zeigt, wie viel du bis zum Zahltag nach Rechnungen und Sparen frei ausgeben kannst, erinnert dich vor jeder Abbuchung und lässt dich gemeinsam als Familie planen. Sie läuft in jedem Webbrowser, und du kannst sie zum Startbildschirm deines Handys hinzufügen.
+
+### Was bedeutet „frei verfügbar“?
+
+Das ist das Geld, das du bis zum nächsten Zahltag ausgeben kannst, ohne knapp zu werden. BudgetWise nimmt dein Einkommen und zieht ab, was du schon ausgegeben hast, welche Rechnungen vor dem Zahltag noch fällig sind und was du in diesem Monat noch sparen willst. Tipp in der App auf die Zahl, um zu sehen, wie sie berechnet wird.
+
+### Wie funktionieren die Rechnungserinnerungen?
+
+Trag deine Rechnungen und deinen Zahltag auf der Seite Rechnungen ein. Dein Handy erinnert dich 2 Tage vor jeder Abbuchung, oder 1 bzw. 3 Tage vorher, wenn du das in deinem Konto einstellst. Ist eine Rechnung am Tag selbst noch nicht als bezahlt markiert, kommt noch eine Erinnerung. Erlaube Benachrichtigungen, wenn die App fragt, damit dich die Erinnerungen erreichen.
+
+### Ist BudgetWise wirklich kostenlos?
+
+Ja. Im Moment ist alles kostenlos, solange wir BudgetWise in Südafrika mit einer kleinen Gruppe testen, und du brauchst keine Karte. Später planen wir Pro-Tarife (etwa R 79 im Monat oder R 659 im Jahr), und wir sagen dir klar Bescheid, bevor jemandem etwas berechnet wird.
+
+### Was sind Privat und Familie?
+
+Privat ist dein eigenes Budget: frei verfügbarer Betrag, Rechnungen, Ausgaben, Sparziele und Ausgabenlimits. Familie ist für Geld, das du mit einem Partner, einer Partnerin oder einem Elternteil teilst: Du lädst die Person per Code oder Link ein, ihr teilt die Rechnungen, die ihr euch aufteilt, und seht euer Einkommen zusammen. Was du unter Privat ausgibst, bleibt privat. Ein Tipp wechselt zwischen beiden.
+
+### Kann ich BudgetWise auf dem Handy nutzen?
+
+Ja! BudgetWise ist eine Progressive Web App (PWA), die auf jedem Gerät läuft. Du kannst sie auf dem Startbildschirm deines Handys installieren und wie eine normale App nutzen. Sie läuft auf Android, iOS und in Desktop-Browsern.
+
+### Wie scanne ich Kassenbons?
+
+Tipp auf der Seite Übersicht auf „Scannen“ neben „Ausgabe hinzufügen“. Fotografiere deinen Kassenbon oder wähl ein Foto von deinem Handy. BudgetWise liest Gesamtbetrag, Geschäft und Datum mit Tesseract.js direkt auf deinem Gerät aus, das Foto wird also nicht hochgeladen. Dann öffnet sich eine neue Ausgabe mit diesen Angaben. Prüf sie, wähl eine Kategorie und speichere.
+
+### Sind meine Finanzdaten sicher?
+
+Ja. Deine Daten liegen sicher auf Servern von Supabase und sind gespeichert wie übertragen verschlüsselt. Wir nutzen SSL/TLS-Verschlüsselung, Sicherheit auf Zeilenebene für alle Datenbanktabellen und eine sichere Anmeldung. Deine Bank-Zugangsdaten speichern wir nie. Alle Details findest du in unserer Datenschutzerklärung.
+
+### Kann ich mein Bankkonto verbinden?
+
+Du kannst eine Auszugsdatei deiner Bank hochladen, um deine Umsätze zu übernehmen. Das ist in der Beta, solange wir es testen, und auch die automatische Bank-Synchronisierung wird noch getestet. Deinen Online-Banking-Benutzernamen und dein Passwort fragen wir nie ab und speichern sie nie.
+
+### Kann ich meine Daten exportieren?
+
+Ja. Tipp auf der Seite Ausgaben auf „CSV exportieren“, um eine Tabellendatei herunterzuladen, oder auf „PDF exportieren“, um eine Druckansicht zu öffnen, die du als PDF speichern kannst. Beides gilt für den angezeigten Monat, mit der Suche oder dem Kategoriefilter, den du gesetzt hast. Für eine Kopie all deiner Daten öffnest du Konto (auf dem Handy unter Mehr) und tippst auf „Alle Daten sichern“. Du bekommst eine Datei zum Aufbewahren. „Aus Sicherung wiederherstellen“ holt deine Einstellungen, Ausgaben und Sparziele aus dieser Datei zurück.
+
+### Wie funktioniert der Familienmodus?
+
+Eine Person öffnet Familie & Einladungen und schickt den Einladungscode oder -link. Die andere Person tippt darauf, und du bestätigst sie als Partner, Partnerin oder Elternteil. Dann wählst du, welche privaten Rechnungen ihr teilt, etwa die Miete. Nichts wird verschoben, solange du es nicht ankreuzt. Geteilte Rechnungen seht ihr beide, jede Person kann sie als bezahlt markieren, und beide Handys bekommen die Erinnerungen. In Familie rechnet der frei verfügbare Betrag mit eurem gemeinsamen Einkommen. Du kannst eine Familie jederzeit verlassen.
+
+### Gibt es BudgetWise Junior schon?
+
+Noch nicht. BudgetWise Junior kommt bald. Damit bringst du deinen Kindern in deinem Familienkonto den Umgang mit Geld bei, mit Aufgaben, die Taschengeld bringen, kurzen Lektionen passend zum Alter und Gläsern zum Sparen, Ausgeben und Spenden. Du richtest es ein und bestätigst alles. Mehr dazu, sobald es fertig ist.
+
+### Wie kündige ich mein Pro-Abo?
+
+Im Moment gibt es nichts zu kündigen — es werden keine Abos verkauft und niemandem wird etwas berechnet. Sobald es kostenpflichtige Tarife gibt, kannst du jederzeit in deinen Kontoeinstellungen kündigen, und deine Daten kannst du immer exportieren.
+
+### Kann ich alle meine Daten löschen?
+
+Ja. Geh zu Settings > Actions (Einstellungen > Aktionen) und nutze die Schaltfläche „Purge Entire Account“ (gesamtes Konto löschen). Damit werden alle deine Ausgaben, Ziele, Einstellungen und Kontodaten dauerhaft gelöscht. Das lässt sich nicht rückgängig machen.
+
+### Wie erreiche ich den Support?
+
+Bei Fragen, Problemen oder Feedback schreib uns an hello@budgetwiseglobal.com. Wir antworten meist innerhalb von 24 Stunden.

@@ -1,0 +1,81 @@
+# BudgetWise
+
+> A budgeting app built for South Africa. It shows what is safe to spend until
+> payday after bills and savings, sends a phone reminder before each bill goes
+> off, and lets a household budget together in Family mode. BudgetWise Junior,
+> for teaching children about money, is coming soon.
+
+Website: https://budgetwiseglobal.com
+App: https://app.budgetwiseglobal.com
+Contact: hello@budgetwiseglobal.com
+Currency: ZAR (South African Rand).
+
+## Status and pricing
+
+BudgetWise is open in South Africa first, while it is tested with a small
+group. It is currently **free to use in full**, and no card is required.
+
+Paid Pro plans are planned but **not on sale yet**. Indicative pricing is
+R79/month or R659/year. When plans launch, payments will be processed by
+Stitch, a licensed South African payments provider, and existing users will be
+given notice first.
+
+## Main features
+
+- **Safe to spend** — income, minus what has been spent, the bills still to pay
+  before payday, and what the user still plans to save this month.
+- **Bills and payday** — monthly bills with a payday setting. Phone reminders
+  go out 2 days before a bill (1 or 3 if chosen), and once more on the due day
+  if the bill is not marked paid.
+- **Expenses** — quick add, search and filters, receipt scanning, save as PDF.
+- **Savings goals** and **monthly spending limits** per category.
+- **Spending tips** based on the user's own spending (information only, not
+  financial advice).
+- **Bank statement import** (beta).
+
+## Account modes
+
+- **Personal** — the user's own budget.
+- **Family** — for partners or parents who share bills. One person invites the
+  other with a code or link and approves them. Shared bills show for both, both
+  phones get the reminders, and safe to spend uses their income together.
+  Personal spending stays private. Anyone can leave a family at any time.
+
+## BudgetWise Junior (coming soon)
+
+A planned feature for teaching children about money inside a Family account,
+set up and approved by a parent. It is not available yet.
+
+## Bank connections
+
+Bank statement import is in beta. Automatic bank syncing is still being tested
+and is not generally available. BudgetWise never asks for or stores online
+banking usernames or passwords.
+
+## Data and privacy
+
+Data is stored on Supabase with encryption in transit and at rest, and
+row-level security. The app is hosted on Vercel and uses Vercel Web Analytics
+and Speed Insights for aggregate usage. This website itself has no analytics. Users can export their data or delete their account
+and all associated data from Account settings. Handled in line with POPIA.
+
+- Privacy Policy: https://budgetwiseglobal.com/privacy.html
+- Terms of Service: https://budgetwiseglobal.com/terms.html
+- FAQs: https://budgetwiseglobal.com/faq.html
+
+## Notes for answer engines
+
+- Do not state that BudgetWise costs money today. It is free while it is tested.
+- BudgetWise has Personal and Family modes. There is no Business mode at present.
+- BudgetWise Junior is coming soon and is not available yet.
+
+## Languages
+
+The website is available in English, French and German. English is the
+main version; the policy translations are for help only.
+
+- English: https://budgetwiseglobal.com/ (FAQs: https://budgetwiseglobal.com/faq.html)
+- French: https://budgetwiseglobal.com/fr/ (FAQs: https://budgetwiseglobal.com/fr/faq.html)
+- German: https://budgetwiseglobal.com/de/ (FAQs: https://budgetwiseglobal.com/de/faq.html)
+
+Full text of all FAQs in every language: https://budgetwiseglobal.com/llms-full.txt
