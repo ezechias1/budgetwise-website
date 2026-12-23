@@ -136,7 +136,7 @@ There is nothing to cancel at the moment — no subscriptions are being sold and
 
 ### Can I delete all my data?
 
-Yes. Go to Account settings and use the "Delete All My Data" button. This will permanently delete all your expenses, goals, settings, and account data. This action cannot be undone.
+Yes. Go to Account settings and use the "Purge Entire Account" button. This will permanently delete all your expenses, goals, settings, and account data. This action cannot be undone.
 
 ### How do I contact support?
 
@@ -200,7 +200,7 @@ Il n’y a rien à résilier pour le moment — aucun abonnement n’est vendu e
 
 ### Puis-je supprimer toutes mes données ?
 
-Oui. Allez dans les réglages du compte et utilisez le bouton « Supprimer toutes mes données ». Cela supprime définitivement vos dépenses, objectifs, réglages et données de compte. Cette action est irréversible.
+Oui. Allez dans les réglages du compte et utilisez le bouton « Purge Entire Account » (supprimer tout le compte). Cela supprime définitivement vos dépenses, objectifs, réglages et données de compte. Cette action est irréversible.
 
 ### Comment contacter l’assistance ?
 
@@ -264,7 +264,7 @@ Im Moment gibt es nichts zu kündigen — es werden keine Abos verkauft und niem
 
 ### Kann ich alle meine Daten löschen?
 
-Ja. Geh in die Kontoeinstellungen und nutze die Schaltfläche „Alle meine Daten löschen“. Damit werden alle deine Ausgaben, Ziele, Einstellungen und Kontodaten dauerhaft gelöscht. Das lässt sich nicht rückgängig machen.
+Ja. Geh in die Kontoeinstellungen und nutze die Schaltfläche „Purge Entire Account“ (gesamtes Konto löschen). Damit werden alle deine Ausgaben, Ziele, Einstellungen und Kontodaten dauerhaft gelöscht. Das lässt sich nicht rückgängig machen.
 
 ### Wie erreiche ich den Support?
 
