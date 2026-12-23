@@ -62,6 +62,13 @@ export function seoHead({ html, lang, page, path, SITE, APP, EMAIL, LANGS, pathF
     email: EMAIL,
     areaServed: 'ZA',
     contactPoint: { '@type': 'ContactPoint', contactType: 'customer support', email: EMAIL, availableLanguage: ['en'] },
+    sameAs: [
+      'https://www.facebook.com/budgetwiseglobal',
+      'https://www.instagram.com/budgetwiseglobal',
+      'https://www.linkedin.com/company/budgetwiseglobal',
+      'https://www.tiktok.com/@budgetwiseglobal',
+      'https://x.com/budgetwiseglbl',
+    ],
   };
   const website = {
     '@type': 'WebSite',
