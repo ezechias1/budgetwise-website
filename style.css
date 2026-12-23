@@ -330,7 +330,10 @@ html:not([data-theme="light"]) .hf-num,html:not([data-theme="light"]) .app-stat.
 .footer-links h4,.footer-h{font-weight:500;margin-bottom:4px;font-size:0.9375rem;line-height:1.6;letter-spacing:0}
 .footer-links a{color:var(--text-2);font-size:0.9375rem;transition:color .15s var(--ease)}
 .footer-links a:hover{color:var(--text)}
-.footer-bottom{padding-top:24px;border-top:1px solid var(--border);color:var(--text-muted);font-size:0.875rem}
+.footer-bottom{padding-top:24px;border-top:1px solid var(--border);color:var(--text-muted);font-size:0.875rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px}
+.footer-social{display:flex;gap:4px;margin-inline-end:-8px}
+.footer-social a{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;color:var(--text-2);transition:color .15s var(--ease),background-color .15s var(--ease)}
+.footer-social a:hover{color:var(--text);background-color:var(--bg-raised)}
 
 /* ===== Mobile ===== */
 @media(max-width:968px){
